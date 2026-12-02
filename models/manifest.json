@@ -1,0 +1,104 @@
+{
+  "group": "models",
+  "created_utc": "2026-12-02T08:12:55Z",
+  "files": [
+    {
+      "path": "models/nanojev/best.safetensors",
+      "bytes": 1192538036,
+      "sha256": "27a4e8ea99f235b6d22c13f7434a162cfce6ea35200d49104354c632c9242319",
+      "stable": true
+    },
+    {
+      "path": "models/nanojev/town-head.safetensors",
+      "bytes": 803304,
+      "sha256": "5e3ba4c69f296b262165649e49311acdb20a5c9cee55b759eb56ea5573c6e3e9",
+      "stable": true
+    },
+    {
+      "path": "models/nanojev/town-lora.safetensors",
+      "bytes": 7869696,
+      "sha256": "9961bbc4511b3a206d69effd302c695774c913d74066f18fd838da6b140c35ec",
+      "stable": true
+    }
+  ],
+  "parts": [
+    {
+      "name": "archive.tar.part001",
+      "size": 85000000,
+      "sha256": "d309e196b98ebf1bab0cfd0032ac678547f474a1531458b43424ccfb7e3953ff"
+    },
+    {
+      "name": "archive.tar.part002",
+      "size": 85000000,
+      "sha256": "c11416f83679f2d4e69d8616c041bcf9c0822696bef344fe08cd3d40c2f00477"
+    },
+    {
+      "name": "archive.tar.part003",
+      "size": 85000000,
+      "sha256": "2802e4e85165747767dfb03f67fa330aec4d9c00e2302755d989822667244994"
+    },
+    {
+      "name": "archive.tar.part004",
+      "size": 85000000,
+      "sha256": "5c2a11ed84c3f195428f8747922f1d7cefa3ae25d77474f5423d4e77b6f14da9"
+    },
+    {
+      "name": "archive.tar.part005",
+      "size": 85000000,
+      "sha256": "9adbbf7b8c7b4b45ad62c53dce486b6f13423afc3e114c501875bc0e04c6fb2f"
+    },
+    {
+      "name": "archive.tar.part006",
+      "size": 85000000,
+      "sha256": "cb700cf4fd6d9d7894597180581295bda3b6307d3a766703c527dd0969fe7055"
+    },
+    {
+      "name": "archive.tar.part007",
+      "size": 85000000,
+      "sha256": "f33d7a9bcf69ef2442fd0ac4f2e18d30091ab17d0a7e62f5bb495699d949951a"
+    },
+    {
+      "name": "archive.tar.part008",
+      "size": 85000000,
+      "sha256": "4713ff040b611e9b56038abf1872fcd513b81e97fc36fbca132f016616be3399"
+    },
+    {
+      "name": "archive.tar.part009",
+      "size": 85000000,
+      "sha256": "5867f87efc8297f11dc184437f9f23a2567f686d8e54af83ea93d6fec567000d"
+    },
+    {
+      "name": "archive.tar.part010",
+      "size": 85000000,
+      "sha256": "9838e468ad70d097c89eb6900644fff093666e34fa6258913ca9a548c129a860"
+    },
+    {
+      "name": "archive.tar.part011",
+      "size": 85000000,
+      "sha256": "63de2bdc5dc91f34f7c7f708a9bca0c091806250afc30415cd518466063f200d"
+    },
+    {
+      "name": "archive.tar.part012",
+      "size": 85000000,
+      "sha256": "a8148c1150ce0b7689bc4950f18c6608d0c34b480b2cf68b17f6c7dd2f8f5b17"
+    },
+    {
+      "name": "archive.tar.part013",
+      "size": 85000000,
+      "sha256": "4247edfccf36a62b2ffe28010a48c76b1b0b57c95aaec9e1c770033ec7d65997"
+    },
+    {
+      "name": "archive.tar.part014",
+      "size": 85000000,
+      "sha256": "2c851b24f0922fb5561858889e2c30adb782b7863616c231f3d45a33606d8c5a"
+    },
+    {
+      "name": "archive.tar.part015",
+      "size": 11223680,
+      "sha256": "ae5f89aeb8a9e6118346732f7c1bcd18653b69d963e8e56f90805aae9aeebfa3"
+    }
+  ],
+  "unstable": [],
+  "failed": [],
+  "caveat": "Filesystem read is not an application-consistent snapshot; SQLite/browser live state may change. Concatenate ordered parts to recreate tar; sha256 records cover captured bytes."
+}
