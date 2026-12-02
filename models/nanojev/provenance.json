@@ -1,0 +1,74 @@
+{
+  "time": 1789926834.702419,
+  "source": "C-Tianyu/NanoJev",
+  "source_file_sha256": "f68c47d66998231b86b7e91b4ed5e82ae23acf104c8b7cd6d165c3ac7b7ffe1b",
+  "shipped_file_sha256": "27a4e8ea99f235b6d22c13f7434a162cfce6ea35200d49104354c632c9242319",
+  "source_bytes": 2385039280,
+  "shipped_bytes": 1192538036,
+  "tensors": 322,
+  "independent_hf_max_abs_diff": 0.0,
+  "storage": "float16",
+  "compute": "float32",
+  "probe_probability_max_abs_diff": 8.952617645263672e-05,
+  "original": {
+    "id": "eat",
+    "probabilities": [
+      0.5973349809646606,
+      0.1943449229001999,
+      0.20832011103630066
+    ],
+    "logits": [
+      0.8051021695137024,
+      -0.317741334438324,
+      -0.2482999563217163
+    ],
+    "candidate_ids": [
+      "eat",
+      "read",
+      "rest"
+    ],
+    "source": "model",
+    "provider": "local-nanojev",
+    "seconds": 0.7193861999548972,
+    "prefix_tokens": 63,
+    "candidate_tokens": [
+      16,
+      13,
+      12
+    ],
+    "device": "cpu",
+    "precision": "fp32",
+    "calls": 1
+  },
+  "derived": {
+    "id": "eat",
+    "probabilities": [
+      0.5974245071411133,
+      0.19426360726356506,
+      0.20831184089183807
+    ],
+    "logits": [
+      0.8062678575515747,
+      -0.317143976688385,
+      -0.24732381105422974
+    ],
+    "candidate_ids": [
+      "eat",
+      "read",
+      "rest"
+    ],
+    "source": "model",
+    "provider": "local-nanojev",
+    "seconds": 0.8677309000049718,
+    "prefix_tokens": 63,
+    "candidate_tokens": [
+      16,
+      13,
+      12
+    ],
+    "device": "cpu",
+    "precision": "fp32",
+    "calls": 1
+  },
+  "scope": "Numerical compatibility probe; not behavioral qualification."
+}

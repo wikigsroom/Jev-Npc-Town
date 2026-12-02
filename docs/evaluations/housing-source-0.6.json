@@ -1,0 +1,152 @@
+{
+  "captured_utc": "2026-09-22T21:50:33.693Z",
+  "scope": "Source housing eligibility fix, 100 rule and service checks; running 0.6 directory still uses the earlier frozen backend",
+  "report": "docs/evaluations/life-unit-0.6-housing.xml",
+  "report_sha256": "f7a0a9d7df5b3465934fff66a798c0fa57a6d0963c3fe6ec8846bbb852d135ee",
+  "entries": [
+    {
+      "path": "backend\\__init__.py",
+      "sha256": "7caeb14d828590027ec788bd7b62af2e367e639c7eb3494eea1e07b9bd56f5d3"
+    },
+    {
+      "path": "backend\\activities.py",
+      "sha256": "df049264b1414a48e817a69b3d9fa4a17fa3690503a0cae54eff0120cec1a217"
+    },
+    {
+      "path": "backend\\content.py",
+      "sha256": "bc75c874211d8666f4ffccd10ab7037b2ab53f86fbae9a9430eab5d5d26072c2"
+    },
+    {
+      "path": "backend\\decision_journal.py",
+      "sha256": "73feee56a75027045b1bfe6b378f58633581ba9f8d803096c914901fe47e225c"
+    },
+    {
+      "path": "backend\\decisions.py",
+      "sha256": "7d9be0f671cc4789e74ba61078fb27e89678f9d53e8c1d9e770af1b16d49c94b"
+    },
+    {
+      "path": "backend\\life.py",
+      "sha256": "423aa1ef2756f7fd65ead459f43df4b16c0b2f863b9bfa32fb8c007a5811af57"
+    },
+    {
+      "path": "backend\\memory_guard.py",
+      "sha256": "1fb2f04fd4a109c5696bdeaa5a47645fce25ec8f51e7344d6953df52503de767"
+    },
+    {
+      "path": "backend\\model_process.py",
+      "sha256": "ed9106248abc2f8c456fc9fd0043f661e88ab86e18c9f26355e27ddd1c3af147"
+    },
+    {
+      "path": "backend\\navigation.py",
+      "sha256": "801170a47e915d993b526e7b40bbe783e7957b6902a3a01a4f8589e06594db0c"
+    },
+    {
+      "path": "backend\\population.py",
+      "sha256": "96010d8b62523d249fef2b442964df88e297d3d932f69ea6d61af2a90c45247d"
+    },
+    {
+      "path": "backend\\replay.py",
+      "sha256": "f14dea96a32faaeecd160b151c81408d57ebee50853821b98f7febd30771fa6e"
+    },
+    {
+      "path": "backend\\service.py",
+      "sha256": "b5225e9f2bcc6f7dff55cdf42b51ccd4e1741cab4b12743e5b654b776ef75294"
+    },
+    {
+      "path": "backend\\social.py",
+      "sha256": "fdd79ff50dfe7eb09bc2fcc3c85be6ece5f1523c18028593640f85930771077d"
+    },
+    {
+      "path": "backend\\storage.py",
+      "sha256": "6972c596b7e1cd7b5455ffbdb97c73acfbd5cd2f7448f438a4421d0bd4836d10"
+    },
+    {
+      "path": "backend\\systems.py",
+      "sha256": "5aafe0dfd94996a3c22d8c09f11d7818001db3be4907afe11d63fee87873676d"
+    },
+    {
+      "path": "backend\\world.py",
+      "sha256": "b9b1d272113b3619f77171b43ffba323af20bf7a2ba6eee686746c0feb88a675"
+    },
+    {
+      "path": "frontend\\types.ts",
+      "sha256": "b5356b38ea8707cc14ecc9a9d17a8d11c56a4237adc03278d87463b4ac9152c5"
+    },
+    {
+      "path": "frontend\\ui.ts",
+      "sha256": "e202e8a59426167957dfbf1cf4042dc1065fdb3c0ff0e2d22222b96599a202dd"
+    },
+    {
+      "path": "tests\\service_fault_host.py",
+      "sha256": "243f1b345df451edc64f6e4fa7e0128d0dcf6fa2a2811991aa6ef758544ced7d"
+    },
+    {
+      "path": "tests\\test_boundaries.py",
+      "sha256": "7ec12f33b58319575ee50725488a3bee2231fa4272c0126f5953057d9c75e189"
+    },
+    {
+      "path": "tests\\test_decision_accounting.py",
+      "sha256": "fcb5e046d9654202ce044ffad221864c52f414c12a6784ab2bba13cdd357dc3d"
+    },
+    {
+      "path": "tests\\test_decision_context.py",
+      "sha256": "47d5c780c00936e8375df9b0a4a775a634d0d0a4329cd29ae9b18608632b4555"
+    },
+    {
+      "path": "tests\\test_decision_journal.py",
+      "sha256": "c80c01b681071d6e0a3ae5ac10451b6fc1507aa8242662ed1f323ba250c43578"
+    },
+    {
+      "path": "tests\\test_households.py",
+      "sha256": "73cc8cf4e3f5c96996e3bb45d4775ebaa69c44545fd40d7e57974a80f4bb739d"
+    },
+    {
+      "path": "tests\\test_life_workflows.py",
+      "sha256": "411f8311de60bc9fafee3088acbdc3ba6101d53482ab99ac8c7f1ff773e9bc77"
+    },
+    {
+      "path": "tests\\test_life.py",
+      "sha256": "d55495204ff86dd5ab4bb20a9f22ba5ccb636e415a2759ed24b350eed5be3c55"
+    },
+    {
+      "path": "tests\\test_memory_guard.py",
+      "sha256": "cac5d399d8488260655b7812f6e613ce6942289938eef8377261932bc3ad1602"
+    },
+    {
+      "path": "tests\\test_model_queue.py",
+      "sha256": "a701c4ee63dd1dc6060ca7e18d6ff5b11c342f5fb5d252315aa526c732e1e3d5"
+    },
+    {
+      "path": "tests\\test_navigation_boundaries.py",
+      "sha256": "bbee367eab8f86b3f6d938365ed5e69b44160810989a92da188c13bed416fa37"
+    },
+    {
+      "path": "tests\\test_outside_life.py",
+      "sha256": "c2ab03a44ab836b12bfa20bc6608fe2933a504972cce2f2a6273acdcc0476cf7"
+    },
+    {
+      "path": "tests\\test_replay.py",
+      "sha256": "05dd17b5f79f91da76fea69a0d5dbbc6b157a5e5adfc4339455801568fca52a4"
+    },
+    {
+      "path": "tests\\test_save_versions.py",
+      "sha256": "3bc6891e1ec20b6202613877a3bbce97b7303dde0f917faa0fccd5bf1559b0aa"
+    },
+    {
+      "path": "tests\\test_service_storage_failure.py",
+      "sha256": "74da84a1e2d20544617519b61d2570509f6d360cedbd9041ea369c72092f05fb"
+    },
+    {
+      "path": "tests\\test_social_events.py",
+      "sha256": "dca83e7e8e991f76b1df916e5d54c26a2657b8ed97d046e01e95d33f91a5e9a4"
+    },
+    {
+      "path": "tests\\test_storage_failures.py",
+      "sha256": "a26a140705df1ae086e3808bd4859684f0effcc6480894f91198be7d035041f0"
+    },
+    {
+      "path": "tests/test_pending_life_resources.py",
+      "sha256": "64ece9254ef43a6d8e86690cc539324e2e4ca72588a4b71a4e3bdc8504f9f684"
+    }
+  ]
+}

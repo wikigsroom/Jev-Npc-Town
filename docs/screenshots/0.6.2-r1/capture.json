@@ -1,0 +1,107 @@
+{
+  "version": "0.6.2",
+  "scope": "Unedited current packaged-window screenshots; new ordinary town, actual local CPU NanoJev, no prepared life events or replacement UI.",
+  "integritySha256": "0b7dde3c972042aec6c6ef3c7f585a49b640916d3e15f3d27375420ad03cd001",
+  "images": [
+    {
+      "file": "player-home.png",
+      "caption": "玩家的新家；正常新建小镇与真实人物模型。",
+      "bytes": 2312398,
+      "sha256": "e8321840c44ed487104e2e4d51072cf50558b60465898be93f3d3094520a43e7"
+    },
+    {
+      "file": "town-overview.png",
+      "caption": "查看全镇：住宅、公共建筑与港口环境。",
+      "bytes": 2370243,
+      "sha256": "fb88d998e9c9b1d30d4f8277952a709b77d969b7531e6cba3a8acda744a34d3a"
+    },
+    {
+      "file": "npc-decisions.png",
+      "caption": "NPC 时序决策与当时状态；来自实际本地模型。",
+      "bytes": 1985852,
+      "sha256": "495db8805deb3f2f12f49bfe87fb5e263f3ebd809c7fe6b7e0d22867ad801895"
+    },
+    {
+      "file": "npc-scores.png",
+      "caption": "本次合法候选与 JEV 的实际评分。",
+      "bytes": 1956746,
+      "sha256": "4edcc1fa8fe92e28b94cbe735bf2a3f437c3dc384639411707b9321b3376cea9"
+    },
+    {
+      "file": "family-tree.png",
+      "caption": "开局居民的亲子档案；并非自然繁衍长测的截图。",
+      "bytes": 2109748,
+      "sha256": "e8133a1c2c41df40f0ac2045b5eb1e4919e77e07c291b9c0a00f2ca7f359222c"
+    },
+    {
+      "file": "home-furnishing.png",
+      "caption": "住宅布置与可选家具，布置时暂停小镇。",
+      "bytes": 2069200,
+      "sha256": "867ad8fbb20448c1202ee8b6fc5afa364ed6b0f0f3c8e2fad51d7f42412c3211"
+    },
+    {
+      "file": "local-engine.png",
+      "caption": "本地生活引擎、全游戏内存统计和恢复入口。",
+      "bytes": 2055093,
+      "sha256": "5181f39bbd2ec921ea990f436314b05395d9d9393b1fba11c9866563a7713a58"
+    }
+  ],
+  "errors": [],
+  "checks": [
+    {
+      "name": "actual decision details",
+      "ok": true
+    },
+    {
+      "name": "real JEV and original embedding storage",
+      "ok": true
+    },
+    {
+      "name": "whole-game memory under 10 GB",
+      "ok": true
+    },
+    {
+      "name": "no renderer error",
+      "ok": true
+    }
+  ],
+  "model": {
+    "loaded": true,
+    "device": "cpu",
+    "precision": "fp32",
+    "embedding_storage": "float16",
+    "calls": 7,
+    "load_seconds": 3.761199500062503,
+    "provider": "local-nanojev",
+    "model": "C-Tianyu/NanoJev",
+    "offline": true,
+    "town_adaptation": true,
+    "error": null,
+    "pending": 2,
+    "running": 1,
+    "queued": 1,
+    "requests": 9
+  },
+  "stats": {
+    "eligible": 11,
+    "model": 4,
+    "fallback": 0,
+    "stale": 3,
+    "errors": 0,
+    "seconds": [
+      2.525299199973233,
+      1.561485099955462,
+      2.544849199941382,
+      2.655744699994102
+    ],
+    "tree": "town-life-1",
+    "steps": 1285,
+    "stuck": 0
+  },
+  "memory": {
+    "workingSetPeak": 3351977984,
+    "privatePeak": 4057649152,
+    "commitLimit": 8000000000
+  },
+  "passed": true
+}

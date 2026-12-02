@@ -1,0 +1,14 @@
+# Preserve the exact runtime source bytes recorded in the release manifest.
+* -text
+*.png binary
+*.webp binary
+*.glb binary
+*.ico binary
+*.bmp binary
+*.safetensors binary
+assets/** linguist-vendored
+licenses/** linguist-vendored
+models/** linguist-vendored
+output/** linguist-generated
+docs/evaluations/** linguist-generated
+docs/screenshots/** linguist-generated

@@ -1,0 +1,35 @@
+[
+  {
+    "file": "NanoJev-MIT.txt",
+    "source": "https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/LICENSE",
+    "bytes": 1077
+  },
+  {
+    "file": "Qwen3-Apache-2.0.txt",
+    "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "bytes": 11358
+  },
+  {
+    "file": "PyTorch-BSD.txt",
+    "source": "https://raw.githubusercontent.com/pytorch/pytorch/main/LICENSE",
+    "bytes": 3464
+  },
+  {
+    "file": "Safetensors-Apache-2.0.txt",
+    "source": "https://raw.githubusercontent.com/huggingface/safetensors/main/LICENSE",
+    "bytes": 11357
+  },
+  {
+    "file": "Tokenizers-Apache-2.0.txt",
+    "source": "https://raw.githubusercontent.com/huggingface/tokenizers/main/LICENSE",
+    "bytes": 11357
+  },
+  {
+    "file": "three-LICENSE.txt",
+    "source": "node_modules\\three\\LICENSE"
+  },
+  {
+    "file": "electron-LICENSE.txt",
+    "source": "node_modules\\electron\\LICENSE"
+  }
+]

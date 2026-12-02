@@ -1,0 +1,245 @@
+{
+  "scope": "Actual portable wrapper; native Windows, restricted PATH, Chinese and space-containing path",
+  "temporaryDirectory": "C:\\dev\\sandbox\\JEV-NPC\\.cache\\portable-0.5-final",
+  "checks": [
+    {
+      "name": "whole game memory budget enforced below 10 GB",
+      "ok": true,
+      "detail": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7934599168,
+        "kernel_peak_commit_bytes": 5227364352,
+        "groups": [
+          {
+            "commit_limit_bytes": 7934599168,
+            "peak_commit_bytes": 5227364352,
+            "pids": [
+              27132,
+              36120,
+              26476,
+              36192,
+              27504,
+              28328,
+              35776,
+              30220
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 65400832,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4287500288,
+        "working_set_bytes": 3617062912,
+        "peak_private_bytes": 4701360128,
+        "peak_working_set_bytes": 3641561088,
+        "host": {
+          "available_physical_bytes": 12725940224,
+          "available_commit_bytes": 14732095488
+        },
+        "processes": [
+          {
+            "pid": 26476,
+            "private_bytes": 1388544,
+            "working_set_bytes": 8560640,
+            "peak_working_set_bytes": 8577024
+          },
+          {
+            "pid": 27132,
+            "private_bytes": 75911168,
+            "working_set_bytes": 114249728,
+            "peak_working_set_bytes": 132104192
+          },
+          {
+            "pid": 27504,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8564736,
+            "peak_working_set_bytes": 8585216
+          },
+          {
+            "pid": 28328,
+            "private_bytes": 342634496,
+            "working_set_bytes": 188952576,
+            "peak_working_set_bytes": 210878464
+          },
+          {
+            "pid": 30220,
+            "private_bytes": 282353664,
+            "working_set_bytes": 378138624,
+            "peak_working_set_bytes": 378245120
+          },
+          {
+            "pid": 35776,
+            "private_bytes": 15671296,
+            "working_set_bytes": 56987648,
+            "peak_working_set_bytes": 64225280
+          },
+          {
+            "pid": 36120,
+            "private_bytes": 31797248,
+            "working_set_bytes": 44097536,
+            "peak_working_set_bytes": 45596672
+          },
+          {
+            "pid": 36192,
+            "private_bytes": 3536351232,
+            "working_set_bytes": 2817511424,
+            "peak_working_set_bytes": 2857361408
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      }
+    },
+    {
+      "name": "player moves in portable app",
+      "ok": true
+    },
+    {
+      "name": "actual local NanoJev",
+      "ok": true,
+      "detail": {
+        "eligible": 8,
+        "model": 3,
+        "fallback": 0,
+        "stale": 0,
+        "errors": 0,
+        "seconds": [
+          5.336025800090283,
+          5.329005499952473,
+          5.391673999954946
+        ],
+        "tree": "town-life-1",
+        "steps": 426,
+        "stuck": 0
+      }
+    },
+    {
+      "name": "portable decision history and actual scores visible",
+      "ok": true
+    },
+    {
+      "name": "portable data remains beside executable",
+      "ok": true,
+      "detail": "C:\\dev\\sandbox\\JEV-NPC\\docs\\evaluations\\portable-中文 路径-0.5\\JEV-NPC-data"
+    },
+    {
+      "name": "portable memory usage and recovery guidance visible",
+      "ok": true
+    },
+    {
+      "name": "save/load retains this town and Chinese player name",
+      "ok": true
+    },
+    {
+      "name": "no external renderer requests",
+      "ok": true
+    },
+    {
+      "name": "no renderer errors",
+      "ok": true
+    },
+    {
+      "name": "portable extraction and entire process tree stay below 10 GB",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "portableBytes": 1404715962,
+  "readyMs": 48708.6931,
+  "memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7934599168,
+    "kernel_peak_commit_bytes": 5227364352,
+    "groups": [
+      {
+        "commit_limit_bytes": 7934599168,
+        "peak_commit_bytes": 5227364352,
+        "pids": [
+          27132,
+          36120,
+          26476,
+          36192,
+          27504,
+          28328,
+          35776,
+          30220
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 65400832,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 4287500288,
+    "working_set_bytes": 3617062912,
+    "peak_private_bytes": 4701360128,
+    "peak_working_set_bytes": 3641561088,
+    "host": {
+      "available_physical_bytes": 12725940224,
+      "available_commit_bytes": 14732095488
+    },
+    "processes": [
+      {
+        "pid": 26476,
+        "private_bytes": 1388544,
+        "working_set_bytes": 8560640,
+        "peak_working_set_bytes": 8577024
+      },
+      {
+        "pid": 27132,
+        "private_bytes": 75911168,
+        "working_set_bytes": 114249728,
+        "peak_working_set_bytes": 132104192
+      },
+      {
+        "pid": 27504,
+        "private_bytes": 1392640,
+        "working_set_bytes": 8564736,
+        "peak_working_set_bytes": 8585216
+      },
+      {
+        "pid": 28328,
+        "private_bytes": 342634496,
+        "working_set_bytes": 188952576,
+        "peak_working_set_bytes": 210878464
+      },
+      {
+        "pid": 30220,
+        "private_bytes": 282353664,
+        "working_set_bytes": 378138624,
+        "peak_working_set_bytes": 378245120
+      },
+      {
+        "pid": 35776,
+        "private_bytes": 15671296,
+        "working_set_bytes": 56987648,
+        "peak_working_set_bytes": 64225280
+      },
+      {
+        "pid": 36120,
+        "private_bytes": 31797248,
+        "working_set_bytes": 44097536,
+        "peak_working_set_bytes": 45596672
+      },
+      {
+        "pid": 36192,
+        "private_bytes": 3536351232,
+        "working_set_bytes": 2817511424,
+        "peak_working_set_bytes": 2857361408
+      }
+    ],
+    "sample_interval_ms": 200,
+    "reason": null
+  },
+  "wrapperExited": true,
+  "seconds": 92.3337293,
+  "completeProcessMemory": {
+    "peakWorkingSetBytes": 3723567104,
+    "peakPrivateBytes": 4421906432,
+    "samples": 705
+  }
+}

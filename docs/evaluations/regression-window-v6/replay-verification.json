@@ -1,0 +1,10 @@
+{
+  "matched": true,
+  "complete": true,
+  "operations": 1247,
+  "actual_digest": "31ac0549c4b6d9f938cef5523218a4da22307f065911d1a6000dbcddba741bb9",
+  "expected_digest": "31ac0549c4b6d9f938cef5523218a4da22307f065911d1a6000dbcddba741bb9",
+  "inference_calls_during_playback": 0,
+  "source": "CLI backend.replay verification of the release with session-isolated request IDs; recorded outcomes replayed through production World transitions",
+  "recording": "JEV-NPC-data/replays/town-288d9ef99e2c-1789946267251536900.jsonl"
+}

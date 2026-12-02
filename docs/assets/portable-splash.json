@@ -1,0 +1,11 @@
+{
+  "source": "assets/public/art/title.webp",
+  "sourcePipeline": "Approved Sub2 town illustration; reused bitmap, crop and loading-panel typography",
+  "sourceSHA256": "24025cbec4784ee7a38960a0d4b4c1b3508489d7af4d3adf850e0fb4ccb1bc80",
+  "output": "assets/app/splash.bmp",
+  "dimensions": [
+    800,
+    480
+  ],
+  "purpose": "Native portable extraction splash"
+}

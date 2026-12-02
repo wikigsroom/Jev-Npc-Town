@@ -1,0 +1,5 @@
+{"time": "2026-09-23T03:27:36.433581+00:00", "event": "monitor-started", "pid": 3620, "parent_pid": 7596, "scope": "Foreground PID, executable basename and time since last input only; no window titles, keys, screenshots or focus changes", "sample_interval_ms": 200}
+{"time": "2026-09-23T03:27:36.434108+00:00", "event": "foreground-changed", "seconds": 0.0013386000646278262, "hwnd": 2165022, "pid": 544, "executable": "ChatGPT.exe", "idle_seconds": 8051.875}
+{"time": "2026-09-23T03:27:37.061674+00:00", "event": "foreground-changed", "seconds": 0.6288856000173837, "hwnd": 524756, "pid": 26224, "executable": "JEV-NPC.exe", "idle_seconds": 8052.5}
+{"time": "2026-09-23T04:00:12.022553+00:00", "event": "foreground-changed", "seconds": 1955.5571101000533, "hwnd": 2165022, "pid": 544, "executable": "ChatGPT.exe", "idle_seconds": 10007.422}
+{"time": "2026-09-23T04:00:12.113459+00:00", "event": "monitor-stopped", "reason": "stop-requested", "samples": 9528, "changes": 3, "seconds": 1955.648007400101, "monitor_peak_working_set_bytes": 20856832, "monitor_peak_private_bytes": 12697600}

@@ -1,0 +1,93 @@
+[
+  {
+    "file": "player-home.webp",
+    "source": "player-home.png",
+    "caption": "玩家的新家；正常新建小镇与真实人物模型。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1593982,
+    "sha256": "f905b1d3fa92d242e1ffad860375032428cf6616d2734bc8451f504076f3ef17",
+    "source_sha256": "e8321840c44ed487104e2e4d51072cf50558b60465898be93f3d3094520a43e7",
+    "pixel_identical": true
+  },
+  {
+    "file": "town-overview.webp",
+    "source": "town-overview.png",
+    "caption": "查看全镇：住宅、公共建筑与港口环境。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1652654,
+    "sha256": "acc7ae1a60ae0ee521f029847ab43cd14a8bfad5d583b1c6ed2959eec8374c11",
+    "source_sha256": "fb88d998e9c9b1d30d4f8277952a709b77d969b7531e6cba3a8acda744a34d3a",
+    "pixel_identical": true
+  },
+  {
+    "file": "npc-decisions.webp",
+    "source": "npc-decisions.png",
+    "caption": "NPC 时序决策与当时状态；来自实际本地模型。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1328700,
+    "sha256": "e1fbb2d23c7a3b4271264b2a81a62d3de670569616e5994547599950ccfd1a01",
+    "source_sha256": "495db8805deb3f2f12f49bfe87fb5e263f3ebd809c7fe6b7e0d22867ad801895",
+    "pixel_identical": true
+  },
+  {
+    "file": "npc-scores.webp",
+    "source": "npc-scores.png",
+    "caption": "本次合法候选与 JEV 的实际评分。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1303326,
+    "sha256": "31bca0ff7ede874e9a39b5262b92e945e68129a71953bcbd971f45b037265bbc",
+    "source_sha256": "4edcc1fa8fe92e28b94cbe735bf2a3f437c3dc384639411707b9321b3376cea9",
+    "pixel_identical": true
+  },
+  {
+    "file": "family-tree.webp",
+    "source": "family-tree.png",
+    "caption": "开局居民的亲子档案；并非自然繁衍长测的截图。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1422842,
+    "sha256": "b3e26d495d2996946cb0e5dbe68f7e5b33332bb497d1897f9a1d481c5921d993",
+    "source_sha256": "e8133a1c2c41df40f0ac2045b5eb1e4919e77e07c291b9c0a00f2ca7f359222c",
+    "pixel_identical": true
+  },
+  {
+    "file": "home-furnishing.webp",
+    "source": "home-furnishing.png",
+    "caption": "住宅布置与可选家具，布置时暂停小镇。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1391850,
+    "sha256": "e632075905670916f69c19733eed0636549e25f97aa1a3722ef5c658bbd4e1d1",
+    "source_sha256": "867ad8fbb20448c1202ee8b6fc5afa364ed6b0f0f3c8e2fad51d7f42412c3211",
+    "pixel_identical": true
+  },
+  {
+    "file": "local-engine.webp",
+    "source": "local-engine.png",
+    "caption": "本地生活引擎、全游戏内存统计和恢复入口。",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 1372744,
+    "sha256": "4dc07a0221361693118e0be582772d6ee8b789c8544815e05f3d525b8cbfe25c",
+    "source_sha256": "5181f39bbd2ec921ea990f436314b05395d9d9393b1fba11c9866563a7713a58",
+    "pixel_identical": true
+  }
+]

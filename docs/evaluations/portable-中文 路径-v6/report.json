@@ -1,0 +1,51 @@
+{
+  "scope": "Actual portable wrapper; native Windows, restricted PATH, Chinese and space-containing path",
+  "checks": [
+    {
+      "name": "player moves in portable app",
+      "ok": true
+    },
+    {
+      "name": "actual local NanoJev",
+      "ok": true,
+      "detail": {
+        "eligible": 5,
+        "model": 3,
+        "fallback": 0,
+        "stale": 0,
+        "errors": 0,
+        "seconds": [
+          2.2620042000198737,
+          2.5191389999818057,
+          2.261839399987366
+        ],
+        "tree": "town-life-1",
+        "steps": 252,
+        "stuck": 0
+      }
+    },
+    {
+      "name": "portable data remains beside executable",
+      "ok": true,
+      "detail": "C:\\dev\\sandbox\\JEV-NPC\\docs\\evaluations\\portable-中文 路径-v6\\JEV-NPC-data"
+    },
+    {
+      "name": "save/load retains Chinese player name",
+      "ok": true
+    },
+    {
+      "name": "no external renderer requests",
+      "ok": true
+    },
+    {
+      "name": "no renderer errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "portableBytes": 1399043881,
+  "readyMs": 32688.2931,
+  "wrapperExited": true,
+  "seconds": 53.4412815
+}

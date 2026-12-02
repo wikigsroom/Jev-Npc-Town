@@ -1,0 +1,9 @@
+{
+  "release": "v0.6.2",
+  "repository": "wikigsroom/Jev-Npc-Town",
+  "artifacts": [
+    {"file": "best.safetensors", "bytes": 1192538036, "sha256": "27a4e8ea99f235b6d22c13f7434a162cfce6ea35200d49104354c632c9242319"},
+    {"file": "town-head.safetensors", "bytes": 803304, "sha256": "5e3ba4c69f296b262165649e49311acdb20a5c9cee55b759eb56ea5573c6e3e9"},
+    {"file": "town-lora.safetensors", "bytes": 7869696, "sha256": "9961bbc4511b3a206d69effd302c695774c913d74066f18fd838da6b140c35ec"}
+  ]
+}

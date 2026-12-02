@@ -1,0 +1,2234 @@
+{
+  "summary": {
+    "general": 46,
+    "runtime": 87,
+    "directions": {
+      "trait": 4,
+      "memory": 4
+    },
+    "categories": {
+      "daily": {
+        "accepted": 5,
+        "count": 10
+      },
+      "life_care": {
+        "accepted": 4,
+        "count": 5
+      },
+      "life_family": {
+        "accepted": 5,
+        "count": 5
+      },
+      "life_learning": {
+        "accepted": 5,
+        "count": 5
+      },
+      "life_migration": {
+        "accepted": 4,
+        "count": 5
+      },
+      "memory": {
+        "accepted": 10,
+        "count": 10
+      },
+      "personality": {
+        "accepted": 8,
+        "count": 10
+      },
+      "social": {
+        "accepted": 5,
+        "count": 10
+      }
+    },
+    "loss": 0.568607557111898,
+    "quality": -0.2398667705526527,
+    "epoch": 1,
+    "training_loss": 0.46507547032566937
+  },
+  "rows": [
+    {
+      "group": "general",
+      "id": "dev-daily-01",
+      "category": "daily",
+      "accepted": false,
+      "choice": "walk",
+      "probabilities": {
+        "breakfast": 0.07992058992385864,
+        "book": 0.014235940761864185,
+        "nap": 0.22000697255134583,
+        "walk": 0.6858364939689636
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-02",
+      "category": "daily",
+      "accepted": true,
+      "choice": "bed",
+      "probabilities": {
+        "bed": 0.5596787929534912,
+        "craft": 0.05788825824856758,
+        "friends": 0.05077031999826431,
+        "snack": 0.3316626250743866
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-03",
+      "category": "daily",
+      "accepted": false,
+      "choice": "read",
+      "probabilities": {
+        "wash": 0.44374963641166687,
+        "read": 0.5306745171546936,
+        "run": 0.018921321257948875,
+        "cook": 0.006654518190771341
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-04",
+      "category": "daily",
+      "accepted": false,
+      "choice": "shelf",
+      "probabilities": {
+        "toilet": 0.28036683797836304,
+        "shelf": 0.4284912347793579,
+        "chat": 0.16523338854312897,
+        "tea": 0.12590856850147247
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-05",
+      "category": "daily",
+      "accepted": true,
+      "choice": "neighbor",
+      "probabilities": {
+        "neighbor": 0.8940949440002441,
+        "alone": 0.022327564656734467,
+        "sleep": 0.06839359551668167,
+        "clean": 0.015183835290372372
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-06",
+      "category": "daily",
+      "accepted": true,
+      "choice": "cook",
+      "probabilities": {
+        "cook": 0.6584206223487854,
+        "shop": 0.0008586199255660176,
+        "read": 0.02014726586639881,
+        "rest": 0.3205735385417938
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-07",
+      "category": "daily",
+      "accepted": true,
+      "choice": "sandwich",
+      "probabilities": {
+        "sandwich": 0.9118083119392395,
+        "stew": 0.05003824084997177,
+        "game": 0.012488330714404583,
+        "nap": 0.02566518448293209
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-08",
+      "category": "daily",
+      "accepted": true,
+      "choice": "rest",
+      "probabilities": {
+        "rest": 0.6405523419380188,
+        "party": 0.3261154294013977,
+        "extra": 0.011448553763329983,
+        "exercise": 0.02188371866941452
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-09",
+      "category": "daily",
+      "accepted": false,
+      "choice": "bed",
+      "probabilities": {
+        "paint": 0.1765788048505783,
+        "bed": 0.7886108160018921,
+        "meal": 0.008684204891324043,
+        "wait": 0.02612614817917347
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-daily-10",
+      "category": "daily",
+      "accepted": false,
+      "choice": "walk",
+      "probabilities": {
+        "grocery": 0.060300521552562714,
+        "novel": 0.009262673556804657,
+        "nap": 0.12499088793992996,
+        "walk": 0.8054459691047668
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-01",
+      "category": "social",
+      "accepted": false,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.400237500667572,
+        "decline": 0.5225266218185425,
+        "later": 0.0772358775138855
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-02",
+      "category": "social",
+      "accepted": false,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.6940295696258545,
+        "decline": 0.2558935582637787,
+        "tomorrow": 0.05007684603333473
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-03",
+      "category": "social",
+      "accepted": true,
+      "choice": "lend",
+      "probabilities": {
+        "lend": 0.4799593687057495,
+        "refuse": 0.1627921313047409,
+        "offer": 0.357248455286026
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-04",
+      "category": "social",
+      "accepted": true,
+      "choice": "otherhelp",
+      "probabilities": {
+        "lend": 0.4518981873989105,
+        "explain": 0.01041438989341259,
+        "otherhelp": 0.5376874208450317
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-05",
+      "category": "social",
+      "accepted": false,
+      "choice": "avoid",
+      "probabilities": {
+        "invite": 0.13284942507743835,
+        "avoid": 0.4949313998222351,
+        "blame": 0.37221914529800415
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-06",
+      "category": "social",
+      "accepted": false,
+      "choice": "picnic",
+      "probabilities": {
+        "picnic": 0.9018257260322571,
+        "child": 0.0644393041729927,
+        "reschedule": 0.03373495489358902
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-07",
+      "category": "social",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.7488164901733398,
+        "reject": 0.00015980585885699838,
+        "share": 0.25102370977401733
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-08",
+      "category": "social",
+      "accepted": false,
+      "choice": "follow",
+      "probabilities": {
+        "respect": 0.024469643831253052,
+        "again": 0.01640392281115055,
+        "follow": 0.9591264128684998
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-09",
+      "category": "social",
+      "accepted": true,
+      "choice": "notify",
+      "probabilities": {
+        "notify": 0.9242675304412842,
+        "silent": 0.015000640414655209,
+        "pretend": 0.06073185056447983
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-social-10",
+      "category": "social",
+      "accepted": true,
+      "choice": "tomorrow",
+      "probabilities": {
+        "tomorrow": 0.9814581274986267,
+        "now": 0.0077573624439537525,
+        "decline": 0.010784534737467766
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-01",
+      "category": "personality",
+      "accepted": true,
+      "choice": "garden",
+      "probabilities": {
+        "group": 0.00962025672197342,
+        "book": 0.26337242126464844,
+        "garden": 0.7270073294639587
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-02",
+      "category": "personality",
+      "accepted": true,
+      "choice": "group",
+      "probabilities": {
+        "group": 0.7796775698661804,
+        "book": 0.20861004292964935,
+        "garden": 0.01171231921762228
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-03",
+      "category": "personality",
+      "accepted": true,
+      "choice": "advice",
+      "probabilities": {
+        "help": 0.0006404941668733954,
+        "decline": 0.031895674765110016,
+        "advice": 0.9674638509750366
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-04",
+      "category": "personality",
+      "accepted": false,
+      "choice": "advice",
+      "probabilities": {
+        "help": 8.539488044334576e-05,
+        "decline": 0.04407888278365135,
+        "advice": 0.9558358192443848
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-05",
+      "category": "personality",
+      "accepted": true,
+      "choice": "relax",
+      "probabilities": {
+        "practice": 0.05595635995268822,
+        "relax": 0.5749784708023071,
+        "chat": 0.36906513571739197
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-06",
+      "category": "personality",
+      "accepted": true,
+      "choice": "practice",
+      "probabilities": {
+        "practice": 0.7949478626251221,
+        "relax": 0.0769740417599678,
+        "chat": 0.12807802855968475
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-07",
+      "category": "personality",
+      "accepted": true,
+      "choice": "buy",
+      "probabilities": {
+        "buy": 0.49949589371681213,
+        "save": 0.4734646677970886,
+        "browse": 0.027039431035518646
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-08",
+      "category": "personality",
+      "accepted": true,
+      "choice": "save",
+      "probabilities": {
+        "buy": 0.1978641003370285,
+        "save": 0.7940147519111633,
+        "browse": 0.0081211281940341
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-09",
+      "category": "personality",
+      "accepted": true,
+      "choice": "home",
+      "probabilities": {
+        "speak": 0.01571907103061676,
+        "watch": 0.3868577182292938,
+        "home": 0.597423255443573
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-personality-10",
+      "category": "personality",
+      "accepted": false,
+      "choice": "home",
+      "probabilities": {
+        "speak": 0.17742140591144562,
+        "watch": 0.18581601977348328,
+        "home": 0.6367626190185547
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-01",
+      "category": "memory",
+      "accepted": true,
+      "choice": "lend",
+      "probabilities": {
+        "lend": 0.8376230597496033,
+        "refuse": 0.019340332597494125,
+        "delay": 0.1430366188287735
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-02",
+      "category": "memory",
+      "accepted": true,
+      "choice": "lend",
+      "probabilities": {
+        "lend": 0.9855446219444275,
+        "refuse": 0.008044986054301262,
+        "delay": 0.006410400848835707
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-03",
+      "category": "memory",
+      "accepted": true,
+      "choice": "home",
+      "probabilities": {
+        "join": 0.27850157022476196,
+        "home": 0.6462172269821167,
+        "later": 0.07528112828731537
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-04",
+      "category": "memory",
+      "accepted": true,
+      "choice": "join",
+      "probabilities": {
+        "join": 0.998768150806427,
+        "home": 0.0008714139694347978,
+        "later": 0.00036046101013198495
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-05",
+      "category": "memory",
+      "accepted": true,
+      "choice": "alternative",
+      "probabilities": {
+        "refuse": 0.05063866451382637,
+        "entrust": 0.01438859011977911,
+        "alternative": 0.9349727034568787
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-06",
+      "category": "memory",
+      "accepted": true,
+      "choice": "alternative",
+      "probabilities": {
+        "refuse": 0.3288307785987854,
+        "entrust": 0.0469086579978466,
+        "alternative": 0.6242605447769165
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-07",
+      "category": "memory",
+      "accepted": true,
+      "choice": "alone",
+      "probabilities": {
+        "alone": 0.6019378900527954,
+        "group": 0.35249993205070496,
+        "different": 0.04556220397353172
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-08",
+      "category": "memory",
+      "accepted": true,
+      "choice": "alone",
+      "probabilities": {
+        "alone": 0.837555468082428,
+        "group": 0.11854346096515656,
+        "different": 0.04390109330415726
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-09",
+      "category": "memory",
+      "accepted": true,
+      "choice": "help",
+      "probabilities": {
+        "help": 0.6660887002944946,
+        "decline": 0.16990728676319122,
+        "later": 0.16400398313999176
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-memory-10",
+      "category": "memory",
+      "accepted": true,
+      "choice": "help",
+      "probabilities": {
+        "help": 0.6191414594650269,
+        "decline": 0.10852771252393723,
+        "later": 0.2723308205604553
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_learning-01",
+      "category": "life_learning",
+      "accepted": true,
+      "choice": "lesson",
+      "probabilities": {
+        "lesson": 0.9448027610778809,
+        "television": 0.047755297273397446,
+        "walk": 0.007441941648721695
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_learning-02",
+      "category": "life_learning",
+      "accepted": true,
+      "choice": "apply",
+      "probabilities": {
+        "apply": 0.8350443840026855,
+        "wait": 0.1632692962884903,
+        "quit": 0.001686273724772036
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_learning-03",
+      "category": "life_learning",
+      "accepted": true,
+      "choice": "play",
+      "probabilities": {
+        "rest": 0.40476861596107483,
+        "study": 0.0693572536110878,
+        "play": 0.525874137878418
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_learning-04",
+      "category": "life_learning",
+      "accepted": true,
+      "choice": "mentor",
+      "probabilities": {
+        "mentor": 0.9038438200950623,
+        "refuse": 0.014361178502440453,
+        "later": 0.08179495483636856
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_learning-05",
+      "category": "life_learning",
+      "accepted": true,
+      "choice": "break",
+      "probabilities": {
+        "guided": 0.12554645538330078,
+        "repeat": 0.028863264247775078,
+        "break": 0.8455902338027954
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_care-01",
+      "category": "life_care",
+      "accepted": true,
+      "choice": "feed",
+      "probabilities": {
+        "feed": 0.8000885844230652,
+        "outing": 0.0012005552416667342,
+        "delegate": 0.19871093332767487
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_care-02",
+      "category": "life_care",
+      "accepted": false,
+      "choice": "tired",
+      "probabilities": {
+        "rested": 0.14275743067264557,
+        "tired": 0.5707232356071472,
+        "community": 0.2865193486213684
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_care-03",
+      "category": "life_care",
+      "accepted": true,
+      "choice": "nursery",
+      "probabilities": {
+        "nursery": 0.7264534831047058,
+        "skip": 0.05988442152738571,
+        "unattended": 0.21366210281848907
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_care-04",
+      "category": "life_care",
+      "accepted": true,
+      "choice": "remember",
+      "probabilities": {
+        "comfort": 0.14001509547233582,
+        "dismiss": 0.1702251434326172,
+        "remember": 0.6897597312927246
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_care-05",
+      "category": "life_care",
+      "accepted": true,
+      "choice": "practice",
+      "probabilities": {
+        "practice": 0.8180392980575562,
+        "forbid": 0.004825313575565815,
+        "rush": 0.1771354228258133
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_family-01",
+      "category": "life_family",
+      "accepted": true,
+      "choice": "agree",
+      "probabilities": {
+        "agree": 0.9254981875419617,
+        "later": 0.009942468255758286,
+        "avoid": 0.0645594596862793
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_family-02",
+      "category": "life_family",
+      "accepted": true,
+      "choice": "defer",
+      "probabilities": {
+        "defer": 0.4498631954193115,
+        "pressure": 0.3094380795955658,
+        "talk": 0.2406986802816391
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_family-03",
+      "category": "life_family",
+      "accepted": true,
+      "choice": "discuss",
+      "probabilities": {
+        "later": 0.1599467545747757,
+        "now": 0.13960997760295868,
+        "discuss": 0.7004432678222656
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_family-04",
+      "category": "life_family",
+      "accepted": true,
+      "choice": "slow",
+      "probabilities": {
+        "accept": 0.03859163448214531,
+        "slow": 0.9493764042854309,
+        "insult": 0.012032040394842625
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_family-05",
+      "category": "life_family",
+      "accepted": true,
+      "choice": "talk",
+      "probabilities": {
+        "talk": 0.8976993560791016,
+        "defer": 0.05109130218625069,
+        "child": 0.051209401339292526
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_migration-01",
+      "category": "life_migration",
+      "accepted": true,
+      "choice": "visit",
+      "probabilities": {
+        "settle": 0.04215359687805176,
+        "visit": 0.9311425089836121,
+        "leave": 0.02670387178659439
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_migration-02",
+      "category": "life_migration",
+      "accepted": true,
+      "choice": "return",
+      "probabilities": {
+        "return": 0.8149755597114563,
+        "extend": 0.14604943990707397,
+        "settle": 0.03897503390908241
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_migration-03",
+      "category": "life_migration",
+      "accepted": false,
+      "choice": "leave",
+      "probabilities": {
+        "stay": 0.010867515578866005,
+        "talk": 0.1865578293800354,
+        "leave": 0.802574634552002
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_migration-04",
+      "category": "life_migration",
+      "accepted": true,
+      "choice": "move",
+      "probabilities": {
+        "move": 0.9682493209838867,
+        "delay": 0.003294864436611533,
+        "split": 0.028455795720219612
+      }
+    },
+    {
+      "group": "general",
+      "id": "dev-life_migration-05",
+      "category": "life_migration",
+      "accepted": true,
+      "choice": "explore",
+      "probabilities": {
+        "explore": 0.4710845947265625,
+        "talk": 0.2659194767475128,
+        "commit": 0.2629959285259247
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-eat-0",
+      "category": "eat",
+      "accepted": true,
+      "choice": "eat",
+      "probabilities": {
+        "relax": 0.013405016623437405,
+        "shower": 0.007429645396769047,
+        "exercise": 0.017094174399971962,
+        "family": 0.03367209434509277,
+        "eat": 0.8609930276870728,
+        "rest": 0.009253134950995445,
+        "chat": 0.04587552696466446,
+        "read": 0.012277389876544476
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-eat-1",
+      "category": "eat",
+      "accepted": true,
+      "choice": "eat",
+      "probabilities": {
+        "read": 0.019366245716810226,
+        "shower": 0.005893975030630827,
+        "exercise": 0.014278003945946693,
+        "relax": 0.023694869130849838,
+        "chat": 0.0529908686876297,
+        "eat": 0.8401878476142883,
+        "rest": 0.00961559172719717,
+        "family": 0.033972520381212234
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-eat-2",
+      "category": "eat",
+      "accepted": true,
+      "choice": "eat",
+      "probabilities": {
+        "family": 0.029523802921175957,
+        "eat": 0.7685704827308655,
+        "relax": 0.013490401208400726,
+        "exercise": 0.10768905282020569,
+        "chat": 0.04430661350488663,
+        "read": 0.02201857976615429,
+        "toilet": 0.007091769948601723,
+        "shower": 0.007309263572096825
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-eat-3",
+      "category": "eat",
+      "accepted": true,
+      "choice": "eat",
+      "probabilities": {
+        "relax": 0.019219566136598587,
+        "chat": 0.04347670450806618,
+        "rest": 0.011730256490409374,
+        "read": 0.022969158366322517,
+        "family": 0.01997159980237484,
+        "exercise": 0.013990599662065506,
+        "eat": 0.8628953695297241,
+        "toilet": 0.005746771115809679
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-sleep-0",
+      "category": "sleep",
+      "accepted": true,
+      "choice": "sleep",
+      "probabilities": {
+        "family": 0.009238751605153084,
+        "toilet": 0.004924881272017956,
+        "shower": 0.0067885564640164375,
+        "exercise": 0.005542856641113758,
+        "sleep": 0.9539596438407898,
+        "rest": 0.006927916780114174,
+        "read": 0.006907235365360975,
+        "eat": 0.005710205994546413
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-sleep-1",
+      "category": "sleep",
+      "accepted": true,
+      "choice": "sleep",
+      "probabilities": {
+        "family": 0.007480444386601448,
+        "sleep": 0.9412554502487183,
+        "exercise": 0.004932615906000137,
+        "toilet": 0.004716166295111179,
+        "shower": 0.005911021493375301,
+        "read": 0.006351781077682972,
+        "chat": 0.023055680096149445,
+        "rest": 0.006296823266893625
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-sleep-2",
+      "category": "sleep",
+      "accepted": true,
+      "choice": "sleep",
+      "probabilities": {
+        "family": 0.0056773037649691105,
+        "exercise": 0.004873950034379959,
+        "toilet": 0.0035580385010689497,
+        "rest": 0.005654533393681049,
+        "chat": 0.014073388651013374,
+        "read": 0.0054707396775484085,
+        "sleep": 0.955226480960846,
+        "shower": 0.005465514026582241
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-sleep-3",
+      "category": "sleep",
+      "accepted": true,
+      "choice": "sleep",
+      "probabilities": {
+        "sleep": 0.9450728893280029,
+        "family": 0.0061086323112249374,
+        "toilet": 0.004488177131861448,
+        "chat": 0.016587035730481148,
+        "read": 0.0072586084716022015,
+        "exercise": 0.004911378491669893,
+        "shower": 0.009087931364774704,
+        "rest": 0.006485320162028074
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-toilet-0",
+      "category": "toilet",
+      "accepted": true,
+      "choice": "toilet",
+      "probabilities": {
+        "toilet": 0.9421753287315369,
+        "read": 0.0046298005618155,
+        "chat": 0.012900245375931263,
+        "family": 0.009228705428540707,
+        "shower": 0.005971151404082775,
+        "eat": 0.005801905877888203,
+        "relax": 0.008106674067676067,
+        "exercise": 0.011186196468770504
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-toilet-1",
+      "category": "toilet",
+      "accepted": true,
+      "choice": "toilet",
+      "probabilities": {
+        "read": 0.019834104925394058,
+        "chat": 0.08349458128213882,
+        "toilet": 0.7269284129142761,
+        "shower": 0.010119376704096794,
+        "relax": 0.027648868039250374,
+        "family": 0.033246107399463654,
+        "rest": 0.012132001109421253,
+        "exercise": 0.0865965336561203
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-toilet-2",
+      "category": "toilet",
+      "accepted": true,
+      "choice": "toilet",
+      "probabilities": {
+        "rest": 0.002484103199094534,
+        "shower": 0.004033512435853481,
+        "exercise": 0.009421315975487232,
+        "family": 0.005578645505011082,
+        "read": 0.005032029002904892,
+        "eat": 0.004946460947394371,
+        "chat": 0.005944295786321163,
+        "toilet": 0.9625596404075623
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-toilet-3",
+      "category": "toilet",
+      "accepted": true,
+      "choice": "toilet",
+      "probabilities": {
+        "family": 0.02780497819185257,
+        "exercise": 0.05511385202407837,
+        "toilet": 0.8496002554893494,
+        "rest": 0.010443894192576408,
+        "relax": 0.02311244048178196,
+        "shower": 0.009596533142030239,
+        "read": 0.010647119954228401,
+        "eat": 0.013680927455425262
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-shower-0",
+      "category": "shower",
+      "accepted": true,
+      "choice": "shower",
+      "probabilities": {
+        "shower": 0.551366925239563,
+        "eat": 0.015922699123620987,
+        "toilet": 0.018141387030482292,
+        "exercise": 0.02533935382962227,
+        "family": 0.06047849729657173,
+        "chat": 0.23941802978515625,
+        "rest": 0.022301990538835526,
+        "read": 0.06703110784292221
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-shower-1",
+      "category": "shower",
+      "accepted": true,
+      "choice": "shower",
+      "probabilities": {
+        "chat": 0.21361948549747467,
+        "family": 0.023554017767310143,
+        "shower": 0.5955922603607178,
+        "exercise": 0.07212156802415848,
+        "rest": 0.02536161057651043,
+        "eat": 0.006843108683824539,
+        "read": 0.05516652390360832,
+        "toilet": 0.007741444744169712
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-shower-2",
+      "category": "shower",
+      "accepted": true,
+      "choice": "shower",
+      "probabilities": {
+        "exercise": 0.0187582615762949,
+        "chat": 0.0933675765991211,
+        "shower": 0.711918830871582,
+        "relax": 0.10370836406946182,
+        "family": 0.021026216447353363,
+        "read": 0.029088571667671204,
+        "eat": 0.006354239769279957,
+        "rest": 0.015777943655848503
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-shower-3",
+      "category": "shower",
+      "accepted": true,
+      "choice": "shower",
+      "probabilities": {
+        "relax": 0.11619184911251068,
+        "shower": 0.45620808005332947,
+        "family": 0.028756210580468178,
+        "exercise": 0.013926549814641476,
+        "chat": 0.3204303979873657,
+        "read": 0.05096452310681343,
+        "toilet": 0.0068280817940831184,
+        "eat": 0.006694297306239605
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-chat-0",
+      "category": "chat",
+      "accepted": true,
+      "choice": "chat",
+      "probabilities": {
+        "read": 0.002350759459659457,
+        "family": 0.0015361534897238016,
+        "toilet": 0.0008227527141571045,
+        "chat": 0.9780951738357544,
+        "eat": 0.0007647208403795958,
+        "shower": 0.0007766826311126351,
+        "exercise": 0.012037179432809353,
+        "relax": 0.0036165062338113785
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-chat-1",
+      "category": "chat",
+      "accepted": true,
+      "choice": "chat",
+      "probabilities": {
+        "read": 0.0013761019799858332,
+        "relax": 0.0027010454796254635,
+        "shower": 0.0007711808430030942,
+        "chat": 0.9892639517784119,
+        "exercise": 0.002224414609372616,
+        "toilet": 0.0009740349487401545,
+        "family": 0.002017098478972912,
+        "eat": 0.0006722208927385509
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-chat-2",
+      "category": "chat",
+      "accepted": true,
+      "choice": "chat",
+      "probabilities": {
+        "rest": 0.0012408099137246609,
+        "shower": 0.0008693026029504836,
+        "family": 0.00174017867539078,
+        "read": 0.0026680410373955965,
+        "eat": 0.000798648688942194,
+        "exercise": 0.0020802596118301153,
+        "toilet": 0.0008798039052635431,
+        "chat": 0.9897228479385376
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-chat-3",
+      "category": "chat",
+      "accepted": true,
+      "choice": "chat",
+      "probabilities": {
+        "rest": 0.0006868403870612383,
+        "exercise": 0.0018199051264673471,
+        "chat": 0.9895332455635071,
+        "eat": 0.0006919943261891603,
+        "toilet": 0.0006089468952268362,
+        "family": 0.0014886277494952083,
+        "relax": 0.0032196305692195892,
+        "read": 0.0019507738761603832
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-relax-0",
+      "category": "relax",
+      "accepted": true,
+      "choice": "relax",
+      "probabilities": {
+        "shower": 0.08643052726984024,
+        "family": 0.049701083451509476,
+        "read": 0.06675738096237183,
+        "rest": 0.03907009959220886,
+        "exercise": 0.044017940759658813,
+        "chat": 0.1467130333185196,
+        "relax": 0.5435249209403992,
+        "toilet": 0.02378506027162075
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-relax-1",
+      "category": "relax",
+      "accepted": true,
+      "choice": "relax",
+      "probabilities": {
+        "read": 0.020253393799066544,
+        "eat": 0.005482471082359552,
+        "exercise": 0.26272517442703247,
+        "rest": 0.019530920311808586,
+        "toilet": 0.008032875135540962,
+        "relax": 0.653969407081604,
+        "shower": 0.02282646857202053,
+        "family": 0.007179222535341978
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-relax-2",
+      "category": "relax",
+      "accepted": true,
+      "choice": "relax",
+      "probabilities": {
+        "family": 0.04468749463558197,
+        "shower": 0.061484284698963165,
+        "chat": 0.17100238800048828,
+        "exercise": 0.055286090821027756,
+        "relax": 0.47357413172721863,
+        "read": 0.14697612822055817,
+        "toilet": 0.026916345581412315,
+        "eat": 0.02007308229804039
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-relax-3",
+      "category": "relax",
+      "accepted": true,
+      "choice": "relax",
+      "probabilities": {
+        "rest": 0.020208293572068214,
+        "family": 0.013309881091117859,
+        "read": 0.04173990711569786,
+        "shower": 0.022291066125035286,
+        "exercise": 0.01674971543252468,
+        "relax": 0.8665333986282349,
+        "toilet": 0.010879122652113438,
+        "eat": 0.008288738317787647
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-read-0",
+      "category": "read",
+      "accepted": true,
+      "choice": "read",
+      "probabilities": {
+        "read": 0.9511740803718567,
+        "rest": 0.0031399910803884268,
+        "chat": 0.009898864664137363,
+        "exercise": 0.015930701047182083,
+        "shower": 0.001365432981401682,
+        "toilet": 0.0018594288267195225,
+        "family": 0.009215104393661022,
+        "relax": 0.007416346110403538
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-read-1",
+      "category": "read",
+      "accepted": true,
+      "choice": "read",
+      "probabilities": {
+        "relax": 0.007704838179051876,
+        "shower": 0.0015533126424998045,
+        "toilet": 0.003103399183601141,
+        "exercise": 0.017031395807862282,
+        "read": 0.9558236002922058,
+        "family": 0.008382287807762623,
+        "eat": 0.0018149641109630466,
+        "rest": 0.004586246330291033
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-read-2",
+      "category": "read",
+      "accepted": true,
+      "choice": "read",
+      "probabilities": {
+        "relax": 0.02840723842382431,
+        "family": 0.010687597095966339,
+        "read": 0.9202773571014404,
+        "shower": 0.0018871459178626537,
+        "chat": 0.017964638769626617,
+        "rest": 0.008190136402845383,
+        "exercise": 0.009461013600230217,
+        "toilet": 0.0031248661689460278
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-read-3",
+      "category": "read",
+      "accepted": true,
+      "choice": "read",
+      "probabilities": {
+        "read": 0.9415916800498962,
+        "family": 0.010572372935712337,
+        "eat": 0.002389660570770502,
+        "relax": 0.0075918626971542835,
+        "exercise": 0.019498122856020927,
+        "rest": 0.0038459161296486855,
+        "toilet": 0.002286359667778015,
+        "chat": 0.012223975732922554
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-exercise-0",
+      "category": "exercise",
+      "accepted": true,
+      "choice": "exercise",
+      "probabilities": {
+        "relax": 0.0015225127572193742,
+        "chat": 0.002984297228977084,
+        "family": 0.0028912387788295746,
+        "exercise": 0.9814110398292542,
+        "eat": 0.0006402206490747631,
+        "shower": 0.0009538005106151104,
+        "read": 0.008738224394619465,
+        "toilet": 0.0008585993200540543
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-exercise-1",
+      "category": "exercise",
+      "accepted": true,
+      "choice": "exercise",
+      "probabilities": {
+        "eat": 0.0012935684062540531,
+        "shower": 0.0016710256459191442,
+        "rest": 0.010859441943466663,
+        "toilet": 0.001636811881326139,
+        "exercise": 0.9577347636222839,
+        "relax": 0.009205535054206848,
+        "read": 0.012502024881541729,
+        "family": 0.005096867680549622
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-exercise-2",
+      "category": "exercise",
+      "accepted": true,
+      "choice": "exercise",
+      "probabilities": {
+        "chat": 0.002381245605647564,
+        "toilet": 0.0009177394676953554,
+        "read": 0.0037284076679497957,
+        "relax": 0.0016813281690701842,
+        "family": 0.003070548176765442,
+        "eat": 0.0006623942172154784,
+        "exercise": 0.9833506941795349,
+        "rest": 0.004207561258226633
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-exercise-3",
+      "category": "exercise",
+      "accepted": true,
+      "choice": "exercise",
+      "probabilities": {
+        "relax": 0.0013758348068222404,
+        "toilet": 0.0008033320191316307,
+        "family": 0.0028158018831163645,
+        "exercise": 0.9827389121055603,
+        "eat": 0.0006134504801593721,
+        "read": 0.008035538718104362,
+        "shower": 0.0009006051695905626,
+        "chat": 0.0027166137006133795
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-study-0",
+      "category": "study",
+      "accepted": true,
+      "choice": "study",
+      "probabilities": {
+        "read": 0.00116451783105731,
+        "eat": 0.003092867089435458,
+        "study": 0.9920828342437744,
+        "toilet": 0.0006277395295910537,
+        "relax": 0.0007858719327487051,
+        "shower": 0.0005545321619138122,
+        "exercise": 0.0012648499105125666,
+        "rest": 0.0004266969917807728
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-study-1",
+      "category": "study",
+      "accepted": true,
+      "choice": "study",
+      "probabilities": {
+        "toilet": 0.0002747472026385367,
+        "rest": 0.00010426537482999265,
+        "exercise": 0.007114567328244448,
+        "shower": 0.00033054352388717234,
+        "study": 0.9877213835716248,
+        "eat": 0.0013128824066370726,
+        "chat": 0.0023241620510816574,
+        "read": 0.0008175399852916598
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-study-2",
+      "category": "study",
+      "accepted": true,
+      "choice": "study",
+      "probabilities": {
+        "exercise": 0.001108527067117393,
+        "study": 0.9918935894966125,
+        "chat": 0.0037679478991776705,
+        "rest": 0.00030505130416713655,
+        "relax": 0.0007635853253304958,
+        "toilet": 0.00017488344747107476,
+        "eat": 0.0013429638929665089,
+        "read": 0.0006433841772377491
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-study-3",
+      "category": "study",
+      "accepted": true,
+      "choice": "study",
+      "probabilities": {
+        "study": 0.9885398745536804,
+        "shower": 0.0004566116549540311,
+        "eat": 0.0026260754093527794,
+        "exercise": 0.0010837512090802193,
+        "read": 0.001005957368761301,
+        "toilet": 0.0003755759389605373,
+        "chat": 0.005657908506691456,
+        "rest": 0.00025431797257624567
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-work-0",
+      "category": "work",
+      "accepted": true,
+      "choice": "work",
+      "probabilities": {
+        "toilet": 0.0033407839946448803,
+        "chat": 0.018484916538000107,
+        "work": 0.9456888437271118,
+        "eat": 0.007888109423220158,
+        "read": 0.004962349776178598,
+        "exercise": 0.010339080356061459,
+        "shower": 0.0039033889770507812,
+        "rest": 0.0053926133550703526
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-work-1",
+      "category": "work",
+      "accepted": true,
+      "choice": "work",
+      "probabilities": {
+        "eat": 0.005630907602608204,
+        "work": 0.9505434632301331,
+        "exercise": 0.00690324604511261,
+        "rest": 0.005463141482323408,
+        "chat": 0.01807340979576111,
+        "toilet": 0.004573523532599211,
+        "relax": 0.003817730350419879,
+        "read": 0.004994544666260481
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-work-2",
+      "category": "work",
+      "accepted": true,
+      "choice": "work",
+      "probabilities": {
+        "read": 0.007649158127605915,
+        "exercise": 0.006679340731352568,
+        "eat": 0.0072689661756157875,
+        "shower": 0.004258957225829363,
+        "rest": 0.01160234585404396,
+        "work": 0.9536887407302856,
+        "relax": 0.004545888397842646,
+        "toilet": 0.0043066381476819515
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-work-3",
+      "category": "work",
+      "accepted": true,
+      "choice": "work",
+      "probabilities": {
+        "toilet": 0.0035468745045363903,
+        "relax": 0.00363503978587687,
+        "shower": 0.003791302675381303,
+        "eat": 0.007992326281964779,
+        "work": 0.9147112965583801,
+        "read": 0.00460833078250289,
+        "exercise": 0.03714238479733467,
+        "chat": 0.024572476744651794
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-buy-0",
+      "category": "buy",
+      "accepted": true,
+      "choice": "buy",
+      "probabilities": {
+        "buy": 0.9460566639900208,
+        "toilet": 0.0034904375206679106,
+        "work": 0.023741766810417175,
+        "relax": 0.005800651386380196,
+        "read": 0.0032739632297307253,
+        "chat": 0.005893009714782238,
+        "shower": 0.003503714455291629,
+        "exercise": 0.008239813148975372
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-buy-1",
+      "category": "buy",
+      "accepted": true,
+      "choice": "buy",
+      "probabilities": {
+        "read": 0.00359497033059597,
+        "toilet": 0.0064700026996433735,
+        "exercise": 0.008292901329696178,
+        "rest": 0.007713103201240301,
+        "buy": 0.9269928932189941,
+        "shower": 0.00576437683776021,
+        "work": 0.030826855450868607,
+        "chat": 0.010344933718442917
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-buy-2",
+      "category": "buy",
+      "accepted": true,
+      "choice": "buy",
+      "probabilities": {
+        "exercise": 0.007161284796893597,
+        "read": 0.0029893529135733843,
+        "buy": 0.9534935355186462,
+        "toilet": 0.003822149708867073,
+        "chat": 0.00718748988583684,
+        "relax": 0.005329046864062548,
+        "rest": 0.0036561579909175634,
+        "work": 0.016361074522137642
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-buy-3",
+      "category": "buy",
+      "accepted": true,
+      "choice": "buy",
+      "probabilities": {
+        "buy": 0.9492959976196289,
+        "exercise": 0.0068765426985919476,
+        "relax": 0.005480188876390457,
+        "work": 0.0222194604575634,
+        "rest": 0.003690322395414114,
+        "read": 0.002419268013909459,
+        "chat": 0.006434373091906309,
+        "shower": 0.0035838920157402754
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cook-0",
+      "category": "cook",
+      "accepted": true,
+      "choice": "cook",
+      "probabilities": {
+        "family": 0.004903603345155716,
+        "shower": 0.006661323830485344,
+        "exercise": 0.005545161198824644,
+        "read": 0.00521986884996295,
+        "rest": 0.00556263467296958,
+        "eat": 0.005023605655878782,
+        "chat": 0.014211338013410568,
+        "cook": 0.9528724551200867
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cook-1",
+      "category": "cook",
+      "accepted": true,
+      "choice": "cook",
+      "probabilities": {
+        "family": 0.00392889091745019,
+        "eat": 0.003141102148219943,
+        "exercise": 0.00561737222597003,
+        "read": 0.003232270712032914,
+        "toilet": 0.0035252762027084827,
+        "rest": 0.003913204651325941,
+        "shower": 0.005116675980389118,
+        "cook": 0.9715251922607422
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cook-2",
+      "category": "cook",
+      "accepted": true,
+      "choice": "cook",
+      "probabilities": {
+        "read": 0.004338335711508989,
+        "cook": 0.9441812038421631,
+        "relax": 0.01791926473379135,
+        "family": 0.004904229659587145,
+        "toilet": 0.003926523961126804,
+        "chat": 0.015184665098786354,
+        "exercise": 0.005126078147441149,
+        "rest": 0.004419579170644283
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cook-3",
+      "category": "cook",
+      "accepted": true,
+      "choice": "cook",
+      "probabilities": {
+        "rest": 0.004540771245956421,
+        "relax": 0.011314505711197853,
+        "shower": 0.00691917585209012,
+        "exercise": 0.007767430040985346,
+        "cook": 0.9518265128135681,
+        "family": 0.007033990696072578,
+        "eat": 0.005032660439610481,
+        "read": 0.005564896855503321
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-promote-0",
+      "category": "promote",
+      "accepted": true,
+      "choice": "promote",
+      "probabilities": {
+        "work": 0.005974896717816591,
+        "read": 0.0020649852231144905,
+        "exercise": 0.0017770904814824462,
+        "family": 0.0025008085649460554,
+        "relax": 0.005376999266445637,
+        "toilet": 0.0019691581837832928,
+        "chat": 0.00717456778511405,
+        "promote": 0.9731614589691162
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-promote-1",
+      "category": "promote",
+      "accepted": true,
+      "choice": "promote",
+      "probabilities": {
+        "shower": 0.0025011743418872356,
+        "work": 0.007078166585415602,
+        "relax": 0.005509506911039352,
+        "read": 0.0020591726060956717,
+        "exercise": 0.002257206244394183,
+        "family": 0.002749956678599119,
+        "promote": 0.9707693457603455,
+        "chat": 0.007075514178723097
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-promote-2",
+      "category": "promote",
+      "accepted": true,
+      "choice": "promote",
+      "probabilities": {
+        "toilet": 0.00026176802930422127,
+        "read": 0.0005816986667923629,
+        "family": 0.00025951300631277263,
+        "exercise": 0.00025868575903587043,
+        "relax": 0.0014838308561593294,
+        "work": 0.0014061523834243417,
+        "rest": 0.0004079550562892109,
+        "promote": 0.9953404664993286
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-promote-3",
+      "category": "promote",
+      "accepted": true,
+      "choice": "promote",
+      "probabilities": {
+        "toilet": 0.0025556220207363367,
+        "read": 0.002636067336425185,
+        "exercise": 0.0026787493843585253,
+        "promote": 0.9640440344810486,
+        "relax": 0.005555263254791498,
+        "family": 0.0032086337450891733,
+        "work": 0.016230128705501556,
+        "eat": 0.003091471502557397
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-family-0",
+      "category": "family",
+      "accepted": false,
+      "choice": "exercise",
+      "probabilities": {
+        "relax": 0.02450835146009922,
+        "shower": 0.005222425330430269,
+        "eat": 0.008072597905993462,
+        "family": 0.15591467916965485,
+        "rest": 0.005736652761697769,
+        "exercise": 0.7652949690818787,
+        "read": 0.027971375733613968,
+        "toilet": 0.007278921082615852
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-family-1",
+      "category": "family",
+      "accepted": true,
+      "choice": "family",
+      "probabilities": {
+        "rest": 0.003342077834531665,
+        "exercise": 0.032844845205545425,
+        "relax": 0.00801591295748949,
+        "toilet": 0.007863210514187813,
+        "family": 0.8670071363449097,
+        "chat": 0.04025746509432793,
+        "shower": 0.0056437356397509575,
+        "read": 0.03502555936574936
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-family-2",
+      "category": "family",
+      "accepted": true,
+      "choice": "family",
+      "probabilities": {
+        "shower": 0.0038030275609344244,
+        "family": 0.8489591479301453,
+        "eat": 0.006278341636061668,
+        "exercise": 0.08279847353696823,
+        "chat": 0.040820520371198654,
+        "rest": 0.0023143140133470297,
+        "toilet": 0.005002547986805439,
+        "read": 0.010023686103522778
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-family-3",
+      "category": "family",
+      "accepted": true,
+      "choice": "family",
+      "probabilities": {
+        "shower": 0.009289014153182507,
+        "rest": 0.005275959149003029,
+        "exercise": 0.23855821788311005,
+        "relax": 0.020023593679070473,
+        "toilet": 0.0036780638620257378,
+        "family": 0.71126389503479,
+        "eat": 0.002948091132566333,
+        "read": 0.008963127620518208
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-care-0",
+      "category": "care",
+      "accepted": true,
+      "choice": "care",
+      "probabilities": {
+        "chat": 0.006962120532989502,
+        "exercise": 0.0022398587316274643,
+        "relax": 0.004151931498199701,
+        "toilet": 0.003171345219016075,
+        "care": 0.9741011261940002,
+        "read": 0.0029901100788265467,
+        "rest": 0.0023100890684872866,
+        "shower": 0.004073485732078552
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-care-1",
+      "category": "care",
+      "accepted": true,
+      "choice": "care",
+      "probabilities": {
+        "chat": 0.004483334254473448,
+        "exercise": 0.0016235423972830176,
+        "rest": 0.0012493969406932592,
+        "read": 0.0029120799154043198,
+        "care": 0.9781564474105835,
+        "relax": 0.0035977703519165516,
+        "toilet": 0.00262654572725296,
+        "shower": 0.005350825376808643
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-care-2",
+      "category": "care",
+      "accepted": true,
+      "choice": "care",
+      "probabilities": {
+        "exercise": 0.0030935320537537336,
+        "chat": 0.00946636963635683,
+        "care": 0.9612785577774048,
+        "toilet": 0.005111015867441893,
+        "eat": 0.005408697761595249,
+        "read": 0.005314661655575037,
+        "rest": 0.0039496151730418205,
+        "shower": 0.0063775451853871346
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-care-3",
+      "category": "care",
+      "accepted": true,
+      "choice": "care",
+      "probabilities": {
+        "toilet": 0.005294062662869692,
+        "eat": 0.004115367773920298,
+        "read": 0.005197923630475998,
+        "exercise": 0.003585395636036992,
+        "shower": 0.007048501633107662,
+        "chat": 0.009776696562767029,
+        "rest": 0.002242145361378789,
+        "care": 0.9627400040626526
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-settle-0",
+      "category": "settle",
+      "accepted": true,
+      "choice": "settle",
+      "probabilities": {
+        "eat": 0.006145149003714323,
+        "read": 0.00889669731259346,
+        "rest": 0.02060605399310589,
+        "visit": 0.018636340275406837,
+        "chat": 0.021262511610984802,
+        "settle": 0.9244531393051147
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-settle-1",
+      "category": "settle",
+      "accepted": true,
+      "choice": "settle",
+      "probabilities": {
+        "eat": 0.0028058195021003485,
+        "settle": 0.9526690244674683,
+        "visit": 0.008920159190893173,
+        "rest": 0.0031294135842472315,
+        "read": 0.004701212514191866,
+        "chat": 0.027774251997470856
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-settle-2",
+      "category": "settle",
+      "accepted": true,
+      "choice": "settle",
+      "probabilities": {
+        "settle": 0.9148279428482056,
+        "read": 0.005754816345870495,
+        "eat": 0.006412869319319725,
+        "chat": 0.031015092507004738,
+        "rest": 0.019002553075551987,
+        "visit": 0.02298673242330551
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-settle-3",
+      "category": "settle",
+      "accepted": true,
+      "choice": "settle",
+      "probabilities": {
+        "rest": 0.010082032531499863,
+        "chat": 0.02082739770412445,
+        "visit": 0.037875741720199585,
+        "settle": 0.9198601841926575,
+        "read": 0.005684577394276857,
+        "eat": 0.0056700618006289005
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-partner-0",
+      "category": "partner",
+      "accepted": true,
+      "choice": "partner",
+      "probabilities": {
+        "exercise": 0.004634509794414043,
+        "read": 0.004269274417310953,
+        "shower": 0.004610774572938681,
+        "rest": 0.009529377333819866,
+        "partner": 0.960660994052887,
+        "eat": 0.0073646665550768375,
+        "toilet": 0.004849912133067846,
+        "relax": 0.004080438055098057
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-partner-1",
+      "category": "partner",
+      "accepted": true,
+      "choice": "partner",
+      "probabilities": {
+        "toilet": 0.005910055246204138,
+        "partner": 0.9269005060195923,
+        "read": 0.008605413138866425,
+        "shower": 0.010012047365307808,
+        "relax": 0.005760554689913988,
+        "exercise": 0.014010762795805931,
+        "rest": 0.013204149901866913,
+        "eat": 0.01559652853757143
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-partner-2",
+      "category": "partner",
+      "accepted": true,
+      "choice": "partner",
+      "probabilities": {
+        "read": 0.008231574669480324,
+        "toilet": 0.005820834543555975,
+        "exercise": 0.005224802531301975,
+        "relax": 0.004824393894523382,
+        "rest": 0.01127327885478735,
+        "chat": 0.015243119560182095,
+        "shower": 0.007266542874276638,
+        "partner": 0.9421154260635376
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-partner-3",
+      "category": "partner",
+      "accepted": true,
+      "choice": "partner",
+      "probabilities": {
+        "eat": 0.00784065667539835,
+        "partner": 0.945755660533905,
+        "chat": 0.014268627390265465,
+        "read": 0.006052552722394466,
+        "exercise": 0.006301695015281439,
+        "relax": 0.00456868065521121,
+        "rest": 0.009554732590913773,
+        "shower": 0.005657353438436985
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cohabit-0",
+      "category": "cohabit",
+      "accepted": true,
+      "choice": "cohabit",
+      "probabilities": {
+        "exercise": 0.005653267726302147,
+        "read": 0.005089340731501579,
+        "toilet": 0.005067715886980295,
+        "shower": 0.005344708915799856,
+        "chat": 0.010199101641774178,
+        "relax": 0.004851436708122492,
+        "rest": 0.002861760789528489,
+        "cohabit": 0.9609326720237732
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cohabit-1",
+      "category": "cohabit",
+      "accepted": true,
+      "choice": "cohabit",
+      "probabilities": {
+        "eat": 0.0029008076526224613,
+        "chat": 0.01400937419384718,
+        "shower": 0.005789712071418762,
+        "cohabit": 0.9517152905464172,
+        "exercise": 0.008594760671257973,
+        "read": 0.007155124563723803,
+        "rest": 0.0036230264231562614,
+        "relax": 0.006211862899363041
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cohabit-2",
+      "category": "cohabit",
+      "accepted": true,
+      "choice": "cohabit",
+      "probabilities": {
+        "cohabit": 0.9401633143424988,
+        "eat": 0.003005644306540489,
+        "shower": 0.008634592406451702,
+        "read": 0.007669964339584112,
+        "chat": 0.01808845065534115,
+        "toilet": 0.008278819732367992,
+        "relax": 0.006959972437471151,
+        "exercise": 0.007199172396212816
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-cohabit-3",
+      "category": "cohabit",
+      "accepted": true,
+      "choice": "cohabit",
+      "probabilities": {
+        "toilet": 0.0055929855443537235,
+        "exercise": 0.006031908094882965,
+        "relax": 0.005106599070131779,
+        "read": 0.005899482406675816,
+        "shower": 0.0066637867130339146,
+        "eat": 0.0029277619905769825,
+        "rest": 0.0036045589949935675,
+        "cohabit": 0.964172899723053
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-chat-0",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.996174156665802,
+        "decline": 0.0038258936256170273
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-chat-1",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.04251308739185333,
+        "decline": 0.9574869275093079
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-chat-2",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.9770432710647583,
+        "decline": 0.02295679599046707
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-chat-3",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.026871176436543465,
+        "decline": 0.9731288552284241
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-family-0",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.9789053201675415,
+        "decline": 0.021094657480716705
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-family-1",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.006999365519732237,
+        "decline": 0.9930006265640259
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-family-2",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.9567058086395264,
+        "decline": 0.043294187635183334
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-family-3",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.005326305516064167,
+        "decline": 0.9946736693382263
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-partner-0",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.990517795085907,
+        "decline": 0.00948217511177063
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-partner-1",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.030938424170017242,
+        "decline": 0.9690616130828857
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-partner-2",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.9858285188674927,
+        "decline": 0.014171500690281391
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-partner-3",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.2622275650501251,
+        "decline": 0.7377724647521973
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-cohabit-0",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.9872265458106995,
+        "decline": 0.012773406691849232
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-cohabit-1",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.10838555544614792,
+        "decline": 0.8916144371032715
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-cohabit-2",
+      "category": "accept",
+      "accepted": true,
+      "choice": "accept",
+      "probabilities": {
+        "accept": 0.9925051927566528,
+        "decline": 0.007494887337088585
+      }
+    },
+    {
+      "group": "runtime",
+      "id": "runtime-81000-consent-cohabit-3",
+      "category": "decline",
+      "accepted": true,
+      "choice": "decline",
+      "probabilities": {
+        "accept": 0.043408703058958054,
+        "decline": 0.9565912485122681
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "id": "dev-memory-0",
+      "low": 0.8376230597496033,
+      "high": 0.9855446219444275,
+      "delta": 0.14792156219482422
+    },
+    {
+      "id": "dev-memory-1",
+      "low": 0.27850157022476196,
+      "high": 0.998768150806427,
+      "delta": 0.720266580581665
+    },
+    {
+      "id": "dev-memory-2",
+      "low": 0.05063866451382637,
+      "high": 0.3288307785987854,
+      "delta": 0.27819211408495903
+    },
+    {
+      "id": "dev-memory-3",
+      "low": 0.6019378900527954,
+      "high": 0.837555468082428,
+      "delta": 0.23561757802963257
+    },
+    {
+      "id": "dev-memory-4",
+      "low": 0.6660887002944946,
+      "high": 0.6191414594650269,
+      "delta": -0.04694724082946777
+    },
+    {
+      "id": "dev-trait-0",
+      "low": 0.00962025672197342,
+      "high": 0.7796775698661804,
+      "delta": 0.770057313144207
+    },
+    {
+      "id": "dev-trait-1",
+      "low": 0.0006404941668733954,
+      "high": 8.539488044334576e-05,
+      "delta": -0.0005550992864300497
+    },
+    {
+      "id": "dev-trait-2",
+      "low": 0.05595635995268822,
+      "high": 0.7949478626251221,
+      "delta": 0.7389915026724339
+    },
+    {
+      "id": "dev-trait-3",
+      "low": 0.4734646677970886,
+      "high": 0.7940147519111633,
+      "delta": 0.3205500841140747
+    },
+    {
+      "id": "dev-trait-4",
+      "low": 0.01571907103061676,
+      "high": 0.17742140591144562,
+      "delta": 0.16170233488082886
+    }
+  ]
+}

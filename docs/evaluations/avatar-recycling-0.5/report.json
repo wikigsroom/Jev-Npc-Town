@@ -1,0 +1,226 @@
+{
+  "scope": "Native window, repeated archived populations including six life stages. Tests instance recycling, not natural birth/death frequency or model quality.",
+  "packaged": true,
+  "samples": [
+    {
+      "cycle": 0,
+      "count": 21,
+      "frames": 1331,
+      "p50_ms": 6,
+      "p95_ms": 7.199999928474426,
+      "drawCalls": 243,
+      "triangles": 351818,
+      "avatars": 21,
+      "geometries": 90,
+      "textures": 26,
+      "labels": 21
+    },
+    {
+      "cycle": 0,
+      "count": 9,
+      "frames": 1481,
+      "p50_ms": 6,
+      "p95_ms": 7.199999928474426,
+      "drawCalls": 229,
+      "triangles": 245530,
+      "avatars": 9,
+      "geometries": 90,
+      "textures": 14,
+      "labels": 9
+    },
+    {
+      "cycle": 1,
+      "count": 21,
+      "frames": 1625,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.199999928474426,
+      "drawCalls": 243,
+      "triangles": 351818,
+      "avatars": 21,
+      "geometries": 90,
+      "textures": 26,
+      "labels": 21
+    },
+    {
+      "cycle": 1,
+      "count": 9,
+      "frames": 1770,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.200000047683716,
+      "drawCalls": 229,
+      "triangles": 245530,
+      "avatars": 9,
+      "geometries": 90,
+      "textures": 14,
+      "labels": 9
+    },
+    {
+      "cycle": 2,
+      "count": 21,
+      "frames": 1914,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.199999928474426,
+      "drawCalls": 243,
+      "triangles": 351818,
+      "avatars": 21,
+      "geometries": 90,
+      "textures": 26,
+      "labels": 21
+    },
+    {
+      "cycle": 2,
+      "count": 9,
+      "frames": 2061,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.100000023841858,
+      "drawCalls": 229,
+      "triangles": 245530,
+      "avatars": 9,
+      "geometries": 90,
+      "textures": 14,
+      "labels": 9
+    },
+    {
+      "cycle": 3,
+      "count": 21,
+      "frames": 2207,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.100000023841858,
+      "drawCalls": 243,
+      "triangles": 351818,
+      "avatars": 21,
+      "geometries": 90,
+      "textures": 26,
+      "labels": 21
+    },
+    {
+      "cycle": 3,
+      "count": 9,
+      "frames": 2348,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.100000023841858,
+      "drawCalls": 229,
+      "triangles": 245530,
+      "avatars": 9,
+      "geometries": 90,
+      "textures": 14,
+      "labels": 9
+    },
+    {
+      "cycle": 4,
+      "count": 21,
+      "frames": 2492,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.100000023841858,
+      "drawCalls": 243,
+      "triangles": 351818,
+      "avatars": 21,
+      "geometries": 90,
+      "textures": 26,
+      "labels": 21
+    },
+    {
+      "cycle": 4,
+      "count": 9,
+      "frames": 2637,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.100000023841858,
+      "drawCalls": 229,
+      "triangles": 245530,
+      "avatars": 9,
+      "geometries": 90,
+      "textures": 14,
+      "labels": 9
+    },
+    {
+      "cycle": 5,
+      "count": 21,
+      "frames": 2781,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.099999904632568,
+      "drawCalls": 243,
+      "triangles": 351818,
+      "avatars": 21,
+      "geometries": 90,
+      "textures": 26,
+      "labels": 21
+    },
+    {
+      "cycle": 5,
+      "count": 9,
+      "frames": 2924,
+      "p50_ms": 6.099999904632568,
+      "p95_ms": 7.099999904632568,
+      "drawCalls": 229,
+      "triangles": 245530,
+      "avatars": 9,
+      "geometries": 90,
+      "textures": 14,
+      "labels": 9
+    }
+  ],
+  "checks": [
+    {
+      "name": "stable textures across repeated 9-person loads",
+      "ok": true,
+      "values": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "name": "stable geometry cache across repeated 9-person loads",
+      "ok": true,
+      "values": [
+        90,
+        90,
+        90,
+        90,
+        90,
+        90
+      ]
+    },
+    {
+      "name": "only active avatars and labels for 9 people",
+      "ok": true
+    },
+    {
+      "name": "stable textures across repeated 21-person loads",
+      "ok": true,
+      "values": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "name": "stable geometry cache across repeated 21-person loads",
+      "ok": true,
+      "values": [
+        90,
+        90,
+        90,
+        90,
+        90,
+        90
+      ]
+    },
+    {
+      "name": "only active avatars and labels for 21 people",
+      "ok": true
+    },
+    {
+      "name": "no renderer errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

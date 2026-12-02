@@ -1,0 +1,48 @@
+{
+  "scope": "Native project experiment with aggregate 8 GB commit budget; 10 GB RAM ceiling monitored separately",
+  "python": "C:\\Python313\\python.exe",
+  "target": "scripts/adapt_balanced.py",
+  "seconds": 58.68951199995354,
+  "exit_code": 0,
+  "reason": null,
+  "memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7988219904,
+    "kernel_peak_commit_bytes": 5223464960,
+    "groups": [
+      {
+        "commit_limit_bytes": 7988219904,
+        "peak_commit_bytes": 5223464960,
+        "pids": [
+          28784
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 11780096,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 5020999680,
+    "working_set_bytes": 1338617856,
+    "peak_private_bytes": 5020999680,
+    "peak_working_set_bytes": 1666486272,
+    "host": {
+      "available_physical_bytes": 10834018304,
+      "available_commit_bytes": 11354370048
+    },
+    "processes": [
+      {
+        "pid": 28784,
+        "private_bytes": 5020999680,
+        "working_set_bytes": 1338617856,
+        "peak_working_set_bytes": 1666506752
+      }
+    ],
+    "sample_interval_ms": 200
+  },
+  "cuda": {
+    "peak_allocated_bytes": 2535051264,
+    "peak_reserved_bytes": 2566914048
+  }
+}

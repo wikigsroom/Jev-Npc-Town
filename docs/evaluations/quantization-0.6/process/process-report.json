@@ -1,0 +1,44 @@
+{
+  "scope": "Native project experiment with aggregate 8 GB commit budget; 10 GB RAM ceiling monitored separately",
+  "python": "C:\\dev\\sandbox\\JEV-NPC\\.venv\\Scripts\\python.exe",
+  "target": "scripts/probe-jev-quantization.py",
+  "seconds": 281.93591749994084,
+  "exit_code": 0,
+  "reason": null,
+  "memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7987765248,
+    "kernel_peak_commit_bytes": 4582658048,
+    "groups": [
+      {
+        "commit_limit_bytes": 7987765248,
+        "peak_commit_bytes": 4582658048,
+        "pids": [
+          25648
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 12234752,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 2958950400,
+    "working_set_bytes": 2225766400,
+    "peak_private_bytes": 4091166720,
+    "peak_working_set_bytes": 3309645824,
+    "host": {
+      "available_physical_bytes": 11436326912,
+      "available_commit_bytes": 24327352320
+    },
+    "processes": [
+      {
+        "pid": 25648,
+        "private_bytes": 2958950400,
+        "working_set_bytes": 2225766400,
+        "peak_working_set_bytes": 3316076544
+      }
+    ],
+    "sample_interval_ms": 200
+  }
+}

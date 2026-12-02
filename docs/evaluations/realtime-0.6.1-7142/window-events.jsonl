@@ -1,0 +1,14 @@
+{"time":"2026-09-23T03:27:36.150Z","event":"harness-launched","pid":36120,"seeds":[7142],"counts":[21]}
+{"time":"2026-09-23T03:27:36.981Z","event":"native-window-show","windowId":1,"focused":true,"visible":true,"minimized":false}
+{"time":"2026-09-23T03:27:37.051Z","event":"native-window-focus","windowId":1,"focused":true,"visible":true,"minimized":false}
+{"time":"2026-09-23T03:27:44.217Z","event":"native-window-show","windowId":1,"focused":true,"visible":true,"minimized":false}
+{"time":"2026-09-23T04:00:01.700Z","event":"harness-cleanup"}
+{"time":"2026-09-23T04:00:01.710Z","event":"app-before-quit"}
+{"time":"2026-09-23T04:00:01.721Z","event":"native-window-close"}
+{"time":"2026-09-23T04:00:11.858Z","event":"native-window-closed"}
+{"time":"2026-09-23T04:00:11.859Z","event":"app-before-quit"}
+{"time":"2026-09-23T04:00:11.860Z","event":"app-will-quit"}
+{"time":"2026-09-23T04:00:11.940Z","event":"page-closed"}
+{"time":"2026-09-23T04:00:12.104Z","event":"process-exit","code":0,"signal":null}
+{"time":"2026-09-23T04:00:12.111Z","event":"automation-disconnected"}
+{"time":"2026-09-23T04:00:12.152Z","event":"focus-monitor-exited","code":0,"signal":null,"error":null}

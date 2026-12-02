@@ -1,0 +1,28 @@
+name: 问题报告
+description: 报告可重现的游戏、内存或打包问题
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 游戏版本
+      placeholder: 0.6.2 / portable / 源码
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境
+      description: Windows 版本、CPU、内存、显卡；是否使用同一目录的旧存档。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 重现步骤、预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或相关日志
+      description: 请移除凭据、个人路径和非必要的存档信息。

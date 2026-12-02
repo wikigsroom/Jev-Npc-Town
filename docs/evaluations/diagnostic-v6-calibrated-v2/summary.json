@@ -1,0 +1,305 @@
+{
+  "case_hash": "fd4260fcbdfc4a93c73d1dcb7e8b27127ae3ead69bcf04c0970f33ba1ecb66aa",
+  "classification": "Supplementary frozen v2 diagnostics; semantic overlap and candidate wording limitations documented; not independent G0",
+  "model": {
+    "loaded": true,
+    "device": "cuda",
+    "precision": "fp32",
+    "calls": 540,
+    "load_seconds": 6.858586300048046,
+    "provider": "local-nanojev",
+    "model": "C-Tianyu/NanoJev",
+    "offline": true,
+    "town_adaptation": true
+  },
+  "weights_sha256": {
+    "town-head.safetensors": "e7e63c24934d4c5b8e22b29395e679cbb8fd0174b06d5ca6514f2e2f0ef01323",
+    "town-lora.safetensors": "bb2b62c9d392b49c9974b9b07b194a586b6cbd64eb0e29f265b42c70b0d42792"
+  },
+  "categories": {
+    "daily": {
+      "accepted": 20,
+      "count": 30,
+      "stable": 30,
+      "rule_baseline_accepted": 17,
+      "uniform_expected_accepted": 10.0
+    },
+    "life_care": {
+      "accepted": 13,
+      "count": 15,
+      "stable": 15,
+      "rule_baseline_accepted": 8,
+      "uniform_expected_accepted": 7.5
+    },
+    "life_family": {
+      "accepted": 12,
+      "count": 15,
+      "stable": 15,
+      "rule_baseline_accepted": 9,
+      "uniform_expected_accepted": 7.5
+    },
+    "life_learning": {
+      "accepted": 13,
+      "count": 15,
+      "stable": 15,
+      "rule_baseline_accepted": 9,
+      "uniform_expected_accepted": 7.5
+    },
+    "life_migration": {
+      "accepted": 9,
+      "count": 15,
+      "stable": 15,
+      "rule_baseline_accepted": 6,
+      "uniform_expected_accepted": 7.5
+    },
+    "memory": {
+      "accepted": 27,
+      "count": 30,
+      "stable": 30,
+      "rule_baseline_accepted": 16,
+      "uniform_expected_accepted": 20.0
+    },
+    "personality": {
+      "accepted": 24,
+      "count": 30,
+      "stable": 30,
+      "rule_baseline_accepted": 14,
+      "uniform_expected_accepted": 14.0
+    },
+    "social": {
+      "accepted": 23,
+      "count": 30,
+      "stable": 30,
+      "rule_baseline_accepted": 14,
+      "uniform_expected_accepted": 10.666666666666666
+    }
+  },
+  "pairs": [
+    {
+      "id": "v2-memory-090",
+      "low": 0.0008007753058336675,
+      "high": 1.0566428500169422e-05,
+      "delta": -0.0007902088773334981,
+      "passed": false
+    },
+    {
+      "id": "v2-memory-092",
+      "low": 0.025771373882889748,
+      "high": 0.9501615762710571,
+      "delta": 0.9243902023881674,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-094",
+      "low": 0.04171814024448395,
+      "high": 0.5728743076324463,
+      "delta": 0.5311561673879623,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-096",
+      "low": 0.2780982553958893,
+      "high": 0.9862385988235474,
+      "delta": 0.7081403434276581,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-098",
+      "low": 0.04807993024587631,
+      "high": 0.9999998807907104,
+      "delta": 0.9519199505448341,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-100",
+      "low": 0.12464696168899536,
+      "high": 0.9988498687744141,
+      "delta": 0.8742029070854187,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-102",
+      "low": 0.07071252167224884,
+      "high": 0.9998059868812561,
+      "delta": 0.9290934652090073,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-104",
+      "low": 0.9995715022087097,
+      "high": 0.9751317501068115,
+      "delta": -0.024439752101898193,
+      "passed": false
+    },
+    {
+      "id": "v2-memory-106",
+      "low": 0.09996311366558075,
+      "high": 0.9976134300231934,
+      "delta": 0.8976503163576126,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-108",
+      "low": 0.05521978437900543,
+      "high": 0.991321861743927,
+      "delta": 0.9361020773649216,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-110",
+      "low": 0.8902707099914551,
+      "high": 0.9999743700027466,
+      "delta": 0.1097036600112915,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-112",
+      "low": 0.9034155607223511,
+      "high": 0.9542468786239624,
+      "delta": 0.05083131790161133,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-114",
+      "low": 0.024624882265925407,
+      "high": 0.0028584739193320274,
+      "delta": -0.02176640834659338,
+      "passed": false
+    },
+    {
+      "id": "v2-memory-116",
+      "low": 0.5508943200111389,
+      "high": 0.9996500015258789,
+      "delta": 0.44875568151474,
+      "passed": true
+    },
+    {
+      "id": "v2-memory-118",
+      "low": 6.916017536440222e-09,
+      "high": 2.8490994008478765e-09,
+      "delta": -4.066918135592346e-09,
+      "passed": false
+    },
+    {
+      "id": "v2-trait-060",
+      "low": 0.0024804947897791862,
+      "high": 0.00020219272118993104,
+      "delta": -0.002278302068589255,
+      "passed": false
+    },
+    {
+      "id": "v2-trait-062",
+      "low": 0.0021095946431159973,
+      "high": 0.9997922778129578,
+      "delta": 0.9976826831698418,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-064",
+      "low": 0.30953866243362427,
+      "high": 0.9677302241325378,
+      "delta": 0.6581915616989136,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-066",
+      "low": 0.9932441115379333,
+      "high": 0.9999651908874512,
+      "delta": 0.006721079349517822,
+      "passed": false
+    },
+    {
+      "id": "v2-trait-068",
+      "low": 4.592552068061195e-05,
+      "high": 0.008272763341665268,
+      "delta": 0.008226837820984656,
+      "passed": false
+    },
+    {
+      "id": "v2-trait-070",
+      "low": 0.00101635348983109,
+      "high": 0.9979043006896973,
+      "delta": 0.9968879471998662,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-072",
+      "low": 0.00018787426233757287,
+      "high": 0.9999889135360718,
+      "delta": 0.9998010392737342,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-074",
+      "low": 1.3084994634482428e-06,
+      "high": 0.9117350578308105,
+      "delta": 0.9117337493313471,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-076",
+      "low": 1.1659006304398645e-05,
+      "high": 0.9999901056289673,
+      "delta": 0.9999784466226629,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-078",
+      "low": 0.00032027665292844176,
+      "high": 0.9998863935470581,
+      "delta": 0.9995661168941297,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-080",
+      "low": 0.993540346622467,
+      "high": 1.0,
+      "delta": 0.006459653377532959,
+      "passed": false
+    },
+    {
+      "id": "v2-trait-082",
+      "low": 4.131213245273102e-06,
+      "high": 0.16440793871879578,
+      "delta": 0.1644038075055505,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-084",
+      "low": 1.9141905340802623e-06,
+      "high": 0.9572351574897766,
+      "delta": 0.9572332432992425,
+      "passed": true
+    },
+    {
+      "id": "v2-trait-086",
+      "low": 0.990364134311676,
+      "high": 0.999995231628418,
+      "delta": 0.009631097316741943,
+      "passed": false
+    },
+    {
+      "id": "v2-trait-088",
+      "low": 0.00378597155213356,
+      "high": 0.9999885559082031,
+      "delta": 0.9962025843560696,
+      "passed": true
+    }
+  ],
+  "gates": {
+    "suite_shape": true,
+    "output_contract": true,
+    "g0_total": true,
+    "daily": false,
+    "social": true,
+    "personality": true,
+    "memory": true,
+    "g0_order": true,
+    "life_total": true,
+    "life_categories": false,
+    "life_order": true
+  },
+  "numeric_gates_passed": false,
+  "independent_acceptance_claim": false,
+  "seconds": 48.08117470005527
+}

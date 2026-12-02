@@ -1,0 +1,36 @@
+name: Source checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-source:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.14.0'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install frontend dependencies
+        run: npm ci
+      - name: Build frontend
+        run: npm run build
+      - name: Install rule-test runner
+        run: python -m pip install pytest==9.1.1
+      - name: Rule and local service tests (no model download)
+        run: python -B -m pytest -q --basetemp=.cache/pytest/ci
+      - name: Repository and documentation checks
+        run: node scripts/check-repository.mjs

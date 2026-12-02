@@ -1,0 +1,2361 @@
+[
+  {
+    "id": "bed",
+    "file": "models/bed.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 7692,
+    "triangles": 120,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.2999999523162842,
+      1.0049999886751175,
+      2.1500000953674316
+    ],
+    "sha256": "98386542796ba0182a8c8df1446d5c68330f0ae7d0f3884ee92781ced676432c"
+  },
+  {
+    "id": "fridge",
+    "file": "models/fridge.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 3804,
+    "triangles": 48,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.800000011920929,
+      1.639999978542328,
+      0.7524999976158142
+    ],
+    "sha256": "cbc6d4235066a5885f1f138d9e597929354082d9d0ba02b7202cd3574b2357ce"
+  },
+  {
+    "id": "stove",
+    "file": "models/stove.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 12932,
+    "triangles": 404,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.8399999737739563,
+      0.9400000047683714,
+      0.7700000107288361
+    ],
+    "sha256": "daa55b4ff5f92072a4d156857e75c722b4a139b98b6f12cd4b53c40380184560"
+  },
+  {
+    "id": "table",
+    "file": "models/table.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 4452,
+    "triangles": 60,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.100000023841858,
+      0.8099999952316286,
+      0.800000011920929
+    ],
+    "sha256": "1bfc8ece04a7b800c56c266838270035910a48ebae7514620f4a9a617877b22e"
+  },
+  {
+    "id": "chair",
+    "file": "models/chair.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 5044,
+    "triangles": 72,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.5,
+      1.0000000023841857,
+      0.5200000107288361
+    ],
+    "sha256": "b6c3cc2004af3efe0a2ba9c8942073f91c3aef79fb4fe3de666b6fa018d14bdc"
+  },
+  {
+    "id": "toilet",
+    "file": "models/toilet.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 6560,
+    "triangles": 204,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.5799999833106995,
+      0.7500000017881393,
+      0.7763999998569489
+    ],
+    "sha256": "ae4e84a8502bd5d23bcc0689d70905473a91b400f50d10387958b30860f1b546"
+  },
+  {
+    "id": "shower",
+    "file": "models/shower.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 6956,
+    "triangles": 152,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.8999999761581421,
+      1.932500006556511,
+      0.9024999737739563
+    ],
+    "sha256": "b67706a41dedf2ddfb88a5fbd50c9a2667bccadcb006bb6ef371df713c5dd798"
+  },
+  {
+    "id": "sofa",
+    "file": "models/sofa.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 7028,
+    "triangles": 108,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.7200000286102295,
+      1.0000000023841857,
+      0.8199999928474426
+    ],
+    "sha256": "9a3d8ab199ef2315790ae51ead4728997e6182c55e8fff6f9a9ef7ce7e8009e2"
+  },
+  {
+    "id": "tv",
+    "file": "models/tv.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 7572,
+    "triangles": 164,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.75,
+      0.8500000298023225,
+      0.44999998807907104
+    ],
+    "sha256": "c9724107eb5660913d935ceb0602cedf52424ae59909e65fc898ac21ff473f5e"
+  },
+  {
+    "id": "shelf",
+    "file": "models/shelf.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 15480,
+    "triangles": 264,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.8999999761581421,
+      1.7050000667572025,
+      0.35249999165534973
+    ],
+    "sha256": "65a584e7a2644de4bce3d3d5e5227826442a243acfced50514d5c07ec7737ade"
+  },
+  {
+    "id": "workbench",
+    "file": "models/workbench.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 5752,
+    "triangles": 84,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.399999976158142,
+      0.9450000023841856,
+      0.800000011920929
+    ],
+    "sha256": "712d1e7b741b9f712efcb2b120dbb572be92140a64701de447970c66c74995bd"
+  },
+  {
+    "id": "counter",
+    "file": "models/counter.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 13120,
+    "triangles": 404,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.7999999523162842,
+      1.2150000298023225,
+      0.75
+    ],
+    "sha256": "f9946b38a785d62ea9db91b7ed5450d83e91ac16d55a4aec5b6b294851b03a50"
+  },
+  {
+    "id": "crib",
+    "file": "models/crib.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 21952,
+    "triangles": 384,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.3049999475479126,
+      1.0049999886751175,
+      1.899999976158142
+    ],
+    "sha256": "f6af298ff4da77faacfb233ca89a1e6010e5f95bc06460b6d0167694ac9c6460"
+  },
+  {
+    "id": "care",
+    "file": "models/care.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 6368,
+    "triangles": 96,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1,
+      1.0599999535083775,
+      0.6499999761581421
+    ],
+    "sha256": "902ea96d5c04bf2e7e9232be3d8480c92d09e4e47168f1feeac20fd30a4f79b7"
+  },
+  {
+    "id": "desk",
+    "file": "models/desk.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 6804,
+    "triangles": 116,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.100000023841858,
+      1.2699999690055845,
+      0.6499999761581421
+    ],
+    "sha256": "575cc49919af3094ff3a5a33d1f50f7e5e3f2762c91541199d0e5c11a94945f3"
+  },
+  {
+    "id": "memorial",
+    "file": "models/memorial.glb",
+    "sources": [
+      "output/imagegen/furniture.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 3168,
+    "triangles": 44,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.75,
+      0.8749999986588954,
+      0.550000011920929
+    ],
+    "sha256": "d5a9d848d7719865e5dc9022d7516c40d7c2ba0128252b04e1111330829f7aad"
+  },
+  {
+    "id": "bench",
+    "file": "models/bench.glb",
+    "sources": [
+      "output/imagegen/town-flat.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 5056,
+    "triangles": 72,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.5,
+      1.0000000023841857,
+      0.6200000047683716
+    ],
+    "sha256": "106c51b361382b378eb67cbf1bc513e5892847e18fec229b6268c51f60eb68f4"
+  },
+  {
+    "id": "building-house-0",
+    "file": "models/building-house-0.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 89428,
+    "triangles": 1568,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.64847469329834,
+      5.435000076889992,
+      9.206971168518066
+    ],
+    "sha256": "631dea73a587c3fa78569a2fc69dc03e8c39541a0cec50cf3303d92fcaba623a"
+  },
+  {
+    "id": "building-house-1",
+    "file": "models/building-house-1.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 78960,
+    "triangles": 1376,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.574999809265137,
+      4.685000076889992,
+      8.514999866485596
+    ],
+    "sha256": "12049174cc8f1a034b0a247022e0edfa065e6645e1e450c3c0891f7eaecedf2e"
+  },
+  {
+    "id": "building-house-2",
+    "file": "models/building-house-2.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 74472,
+    "triangles": 1292,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.651092529296875,
+      6.185000076889992,
+      8.664999961853027
+    ],
+    "sha256": "37e6ee05aa76922e4c64549ebd497879de0859a5379ae9eb74035f4b4a909ad9"
+  },
+  {
+    "id": "building-house-3",
+    "file": "models/building-house-3.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 89856,
+    "triangles": 1576,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.57321548461914,
+      5.335000172257423,
+      9.175889015197754
+    ],
+    "sha256": "ec4a024fd310e27729583bc249a8ac45749b8840e75ae2b40e3aae8889afd7f1"
+  },
+  {
+    "id": "building-house-4",
+    "file": "models/building-house-4.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 75476,
+    "triangles": 1308,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.474999904632568,
+      5.935000076889992,
+      8.635000228881836
+    ],
+    "sha256": "ceb94cc5e246e0e4a6eb7857bfdda43148d7680e0045de9873c7c1c4ed95d692"
+  },
+  {
+    "id": "building-house-5",
+    "file": "models/building-house-5.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 79612,
+    "triangles": 1388,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.574999809265137,
+      4.6349998861551285,
+      9.056971073150635
+    ],
+    "sha256": "6ad853f2279f93dfed89b9c5be2fd02ee17fdb9f7f1402c5750d26724946ff1b"
+  },
+  {
+    "id": "building-house-6",
+    "file": "models/building-house-6.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 93572,
+    "triangles": 1644,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      10.540719032287598,
+      5.28499998152256,
+      8.664999961853027
+    ],
+    "sha256": "fd102082be0d72b3639cc994d09487c5db54cc0a6473294aaae38885284ea9d1"
+  },
+  {
+    "id": "building-shop",
+    "file": "models/building-shop.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 74512,
+    "triangles": 1292,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      9.648692607879639,
+      5.53499998152256,
+      9.642499923706055
+    ],
+    "sha256": "16da1fcc478a79067cd34151c861f0d9707ae162f6cd503172e1d19174d01989"
+  },
+  {
+    "id": "building-cafe",
+    "file": "models/building-cafe.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 81548,
+    "triangles": 1424,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      9.574999809265137,
+      5.1349998861551285,
+      9.492499828338623
+    ],
+    "sha256": "644851cb647103e58059fb3356a828123ef623ffd29401e6ac27eb60a12c1ae9"
+  },
+  {
+    "id": "building-workshop",
+    "file": "models/building-workshop.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 91992,
+    "triangles": 1600,
+    "draws": 6,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      13.474999904632568,
+      6.9449998289346695,
+      11.612500190734863
+    ],
+    "sha256": "3f2e587137ada2ee6ebbad86b45883b6945d25ef554fb5502b52cceafba2a76f"
+  },
+  {
+    "id": "environment-old-town",
+    "file": "models/environment-old-town.glb",
+    "sources": [
+      "output/imagegen/rework-town.png",
+      "output/imagegen/rework-materials.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 3207124,
+    "triangles": 61374,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      99.29999923706055,
+      15.827472925186157,
+      95.53315353393555
+    ],
+    "sha256": "1001e6bbc38fdb39c340a45cef851dace21ea80886389f3d55009c1d4f459211"
+  },
+  {
+    "id": "tree",
+    "file": "models/tree.glb",
+    "sources": [
+      "output/imagegen/town-flat.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 2812,
+    "triangles": 40,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.839243233203888,
+      3.6500000953674316,
+      1.4435955286026
+    ],
+    "sha256": "b50a057b5ae7e1c7dfc0751280d046efa7fe3eac3d96ac76f682070770a8681c"
+  },
+  {
+    "id": "lamp",
+    "file": "models/lamp.glb",
+    "sources": [
+      "output/imagegen/town-flat.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 2932,
+    "triangles": 40,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      0.5400000214576721,
+      3.229999995231628,
+      0.5400000214576721
+    ],
+    "sha256": "a31c85a4f9ebd5c2b3285d144885983d2443be5074ca0698566b8070ba67d3ab"
+  },
+  {
+    "id": "rock",
+    "file": "models/rock.glb",
+    "sources": [
+      "output/imagegen/town-flat.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 6748,
+    "triangles": 240,
+    "draws": 1,
+    "bones": 0,
+    "animations": [],
+    "bounds": [
+      1.199999988079071,
+      0.7160000056028366,
+      0.800000011920929
+    ],
+    "sha256": "0987471bfd64ce61dd6365da68b29e0a61ff48429c83b4a88244c7a2ea9e963f"
+  },
+  {
+    "id": "resident-0-infant",
+    "file": "models/resident-0-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 136872,
+    "triangles": 4178,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2525880038738251,
+      0.5668696165084839,
+      0.2197384312748909
+    ],
+    "sha256": "c61a3e6a511cae5b493ff29a44cb851517293ff7314cbbf9fe852ffa6b359de8"
+  },
+  {
+    "id": "resident-1-infant",
+    "file": "models/resident-1-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 114788,
+    "triangles": 3422,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.27081599831581116,
+      0.6077777445316315,
+      0.23559584468603134
+    ],
+    "sha256": "4ac459f0b79e80d2c4366bb785da57cd09c8067afd7611a629188e03b8977249"
+  },
+  {
+    "id": "resident-2-infant",
+    "file": "models/resident-2-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 136884,
+    "triangles": 4178,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2577959895133972,
+      0.5785576477646828,
+      0.22426911443471909
+    ],
+    "sha256": "d61eaca9817cc50fed747b15e0242000883a8545bffaf0f8abc8a8c58c626b99"
+  },
+  {
+    "id": "resident-3-infant",
+    "file": "models/resident-3-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 136952,
+    "triangles": 4178,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2760239839553833,
+      0.6194657757878304,
+      0.24012652784585953
+    ],
+    "sha256": "a356140de9801b7fd09581a6074a06cd68174e28ad281c08fa7b2f0581bee593"
+  },
+  {
+    "id": "resident-4-infant",
+    "file": "models/resident-4-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 144252,
+    "triangles": 4430,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2525880038738251,
+      0.5668696165084839,
+      0.2460273578763008
+    ],
+    "sha256": "4ce6029ccb6651883b3b5fff656e59a239738b5bc212157da63454bfbbf6190e"
+  },
+  {
+    "id": "resident-5-infant",
+    "file": "models/resident-5-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 240252,
+    "triangles": 7706,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2656079828739166,
+      0.5960897207260132,
+      0.23215584456920624
+    ],
+    "sha256": "87b7bacad37b5a47720a8af24ac0a0dbd51e3a089b9798eb7ef5a7e4dfdd9eed"
+  },
+  {
+    "id": "resident-6-infant",
+    "file": "models/resident-6-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 136948,
+    "triangles": 4178,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2682119905948639,
+      0.6407560557126999,
+      0.23333049565553665
+    ],
+    "sha256": "e6ff9a1fc01c37a42aa2e517664929500f49b09ff2cdc554983d1cca0f7eefa5"
+  },
+  {
+    "id": "resident-7-infant",
+    "file": "models/resident-7-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 129464,
+    "triangles": 3926,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.2603999972343445,
+      0.5844016894698143,
+      0.24401885271072388
+    ],
+    "sha256": "4c34dd8c06b0a36402f745ea3301baac235e4c7927dfa93dc2d01898e2f44359"
+  },
+  {
+    "id": "resident-8-infant",
+    "file": "models/resident-8-infant.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 114784,
+    "triangles": 3422,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.25519201159477234,
+      0.5727136582136154,
+      0.2220037803053856
+    ],
+    "sha256": "9fc81ffd70cf58fa25727c8febb068762b970de6701ba9b3d48aa5822d4484a2"
+  },
+  {
+    "id": "resident-0-toddler",
+    "file": "models/resident-0-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 261968,
+    "triangles": 8022,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4204401671886444,
+      0.9025630364194512,
+      0.26912571489810944
+    ],
+    "sha256": "f187799c7c8ff5464ba93baecbd3359303d9abd90d25700a78b61eb15f083b96"
+  },
+  {
+    "id": "resident-1-toddler",
+    "file": "models/resident-1-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 239796,
+    "triangles": 7266,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5493896007537842,
+      0.9676964851096272,
+      0.2932753711938858
+    ],
+    "sha256": "8f718017ec4b3c8fe6b7400de3cc8b7a6a7ff69799ac82e77ad84bd6b062e0c6"
+  },
+  {
+    "id": "resident-2-toddler",
+    "file": "models/resident-2-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 263896,
+    "triangles": 8078,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4112294614315033,
+      0.9211725927889347,
+      0.2808433547616005
+    ],
+    "sha256": "faba8c20f8335bc378dd980f2b8c57dae83439ffa980ca1a5cf4eacbe841725c"
+  },
+  {
+    "id": "resident-3-toddler",
+    "file": "models/resident-3-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 269884,
+    "triangles": 8274,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.43552038073539734,
+      0.9863060424104333,
+      0.2940961495041847
+    ],
+    "sha256": "2c838427f27938a3bfe715847f97850b9b7c358bbe789cc82cde122963c3bc23"
+  },
+  {
+    "id": "resident-4-toddler",
+    "file": "models/resident-4-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 272448,
+    "triangles": 8334,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4204401671886444,
+      0.9025630364194512,
+      0.3040188103914261
+    ],
+    "sha256": "e4aa9cf67f35b879b190e0fe368e84f3dcd4b4aaadb097ed2be7a06e102f7466"
+  },
+  {
+    "id": "resident-5-toddler",
+    "file": "models/resident-5-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 365252,
+    "triangles": 11550,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4881657063961029,
+      0.9490869287401438,
+      0.2841630131006241
+    ],
+    "sha256": "cc8ab5def57dbb01673c577350c72537eb6afb1b969b30e38b67b0cf5498c40b"
+  },
+  {
+    "id": "resident-6-toddler",
+    "file": "models/resident-6-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 261940,
+    "triangles": 8022,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.44179630279541016,
+      0.9968247814103961,
+      0.2857726663351059
+    ],
+    "sha256": "6fe89d03b6a96a131873738308064bcf90742a4747ddf252a6b10a03ee870c76"
+  },
+  {
+    "id": "resident-7-toddler",
+    "file": "models/resident-7-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 254524,
+    "triangles": 7770,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4785938262939453,
+      0.9304773714393377,
+      0.2781137004494667
+    ],
+    "sha256": "bdd629e76b197df286b43767f4846a69cf347493d1510558a36a3578258f9ab4"
+  },
+  {
+    "id": "resident-8-toddler",
+    "file": "models/resident-8-toddler.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 214808,
+    "triangles": 6474,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4203498661518097,
+      0.9118678141385317,
+      0.2719001993536949
+    ],
+    "sha256": "5ae26f3227582b529aa19db61197b59e76042366404ebf61bd7d9a75ae824d8c"
+  },
+  {
+    "id": "resident-0-child",
+    "file": "models/resident-0-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 261884,
+    "triangles": 8022,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.46021151542663574,
+      1.1907998928800225,
+      0.27090027183294296
+    ],
+    "sha256": "22c3e4d8b5ab61a448cdd703b607911a47f66af06cde19a0dc4f2ae787a358f8"
+  },
+  {
+    "id": "resident-1-child",
+    "file": "models/resident-1-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 239776,
+    "triangles": 7266,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.6013588309288025,
+      1.2767338128760457,
+      0.3132242262363434
+    ],
+    "sha256": "fff70cc3661e4b35388f7b2b2f78f2bcf22dcec9bd8d2f0b3dec2a429a7848cf"
+  },
+  {
+    "id": "resident-2-child",
+    "file": "models/resident-2-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 263852,
+    "triangles": 8078,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.45012956857681274,
+      1.215352389961481,
+      0.29233218729496
+    ],
+    "sha256": "8576f31b1257bd957019cdd8e51aec97ff7a68f1b741ea6e5f80df5a2f59a600"
+  },
+  {
+    "id": "resident-3-child",
+    "file": "models/resident-3-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 273408,
+    "triangles": 8334,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4767182767391205,
+      1.3012864300981164,
+      0.29603536427021027
+    ],
+    "sha256": "b5bec1b9900cfc7422dc087f86932b2d6368b992e1b149bbabb37b0b4f3f3f1a"
+  },
+  {
+    "id": "resident-4-child",
+    "file": "models/resident-4-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 275888,
+    "triangles": 8394,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.46021151542663574,
+      1.1907998928800225,
+      0.3065117299556732
+    ],
+    "sha256": "af8bab109b3ee1d1dfc08c4ec246bec2084b970510864b0751c57951a8f57cc1"
+  },
+  {
+    "id": "resident-5-child",
+    "file": "models/resident-5-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 365292,
+    "triangles": 11550,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5343434810638428,
+      1.2521813157945871,
+      0.28660914301872253
+    ],
+    "sha256": "34ffdf02f9271d0a11f6cdaaaf1bc8c0cfcb5f64aef5846046edb13b281713fa"
+  },
+  {
+    "id": "resident-6-child",
+    "file": "models/resident-6-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 265488,
+    "triangles": 8082,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.4835878014564514,
+      1.3021122617647052,
+      0.2876570001244545
+    ],
+    "sha256": "57b18e4cffc7404773e49262094cd95dcf3ac65d52eec1c49b8f0c6ab43dc1f1"
+  },
+  {
+    "id": "resident-7-child",
+    "file": "models/resident-7-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 254496,
+    "triangles": 7770,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5238661766052246,
+      1.2276286985725164,
+      0.2809893488883972
+    ],
+    "sha256": "c9950c4ab5d27eeb35d23c08db4c5b602c0db03da53dd6920f8fa5cbd71e156a"
+  },
+  {
+    "id": "resident-8-child",
+    "file": "models/resident-8-child.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 214808,
+    "triangles": 6474,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.46011266112327576,
+      1.2030760813504457,
+      0.2736930549144745
+    ],
+    "sha256": "e682ec975fb86d3c90e8beee57ff53368d0ca78f65be0159d4f619b336286425"
+  },
+  {
+    "id": "resident-0-teen",
+    "file": "models/resident-0-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 261884,
+    "triangles": 8022,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.517027735710144,
+      1.5667037377133965,
+      0.2771112620830536
+    ],
+    "sha256": "0f8e0da2459fe357917be8bfec3863aae85fbf81a59c87372693a6d5788c0b60"
+  },
+  {
+    "id": "resident-1-teen",
+    "file": "models/resident-1-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 239788,
+    "triangles": 7266,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.6756007075309753,
+      1.6833729282952845,
+      0.3459877371788025
+    ],
+    "sha256": "cf76513cf6fc65d8671532dd51c22edc58e244a40d3fdb2efd2924db34ed1e6c"
+  },
+  {
+    "id": "resident-2-teen",
+    "file": "models/resident-2-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 263904,
+    "triangles": 8078,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5057010650634766,
+      1.5990069843828678,
+      0.30874480307102203
+    ],
+    "sha256": "9f4ae28f07b3e75e645907be772c65643ff79093cb657fc773702c504ed3d6ef"
+  },
+  {
+    "id": "resident-3-teen",
+    "file": "models/resident-3-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 273484,
+    "triangles": 8334,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.535572350025177,
+      1.7120680520310998,
+      0.30282261967658997
+    ],
+    "sha256": "cf48abf69a3c386f67e0594167759427164aa443e5a90888f2a1bcc9e71edeb3"
+  },
+  {
+    "id": "resident-4-teen",
+    "file": "models/resident-4-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 275888,
+    "triangles": 8394,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.517027735710144,
+      1.5667037377133965,
+      0.3152369558811188
+    ],
+    "sha256": "68f982e38052a1fd86162a1b3175f12daa5fa025029d1d4959994c17e59e3f9a"
+  },
+  {
+    "id": "resident-5-teen",
+    "file": "models/resident-5-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 365312,
+    "triangles": 11550,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.6003118753433228,
+      1.6474616769701242,
+      0.3118421882390976
+    ],
+    "sha256": "a727d180c9017ad87d58c4604b862af96219bba647156ecbb76a335c6c456cb5"
+  },
+  {
+    "id": "resident-6-teen",
+    "file": "models/resident-6-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 265480,
+    "triangles": 8082,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5432899594306946,
+      1.6985429925844073,
+      0.2942521721124649
+    ],
+    "sha256": "250b8a51aa3f83e611e7a24d4647e7f59653d0a495036bf1d10e133276d1fa98"
+  },
+  {
+    "id": "resident-7-teen",
+    "file": "models/resident-7-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 254556,
+    "triangles": 7770,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5885410308837891,
+      1.61515854857862,
+      0.30572764575481415
+    ],
+    "sha256": "07a49c5b9fc4019d34be2937eee3a65678064729615bac08f357c4615d8589d7"
+  },
+  {
+    "id": "resident-8-teen",
+    "file": "models/resident-8-teen.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 214848,
+    "triangles": 6474,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5169166922569275,
+      1.5828554201871157,
+      0.2799680754542351
+    ],
+    "sha256": "245705c675dc47257a4eacad9db3768fe9a4f4db8c904f1006144435e28e2a5f"
+  },
+  {
+    "id": "resident-0-adult",
+    "file": "models/resident-0-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 261900,
+    "triangles": 8022,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5681623220443726,
+      1.7486078152433038,
+      0.29535438120365143
+    ],
+    "sha256": "acb3e9e322d20f1815d6dc4a07d8ab3c7707835cf43b5438d3b821f6ac57d8c5"
+  },
+  {
+    "id": "resident-1-adult",
+    "file": "models/resident-1-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 248044,
+    "triangles": 7530,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.7424183487892151,
+      1.8839036661665887,
+      0.37547485530376434
+    ],
+    "sha256": "fb9e8397ddfb40379a0f147f10676532042f92bdf4be7902a63199d09143f2ba"
+  },
+  {
+    "id": "resident-2-adult",
+    "file": "models/resident-2-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 263872,
+    "triangles": 8078,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5557155609130859,
+      1.7846616245806217,
+      0.32825231552124023
+    ],
+    "sha256": "7afd9644cde9892008be42b0fb85cd37b82b927b65b2a7f63b384167649fa06d"
+  },
+  {
+    "id": "resident-3-adult",
+    "file": "models/resident-3-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 273416,
+    "triangles": 8334,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5885410308837891,
+      1.9108497807756066,
+      0.31263467669487
+    ],
+    "sha256": "e7d8280114ad33c0b0769ae23d8cb7fd52239b4c2e6e044c85b1e025103389bc"
+  },
+  {
+    "id": "resident-4-adult",
+    "file": "models/resident-4-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 275904,
+    "triangles": 8394,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5681623220443726,
+      1.7486078152433038,
+      0.3247663974761963
+    ],
+    "sha256": "a2603824f58b4fc80301bd586007fdc8c73cbf4d046167c1577335e31192e220"
+  },
+  {
+    "id": "resident-5-adult",
+    "file": "models/resident-5-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 373596,
+    "triangles": 11814,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.6596834063529968,
+      1.8420401429757476,
+      0.33804328739643097
+    ],
+    "sha256": "a830be6abee8709ac0dd5bd794b63266c9ea28b5f85e766603c8e2232ced5b09"
+  },
+  {
+    "id": "resident-6-adult",
+    "file": "models/resident-6-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 265444,
+    "triangles": 8082,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5970219969749451,
+      1.8889738721773028,
+      0.3108503222465515
+    ],
+    "sha256": "b2b36e258c72c9371c1df8831a5132f508d78daacc3573fea110dea5899d7573"
+  },
+  {
+    "id": "resident-7-adult",
+    "file": "models/resident-7-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 262800,
+    "triangles": 8034,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.646748423576355,
+      1.8059216691181064,
+      0.33141499757766724
+    ],
+    "sha256": "4417c0a0bbcfa4b4f50540d0e2db77f6f372c54ab76013464cd8e4c542c857db"
+  },
+  {
+    "id": "resident-8-adult",
+    "file": "models/resident-8-adult.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 214800,
+    "triangles": 6474,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5680403113365173,
+      1.7666346598416567,
+      0.29576049745082855
+    ],
+    "sha256": "6909180acf04b44cbf9c11defc6d8f69794751f5e50f9bee0f9a3202edb31080"
+  },
+  {
+    "id": "resident-0-elder",
+    "file": "models/resident-0-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 261920,
+    "triangles": 8022,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5681623220443726,
+      1.6720511326566339,
+      0.29535438120365143
+    ],
+    "sha256": "914b32df147cc3464ccc962b6da121906b9a50226c6c26bc88e2c0e8e0838f59"
+  },
+  {
+    "id": "resident-1-elder",
+    "file": "models/resident-1-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 248088,
+    "triangles": 7530,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.7424183487892151,
+      1.8018223482649773,
+      0.37547485530376434
+    ],
+    "sha256": "500b04ce42f08cfc89c73078449370a95cf2aa4e1c791b614a5d8e6a76c2d9c3"
+  },
+  {
+    "id": "resident-2-elder",
+    "file": "models/resident-2-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 263872,
+    "triangles": 8078,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5557155609130859,
+      1.7065263725817204,
+      0.32825231552124023
+    ],
+    "sha256": "df5096d7d471b8d5fdf92739fdf6b5ec19fedfa55536a6dd45efbe470b177eb7"
+  },
+  {
+    "id": "resident-3-elder",
+    "file": "models/resident-3-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 273480,
+    "triangles": 8334,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5885410308837891,
+      1.8271898934617639,
+      0.31360428035259247
+    ],
+    "sha256": "9e6330a404c65bce9ad6e41294b7ffa307a5cdda7aa6085dc9f5e6c9a8108bd1"
+  },
+  {
+    "id": "resident-4-elder",
+    "file": "models/resident-4-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 275924,
+    "triangles": 8394,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5681623220443726,
+      1.6720511326566339,
+      0.32601284980773926
+    ],
+    "sha256": "6c458884e9943d25e9bf7e7b240353eb5bb7f36fe2b02bb4de990020e88084d4"
+  },
+  {
+    "id": "resident-5-elder",
+    "file": "models/resident-5-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 373600,
+    "triangles": 11814,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.6596834063529968,
+      1.7615371560677886,
+      0.33804328739643097
+    ],
+    "sha256": "a22d127cc13e46afdd13c7bd40dc4d0e45974b7dd41083fce784d152a778e276"
+  },
+  {
+    "id": "resident-6-elder",
+    "file": "models/resident-6-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 265492,
+    "triangles": 8082,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5970219969749451,
+      1.8072925014421344,
+      0.3108503222465515
+    ],
+    "sha256": "442615ec15e28017fe0e91478cebd839ef85ccad71c60f0538cf54f72aaa5728"
+  },
+  {
+    "id": "resident-7-elder",
+    "file": "models/resident-7-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 262844,
+    "triangles": 8034,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.646748423576355,
+      1.7269972516223788,
+      0.33141499757766724
+    ],
+    "sha256": "4d17f5aac017e8bbaacbd72082f82695e503c9a1f37cb32abd66f33908bebe46"
+  },
+  {
+    "id": "resident-8-elder",
+    "file": "models/resident-8-elder.glb",
+    "sources": [
+      "output/imagegen/rework-residents.png",
+      "output/imagegen/rework-materials.png",
+      "output/imagegen/rework-life-stages.png"
+    ],
+    "material": "art/paint-atlas.webp",
+    "method": "authored 3D geometry, UV atlas and rig derived from inspected Sub2 references; welded identical vertices; original float32 positions and skeleton preserved; normals/colors/weights stored at 8-bit and UV at 16-bit using KHR_mesh_quantization",
+    "bytes": 214856,
+    "triangles": 6474,
+    "draws": 1,
+    "bones": 16,
+    "animations": [
+      "idle",
+      "walk",
+      "sit",
+      "eat",
+      "chat",
+      "work",
+      "sleep",
+      "care",
+      "study"
+    ],
+    "bounds": [
+      0.5680403113365173,
+      1.6892888117581606,
+      0.29576049745082855
+    ],
+    "sha256": "73eb26fa9309756915df9fd387c222e92c8ec880832159fe329a0097c3638ad7"
+  }
+]

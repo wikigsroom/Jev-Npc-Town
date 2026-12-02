@@ -1,0 +1,10 @@
+Social IQa: Commonsense Reasoning about Social Interactions
+Maarten Sap, Hannah Rashkin, Derek Chen, Ronan LeBras, Yejin Choi (2019). EMNLP.
+https://maartensap.com/social-iqa/
+https://aclanthology.org/D19-1454/
+Dataset license: CC-BY-4.0, as declared by https://huggingface.co/datasets/allenai/social_i_qa
+License terms: https://creativecommons.org/licenses/by/4.0/
+Local adaptation uses 3000 randomly sampled TRAIN examples; no published validation or test examples.
+This game does not display or ship the raw dataset. The training records in the source workspace retain the original context and choices.
+Archive source: https://storage.googleapis.com/ai2-mosaic/public/socialiqa/socialiqa-train-dev.zip
+SHA256: ee073914a0fc33265cfbcfc50ec20df9b2e07809c3f420f599138d1f394ef5c3

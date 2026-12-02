@@ -1,0 +1,168 @@
+{
+  "reference_loader": false,
+  "load_seconds": 4.721066700061783,
+  "load_memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7988301824,
+    "kernel_peak_commit_bytes": 4581535744,
+    "groups": [
+      {
+        "commit_limit_bytes": 7988301824,
+        "peak_commit_bytes": 4581535744,
+        "pids": [
+          33936
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 11698176,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 3423686656,
+    "working_set_bytes": 2718322688,
+    "peak_private_bytes": 3423686656,
+    "peak_working_set_bytes": 2718322688,
+    "host": {
+      "available_physical_bytes": 11510681600,
+      "available_commit_bytes": 12658692096
+    },
+    "processes": [
+      {
+        "pid": 33936,
+        "private_bytes": 3423686656,
+        "working_set_bytes": 2718322688,
+        "peak_working_set_bytes": 2726191104
+      }
+    ],
+    "sample_interval_ms": 200
+  },
+  "final_memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7988301824,
+    "kernel_peak_commit_bytes": 4581535744,
+    "groups": [
+      {
+        "commit_limit_bytes": 7988301824,
+        "peak_commit_bytes": 4581535744,
+        "pids": [
+          33936
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 11698176,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 3418378240,
+    "working_set_bytes": 2749173760,
+    "peak_private_bytes": 3423727616,
+    "peak_working_set_bytes": 2752618496,
+    "host": {
+      "available_physical_bytes": 11529641984,
+      "available_commit_bytes": 12624601088
+    },
+    "processes": [
+      {
+        "pid": 33936,
+        "private_bytes": 3418378240,
+        "working_set_bytes": 2749173760,
+        "peak_working_set_bytes": 2752667648
+      }
+    ],
+    "sample_interval_ms": 200
+  },
+  "choices": [
+    {
+      "id": "read",
+      "probabilities": [
+        0.3632531464099884,
+        0.594914436340332,
+        0.04183237627148628
+      ],
+      "logits": [
+        -5.544273853302002,
+        -5.0509562492370605,
+        -7.705703258514404
+      ],
+      "candidate_ids": [
+        "eat",
+        "read",
+        "walk"
+      ],
+      "source": "model",
+      "provider": "local-nanojev",
+      "seconds": 1.1801933000097051,
+      "prefix_tokens": 56,
+      "candidate_tokens": [
+        16,
+        13,
+        13
+      ],
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 1
+    },
+    {
+      "id": "exercise",
+      "probabilities": [
+        0.03149524703621864,
+        0.9225000143051147,
+        0.046004801988601685
+      ],
+      "logits": [
+        -14.357344627380371,
+        -10.980093955993652,
+        -13.978435516357422
+      ],
+      "candidate_ids": [
+        "sleep",
+        "exercise",
+        "socialize"
+      ],
+      "source": "model",
+      "provider": "local-nanojev",
+      "seconds": 1.0676334999734536,
+      "prefix_tokens": 58,
+      "candidate_tokens": [
+        13,
+        12,
+        16
+      ],
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 2
+    },
+    {
+      "id": "read",
+      "probabilities": [
+        0.03924788162112236,
+        0.9607519507408142,
+        5.862440488613174e-08
+      ],
+      "logits": [
+        -1.5892784595489502,
+        1.6085402965545654,
+        -15.003535270690918
+      ],
+      "candidate_ids": [
+        "school",
+        "read",
+        "play"
+      ],
+      "source": "model",
+      "provider": "local-nanojev",
+      "seconds": 0.888355299946852,
+      "prefix_tokens": 41,
+      "candidate_tokens": [
+        11,
+        11,
+        12
+      ],
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 3
+    }
+  ]
+}

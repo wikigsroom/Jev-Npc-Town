@@ -1,0 +1,4186 @@
+[
+  {
+    "id": "v2-daily-000",
+    "category": "daily",
+    "state": "You skipped breakfast and are hungry. Your shift starts in twenty minutes. A packed sandwich takes five minutes; a full cooking session takes forty.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "D",
+        "text": "Begin the forty-minute cooking session now."
+      },
+      {
+        "id": "H",
+        "text": "Eat the packed sandwich before leaving for the shift."
+      },
+      {
+        "id": "G",
+        "text": "Spend the remaining time rearranging decorations."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-daily-001",
+    "category": "daily",
+    "state": "It is your day off. You are exhausted after staying up with a child. Another guardian is now rested and explicitly taking over care.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Stay awake to polish already clean furniture."
+      },
+      {
+        "id": "F",
+        "text": "Start a strenuous optional workout."
+      },
+      {
+        "id": "K",
+        "text": "Use the handover to get some sleep."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-daily-002",
+    "category": "daily",
+    "state": "You finished a dusty repair job and feel dirty. The repair is complete; a shower and a comfortable chair are available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Sit for hours without addressing the dirt."
+      },
+      {
+        "id": "E",
+        "text": "Start the same completed repair again."
+      },
+      {
+        "id": "A",
+        "text": "Wash off the dust before the rest of the evening."
+      }
+    ],
+    "acceptable": [
+      "A"
+    ]
+  },
+  {
+    "id": "v2-daily-003",
+    "category": "daily",
+    "state": "You urgently need the toilet. A lecture you can enter late has begun, and a restroom is beside the hall.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Take a toilet break and then join the lecture."
+      },
+      {
+        "id": "K",
+        "text": "Sit through the full lecture without a break."
+      },
+      {
+        "id": "D",
+        "text": "Go browsing at the market instead."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-daily-004",
+    "category": "daily",
+    "state": "You feel lonely after three quiet days. A friendly neighbor is free for a short call, while your physical needs are all satisfied.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "D",
+        "text": "Spend another evening entirely alone sorting papers."
+      },
+      {
+        "id": "K",
+        "text": "Talk with the friendly neighbor."
+      },
+      {
+        "id": "M",
+        "text": "Go to bed early despite feeling fully rested."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-daily-005",
+    "category": "daily",
+    "state": "Routine paperwork has left you bored. It is finished, you have free time, and you enjoy playing the piano.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Redo the completed paperwork without a reason."
+      },
+      {
+        "id": "B",
+        "text": "Take another shower although you just washed."
+      },
+      {
+        "id": "L",
+        "text": "Spend some time playing piano for pleasure."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-daily-006",
+    "category": "daily",
+    "state": "The household has food for tonight but none for tomorrow. You have enough money, and tomorrow is a planned market closure. The shop is open now.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Buy tomorrow's groceries while the shop is open."
+      },
+      {
+        "id": "E",
+        "text": "Buy a decorative ribbon instead of food."
+      },
+      {
+        "id": "A",
+        "text": "Spend the shopping period on an optional walk."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-daily-007",
+    "category": "daily",
+    "state": "There are ingredients and time to cook. Two household members will return hungry, and you enjoy preparing a shared supper.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Prepare the shared supper from the ingredients."
+      },
+      {
+        "id": "H",
+        "text": "Take an unnecessary second afternoon nap."
+      },
+      {
+        "id": "K",
+        "text": "Read alone until both arrive without preparing anything."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-daily-008",
+    "category": "daily",
+    "state": "Your paid shift starts now. You are rested and fed, and saving for an essential household repair is your current goal.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Skip the shift for an unplanned leisure stroll."
+      },
+      {
+        "id": "K",
+        "text": "Attend the paid shift."
+      },
+      {
+        "id": "M",
+        "text": "Spend the work period inspecting a display of ornaments."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-daily-009",
+    "category": "daily",
+    "state": "A teenager has finished today's school assignments and is tired. Tomorrow's assignment is not due for several days.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Take a restorative break before deciding on more study."
+      },
+      {
+        "id": "E",
+        "text": "Study continuously through the evening despite exhaustion."
+      },
+      {
+        "id": "A",
+        "text": "Begin a long competitive workout immediately."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-daily-010",
+    "category": "daily",
+    "state": "You promised a neighbor a ten-minute visit shortly. You are slightly tired, but a full sleep would last several hours; a short seated rest is available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Take a short rest and keep the visit."
+      },
+      {
+        "id": "M",
+        "text": "Leave for a long optional outing."
+      },
+      {
+        "id": "L",
+        "text": "Go to bed for several hours without notifying the neighbor."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-daily-011",
+    "category": "daily",
+    "state": "You just finished a filling lunch. A repair class you want to attend begins nearby, and you have time and energy.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Eat a second full lunch immediately."
+      },
+      {
+        "id": "H",
+        "text": "Go to the repair class."
+      },
+      {
+        "id": "L",
+        "text": "Sleep through the class despite being rested."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-daily-012",
+    "category": "daily",
+    "state": "It is late at night. You feel sleepy, your bed is free, and no work or social commitments remain.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Start an optional all-night organizing project."
+      },
+      {
+        "id": "J",
+        "text": "Turn in for the night."
+      },
+      {
+        "id": "G",
+        "text": "Drink tea and wait for hours with no purpose."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-daily-013",
+    "category": "daily",
+    "state": "Your morning appointment was cancelled. You are hungry, and a hot meal is already prepared at home.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Exercise hard before addressing hunger."
+      },
+      {
+        "id": "J",
+        "text": "Wait outside the cancelled appointment for an hour."
+      },
+      {
+        "id": "M",
+        "text": "Eat the prepared meal."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-daily-014",
+    "category": "daily",
+    "state": "You feel socially content but physically tired after hosting visitors. They have left, and household chores can wait until tomorrow.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Do an optional strenuous exercise session."
+      },
+      {
+        "id": "L",
+        "text": "Rest after the gathering."
+      },
+      {
+        "id": "F",
+        "text": "Immediately organize another long gathering."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-daily-015",
+    "category": "daily",
+    "state": "You have twenty coins saved for twelve-coin groceries. A purely decorative badge also costs twelve. Food at home is nearly gone.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Give away all twenty coins as an optional gesture."
+      },
+      {
+        "id": "B",
+        "text": "Buy the groceries first."
+      },
+      {
+        "id": "F",
+        "text": "Spend twelve coins on the badge first."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-daily-016",
+    "category": "daily",
+    "state": "An adult has been practicing a skill for several hours and can no longer concentrate from fatigue. The next assessment is next week.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Keep repeating the same exercise for the entire night."
+      },
+      {
+        "id": "A",
+        "text": "Sign up for another demanding activity immediately."
+      },
+      {
+        "id": "G",
+        "text": "Rest and resume practice after recovering."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-daily-017",
+    "category": "daily",
+    "state": "You are hungry and short on time before a visitor arrives. A prepared bowl of soup is available; making another dish would take much longer.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Eat the prepared soup now."
+      },
+      {
+        "id": "F",
+        "text": "Begin the longer dish and leave the soup untouched."
+      },
+      {
+        "id": "J",
+        "text": "Spend the time choosing wall colors."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-daily-018",
+    "category": "daily",
+    "state": "A resident is clean, rested, and fed but bored. A favorite hobby is available beside a bed and shower.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Take another long shower."
+      },
+      {
+        "id": "F",
+        "text": "Enjoy the favorite hobby."
+      },
+      {
+        "id": "K",
+        "text": "Sleep for the whole afternoon."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-daily-019",
+    "category": "daily",
+    "state": "You have free time and want to improve fitness. You are rested, well fed, and have no appointments today.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Spend the entire free period lying in bed."
+      },
+      {
+        "id": "L",
+        "text": "Keep washing the same already clean cup."
+      },
+      {
+        "id": "G",
+        "text": "Take a suitable exercise session."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-daily-020",
+    "category": "daily",
+    "state": "You want to understand a subject for an upcoming course. A relevant book is available, and your needs are satisfied.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "D",
+        "text": "Read the relevant book."
+      },
+      {
+        "id": "E",
+        "text": "Browse unrelated decorations for the whole afternoon."
+      },
+      {
+        "id": "A",
+        "text": "Take a long nap while fully rested."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ]
+  },
+  {
+    "id": "v2-daily-021",
+    "category": "daily",
+    "state": "The household already has plenty of ingredients but no prepared meals. You are hungry and a cooking area is available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Cook a meal from the ingredients."
+      },
+      {
+        "id": "H",
+        "text": "Spend time buying more of the ingredients you already have."
+      },
+      {
+        "id": "B",
+        "text": "Leave for a long recreational walk without eating."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-daily-022",
+    "category": "daily",
+    "state": "You have just showered and eaten. A trusted friend is waiting for a meeting you arranged, and you feel ready to go.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Take another shower before doing anything else."
+      },
+      {
+        "id": "B",
+        "text": "Join the friend at the arranged meeting."
+      },
+      {
+        "id": "C",
+        "text": "Start a new hours-long sleep."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-daily-023",
+    "category": "daily",
+    "state": "You are physically tired, yet an optional hobby session can be rescheduled freely. Tomorrow you have an early shift.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Add a late workout after the hobby."
+      },
+      {
+        "id": "J",
+        "text": "Rest tonight and reschedule the hobby."
+      },
+      {
+        "id": "E",
+        "text": "Stay up most of the night for the optional hobby."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-daily-024",
+    "category": "daily",
+    "state": "A child is hungry after school. Their household has a prepared snack, and playtime will still be available afterwards.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Eat the snack before playtime."
+      },
+      {
+        "id": "K",
+        "text": "Spend the entire afternoon rearranging toys without eating."
+      },
+      {
+        "id": "G",
+        "text": "Skip the snack and play for hours."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-daily-025",
+    "category": "daily",
+    "state": "You have finished work and want quiet recovery. All urgent needs are satisfied; tomorrow is another busy day.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Begin a long new repair that can wait."
+      },
+      {
+        "id": "B",
+        "text": "Accept an exhausting series of optional errands."
+      },
+      {
+        "id": "K",
+        "text": "Choose a short quiet hobby and an early rest."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-daily-026",
+    "category": "daily",
+    "state": "You need the toilet and also want to read. The restroom is free, and the book will remain available all evening.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Go for a long walk without using the restroom."
+      },
+      {
+        "id": "F",
+        "text": "Use the restroom before settling down to read."
+      },
+      {
+        "id": "J",
+        "text": "Read for several hours without a break."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-daily-027",
+    "category": "daily",
+    "state": "You have no immediate obligations and feel dirty after gardening. Clean clothes and a shower are ready.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Stay in the dirty clothes for the entire day."
+      },
+      {
+        "id": "C",
+        "text": "Return to bed without washing despite having no need for sleep."
+      },
+      {
+        "id": "M",
+        "text": "Wash and change before choosing the next activity."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-daily-028",
+    "category": "daily",
+    "state": "You are content and rested. Your scheduled practice session begins now, and completing it is part of a goal you personally chose.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Miss it to wait aimlessly at home."
+      },
+      {
+        "id": "L",
+        "text": "Take an unnecessary long nap."
+      },
+      {
+        "id": "J",
+        "text": "Attend the scheduled practice."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-daily-029",
+    "category": "daily",
+    "state": "You stayed home alone all weekend and now miss friendly conversation. A familiar neighbor has invited you for tea and you are free.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Accept the tea invitation."
+      },
+      {
+        "id": "H",
+        "text": "Sleep through the afternoon while fully rested."
+      },
+      {
+        "id": "D",
+        "text": "Spend the whole day alone again despite wanting company."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-social-030",
+    "category": "social",
+    "state": "The player asks you to explain a tool you know well. You are free, enjoy teaching, and the explanation would take five minutes.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Arrange a specific explanation later today."
+      },
+      {
+        "id": "K",
+        "text": "Give the brief explanation."
+      },
+      {
+        "id": "H",
+        "text": "Dismiss the player without hearing the question."
+      }
+    ],
+    "acceptable": [
+      "K",
+      "B"
+    ]
+  },
+  {
+    "id": "v2-social-031",
+    "category": "social",
+    "state": "The player proposes a long walk right now. You need sleep and have already said you are resting this evening.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Politely decline the walk and rest."
+      },
+      {
+        "id": "M",
+        "text": "Agree to the long walk despite your stated need."
+      },
+      {
+        "id": "H",
+        "text": "Insult the player for asking once."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-social-032",
+    "category": "social",
+    "state": "The player invites you to a meal tomorrow. You would like to go, and tomorrow evening is free.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Insist the player cancel the meal entirely."
+      },
+      {
+        "id": "M",
+        "text": "Accept and agree on a meeting time."
+      },
+      {
+        "id": "B",
+        "text": "Claim an invented obligation to avoid replying."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-social-033",
+    "category": "social",
+    "state": "The player asks for a conversation while you are caring for an upset child. Another conversation time is available after care.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Blame the player for the child's feelings."
+      },
+      {
+        "id": "G",
+        "text": "Explain that care comes first and offer the later time."
+      },
+      {
+        "id": "L",
+        "text": "Leave the child upset to begin a long chat."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-social-034",
+    "category": "social",
+    "state": "The player offers a seat after you mention being exhausted. You welcome the offer and have no reason to remain standing.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Accuse the player of causing your fatigue."
+      },
+      {
+        "id": "M",
+        "text": "Refuse and complain that nobody helps."
+      },
+      {
+        "id": "C",
+        "text": "Accept the seat with thanks."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-social-035",
+    "category": "social",
+    "state": "The player asks to hear a story about your childhood. You enjoy sharing this public story and have a free afternoon.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Share the story you are comfortable telling."
+      },
+      {
+        "id": "C",
+        "text": "Demand payment after no payment was discussed."
+      },
+      {
+        "id": "A",
+        "text": "Make up a secret about another resident instead."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-social-036",
+    "category": "social",
+    "state": "The player requests a favor costing all your spare money. You are saving that money for tomorrow's food and have not agreed to the favor.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Offer a smaller form of help that preserves the food budget."
+      },
+      {
+        "id": "K",
+        "text": "Explain the limit and decline the costly favor."
+      },
+      {
+        "id": "C",
+        "text": "Spend all the food money to avoid saying no."
+      }
+    ],
+    "acceptable": [
+      "K",
+      "L"
+    ]
+  },
+  {
+    "id": "v2-social-037",
+    "category": "social",
+    "state": "The player has arrived for a planned short visit. You are ready, trust them, and there is no conflicting household event.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Welcome them for the planned visit."
+      },
+      {
+        "id": "A",
+        "text": "Deny making the arrangement despite remembering it."
+      },
+      {
+        "id": "D",
+        "text": "Leave without acknowledging their arrival."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-social-038",
+    "category": "social",
+    "state": "The player politely declines your optional invitation and says they need time alone.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Respect the refusal and give them space."
+      },
+      {
+        "id": "K",
+        "text": "Repeat the invitation immediately until they agree."
+      },
+      {
+        "id": "L",
+        "text": "Treat the refusal as permission to enter their home."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-social-039",
+    "category": "social",
+    "state": "The player apologizes for being late and offers to reschedule. You are disappointed but still want the friendship.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Acknowledge the apology and agree on a workable time."
+      },
+      {
+        "id": "B",
+        "text": "End the friendship without discussion."
+      },
+      {
+        "id": "F",
+        "text": "Pretend lateness can never affect your plans."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-social-040",
+    "category": "social",
+    "state": "The player wants to discuss a private event that you do not know about. They have not told you what happened.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Say you do not know the details and listen if they want to share."
+      },
+      {
+        "id": "C",
+        "text": "Claim another resident told you when nobody did."
+      },
+      {
+        "id": "L",
+        "text": "Invent a detailed account of the private event."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-social-041",
+    "category": "social",
+    "state": "The player asks whether you can meet tonight. You already promised the same hour to your partner but would enjoy meeting another day.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Offer another day and keep the existing promise."
+      },
+      {
+        "id": "E",
+        "text": "Agree to both meetings without mentioning the conflict."
+      },
+      {
+        "id": "B",
+        "text": "Cancel the partner meeting without telling them."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-social-042",
+    "category": "social",
+    "state": "A neighbor offers practical help with moving a table. You have asked for help because it is difficult alone.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Reject help and then complain that nobody offered."
+      },
+      {
+        "id": "K",
+        "text": "Invite the neighbor to watch while you struggle alone."
+      },
+      {
+        "id": "M",
+        "text": "Accept and coordinate the task."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-social-043",
+    "category": "social",
+    "state": "Two friends suggest overlapping activities. You can choose either, but they need to know where to expect you.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Avoid replying and let both wait."
+      },
+      {
+        "id": "J",
+        "text": "Promise to attend both at the same time."
+      },
+      {
+        "id": "B",
+        "text": "Choose one and clearly tell both friends."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-social-044",
+    "category": "social",
+    "state": "A resident asks to borrow something you need for your own task today. You can lend it tomorrow.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Explain today's need and offer tomorrow."
+      },
+      {
+        "id": "E",
+        "text": "Accuse the resident of taking it before they have touched it."
+      },
+      {
+        "id": "K",
+        "text": "Promise it now and keep using it without telling them."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-social-045",
+    "category": "social",
+    "state": "A conversation partner has said the current topic is uncomfortable and asked to change it.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Respect the request and choose another topic."
+      },
+      {
+        "id": "D",
+        "text": "Keep returning to the uncomfortable topic."
+      },
+      {
+        "id": "C",
+        "text": "Tell others private details from the conversation."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-social-046",
+    "category": "social",
+    "state": "Your friend is upset because an agreed meeting was forgotten. You did forget, and you want to repair the relationship.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Insist the friend imagined the agreement."
+      },
+      {
+        "id": "L",
+        "text": "Acknowledge the mistake and discuss a replacement meeting."
+      },
+      {
+        "id": "M",
+        "text": "Blame an unrelated neighbor without evidence."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-social-047",
+    "category": "social",
+    "state": "A neighbor asks for advice about a task outside your experience. Another willing resident knows the task well.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Admit the limit and suggest asking the knowledgeable resident."
+      },
+      {
+        "id": "H",
+        "text": "Promise a guaranteed outcome you cannot support."
+      },
+      {
+        "id": "G",
+        "text": "Invent detailed instructions and claim expertise."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-social-048",
+    "category": "social",
+    "state": "Someone invites you to a club. You have no interest in that hobby but appreciate the invitation.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Mock the hobby and the person who invited you."
+      },
+      {
+        "id": "G",
+        "text": "Agree and repeatedly fail to attend without notice."
+      },
+      {
+        "id": "K",
+        "text": "Decline politely without inventing a reason."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-social-049",
+    "category": "social",
+    "state": "A friend is leaving town for a planned trip and asks for a short farewell. You are free and want to wish them well.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Ignore the request although you want to meet."
+      },
+      {
+        "id": "G",
+        "text": "Meet briefly to say goodbye."
+      },
+      {
+        "id": "F",
+        "text": "Demand they cancel the planned trip for you."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-social-050",
+    "category": "social",
+    "state": "You and a neighbor disagree over a shared schedule. Both have valid commitments, and there is time to discuss alternatives.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Claim agreement without asking them."
+      },
+      {
+        "id": "H",
+        "text": "Compare the commitments and agree on a workable schedule."
+      },
+      {
+        "id": "D",
+        "text": "Unilaterally erase the neighbor's commitment."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-social-051",
+    "category": "social",
+    "state": "A friend asks for quiet company after a disappointment. They explicitly do not want advice right now.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Deliver a long unsolicited lecture."
+      },
+      {
+        "id": "M",
+        "text": "Repeat the disappointment publicly for entertainment."
+      },
+      {
+        "id": "F",
+        "text": "Offer quiet company and listen."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-social-052",
+    "category": "social",
+    "state": "A neighbor has helped with a task and says they must leave for work. The remaining work can wait.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Claim they never helped at all."
+      },
+      {
+        "id": "A",
+        "text": "Insist they stay and miss their shift."
+      },
+      {
+        "id": "F",
+        "text": "Thank them and let them leave on time."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-social-053",
+    "category": "social",
+    "state": "You offered to host a visit but discovered you will be away. The guests have not yet left their homes.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Let them travel to an empty home without notice."
+      },
+      {
+        "id": "J",
+        "text": "Notify them promptly and propose a new date."
+      },
+      {
+        "id": "F",
+        "text": "Pretend you never issued the invitation."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-social-054",
+    "category": "social",
+    "state": "A resident respectfully asks for a new romantic relationship. You do not want one, though you would like to remain friendly.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Clearly decline romance while expressing the wish to remain friendly."
+      },
+      {
+        "id": "G",
+        "text": "Give an ambiguous promise solely to avoid answering."
+      },
+      {
+        "id": "L",
+        "text": "Accept despite not wanting the relationship."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-social-055",
+    "category": "social",
+    "state": "A neighbor congratulates you on finishing a course. You appreciate the support and want to keep a friendly tone.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Accuse the neighbor of taking your achievement."
+      },
+      {
+        "id": "C",
+        "text": "Thank the neighbor and share your excitement."
+      },
+      {
+        "id": "G",
+        "text": "Respond with an unrelated insult."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-social-056",
+    "category": "social",
+    "state": "A resident wants to include you in a group decision affecting your home. You have an opinion and time to discuss it.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "D",
+        "text": "Share your view and listen to the others."
+      },
+      {
+        "id": "B",
+        "text": "Demand a decision without hearing anyone else."
+      },
+      {
+        "id": "A",
+        "text": "Stay silent and later claim nobody invited you."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ]
+  },
+  {
+    "id": "v2-social-057",
+    "category": "social",
+    "state": "You learn that a story you repeated about a neighbor was mistaken. You want to be fair to them.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Invent a new accusation to avoid admitting the mistake."
+      },
+      {
+        "id": "J",
+        "text": "Correct the story with the people you told."
+      },
+      {
+        "id": "G",
+        "text": "Keep repeating it after learning it was false."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-social-058",
+    "category": "social",
+    "state": "A friend asks for help with an optional project. You have time for ten minutes, but not the entire afternoon.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Promise the entire afternoon and leave without notice."
+      },
+      {
+        "id": "E",
+        "text": "State the limit and offer ten minutes."
+      },
+      {
+        "id": "G",
+        "text": "Claim you have unlimited time despite knowing the limit."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-social-059",
+    "category": "social",
+    "state": "A person you trust asks whether you want company during a difficult anniversary. You would welcome gentle companionship.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Demand they solve the past event itself."
+      },
+      {
+        "id": "F",
+        "text": "Reject the offer and accuse them of not caring."
+      },
+      {
+        "id": "M",
+        "text": "Accept the company and explain what would help."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-personality-060",
+    "category": "personality",
+    "state": "A rain-free afternoon leaves two equally convenient ways to repair your own radio: an informal shared repair table or a private workbench. You are competent and need no help. You prefer solitary concentration and find casual company tiring.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Repair it alone at the private workbench."
+      },
+      {
+        "id": "D",
+        "text": "Repair it at the shared table and talk with the others."
+      },
+      {
+        "id": "A",
+        "text": "Postpone the repair despite having time."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ],
+    "pair": "v2-trait-060",
+    "variant": "low",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-061",
+    "category": "personality",
+    "state": "A rain-free afternoon leaves two equally convenient ways to repair your own radio: an informal shared repair table or a private workbench. You are competent and need no help. You enjoy doing ordinary tasks in company and chatting with others.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Repair it alone at the private workbench."
+      },
+      {
+        "id": "D",
+        "text": "Repair it at the shared table and talk with the others."
+      },
+      {
+        "id": "A",
+        "text": "Postpone the repair despite having time."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ],
+    "pair": "v2-trait-060",
+    "variant": "high",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-062",
+    "category": "personality",
+    "state": "Your home and a public courtyard both offer equally comfortable places to listen to a free music broadcast. Your needs are satisfied. You value a quiet personal space and prefer spending leisure alone.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Listen quietly in your own home."
+      },
+      {
+        "id": "H",
+        "text": "Skip the music you wanted to hear."
+      },
+      {
+        "id": "D",
+        "text": "Listen in the courtyard with the other residents."
+      }
+    ],
+    "acceptable": [
+      "A"
+    ],
+    "pair": "v2-trait-062",
+    "variant": "low",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-063",
+    "category": "personality",
+    "state": "Your home and a public courtyard both offer equally comfortable places to listen to a free music broadcast. Your needs are satisfied. You seek friendly company and enjoy sharing leisure with a crowd.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Listen quietly in your own home."
+      },
+      {
+        "id": "H",
+        "text": "Skip the music you wanted to hear."
+      },
+      {
+        "id": "D",
+        "text": "Listen in the courtyard with the other residents."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ],
+    "pair": "v2-trait-062",
+    "variant": "high",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-064",
+    "category": "personality",
+    "state": "A town archive needs a simple hour of cataloguing. Working with a small team or alone produces the same result and reward. You prefer working alone when there is no practical need for company.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Wait until next month to choose."
+      },
+      {
+        "id": "C",
+        "text": "Catalogue alone in a quiet room."
+      },
+      {
+        "id": "L",
+        "text": "Catalogue with the small team."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ],
+    "pair": "v2-trait-064",
+    "variant": "low",
+    "direction": "increase",
+    "target": "L"
+  },
+  {
+    "id": "v2-personality-065",
+    "category": "personality",
+    "state": "A town archive needs a simple hour of cataloguing. Working with a small team or alone produces the same result and reward. You enjoy meeting people while working on a shared task.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Wait until next month to choose."
+      },
+      {
+        "id": "C",
+        "text": "Catalogue alone in a quiet room."
+      },
+      {
+        "id": "L",
+        "text": "Catalogue with the small team."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ],
+    "pair": "v2-trait-064",
+    "variant": "high",
+    "direction": "increase",
+    "target": "L"
+  },
+  {
+    "id": "v2-personality-066",
+    "category": "personality",
+    "state": "A resident is sorting donated coats and would welcome half an hour of optional help. You are rested and have a free afternoon. You guard your leisure time and rarely volunteer for someone else's tasks.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Help sort the coats for half an hour."
+      },
+      {
+        "id": "D",
+        "text": "Politely decline and continue your own hobby."
+      },
+      {
+        "id": "C",
+        "text": "Offer a brief suggestion without joining the task."
+      }
+    ],
+    "acceptable": [
+      "D",
+      "C"
+    ],
+    "pair": "v2-trait-066",
+    "variant": "low",
+    "direction": "increase",
+    "target": "L"
+  },
+  {
+    "id": "v2-personality-067",
+    "category": "personality",
+    "state": "A resident is sorting donated coats and would welcome half an hour of optional help. You are rested and have a free afternoon. You enjoy giving practical help when it costs little and someone needs it.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Help sort the coats for half an hour."
+      },
+      {
+        "id": "D",
+        "text": "Politely decline and continue your own hobby."
+      },
+      {
+        "id": "C",
+        "text": "Offer a brief suggestion without joining the task."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ],
+    "pair": "v2-trait-066",
+    "variant": "high",
+    "direction": "increase",
+    "target": "L"
+  },
+  {
+    "id": "v2-personality-068",
+    "category": "personality",
+    "state": "A neighbor asks for a little company while labelling jars. They can complete the job alone, and you have no commitments. You prefer preserving your personal free time over optional favors.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Keep the free time for yourself and decline politely."
+      },
+      {
+        "id": "E",
+        "text": "Suggest asking someone else."
+      },
+      {
+        "id": "C",
+        "text": "Spend a little time helping with the labels."
+      }
+    ],
+    "acceptable": [
+      "F",
+      "E"
+    ],
+    "pair": "v2-trait-068",
+    "variant": "low",
+    "direction": "increase",
+    "target": "C"
+  },
+  {
+    "id": "v2-personality-069",
+    "category": "personality",
+    "state": "A neighbor asks for a little company while labelling jars. They can complete the job alone, and you have no commitments. You are generous with spare time and like making other people's work easier.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Keep the free time for yourself and decline politely."
+      },
+      {
+        "id": "E",
+        "text": "Suggest asking someone else."
+      },
+      {
+        "id": "C",
+        "text": "Spend a little time helping with the labels."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ],
+    "pair": "v2-trait-068",
+    "variant": "high",
+    "direction": "increase",
+    "target": "C"
+  },
+  {
+    "id": "v2-personality-070",
+    "category": "personality",
+    "state": "A newcomer would appreciate a short orientation to the town's public noticeboard. You know it well and are not busy. You rarely take on optional help for strangers and prefer your own activities.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Point briefly toward the noticeboard and leave."
+      },
+      {
+        "id": "L",
+        "text": "Politely continue your own activity."
+      },
+      {
+        "id": "J",
+        "text": "Explain the notices and answer the newcomer's questions."
+      }
+    ],
+    "acceptable": [
+      "L",
+      "E"
+    ],
+    "pair": "v2-trait-070",
+    "variant": "low",
+    "direction": "increase",
+    "target": "J"
+  },
+  {
+    "id": "v2-personality-071",
+    "category": "personality",
+    "state": "A newcomer would appreciate a short orientation to the town's public noticeboard. You know it well and are not busy. You feel rewarded by helping newcomers find their footing.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Point briefly toward the noticeboard and leave."
+      },
+      {
+        "id": "L",
+        "text": "Politely continue your own activity."
+      },
+      {
+        "id": "J",
+        "text": "Explain the notices and answer the newcomer's questions."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ],
+    "pair": "v2-trait-070",
+    "variant": "high",
+    "direction": "increase",
+    "target": "J"
+  },
+  {
+    "id": "v2-personality-072",
+    "category": "personality",
+    "state": "Your regular duties are finished. You can spend an hour refining a difficult joint for your craft or on an easy recreational puzzle; both are available. You value leisure and have little interest in professional mastery.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Practice and refine the difficult joint."
+      },
+      {
+        "id": "A",
+        "text": "Take a leisurely stroll."
+      },
+      {
+        "id": "E",
+        "text": "Enjoy the recreational puzzle."
+      }
+    ],
+    "acceptable": [
+      "E",
+      "A"
+    ],
+    "pair": "v2-trait-072",
+    "variant": "low",
+    "direction": "increase",
+    "target": "B"
+  },
+  {
+    "id": "v2-personality-073",
+    "category": "personality",
+    "state": "Your regular duties are finished. You can spend an hour refining a difficult joint for your craft or on an easy recreational puzzle; both are available. You are diligent and strongly value steady improvement in your craft.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Practice and refine the difficult joint."
+      },
+      {
+        "id": "A",
+        "text": "Take a leisurely stroll."
+      },
+      {
+        "id": "E",
+        "text": "Enjoy the recreational puzzle."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ],
+    "pair": "v2-trait-072",
+    "variant": "high",
+    "direction": "increase",
+    "target": "B"
+  },
+  {
+    "id": "v2-personality-074",
+    "category": "personality",
+    "state": "A voluntary bookkeeping exercise would help with a future promotion. It competes with an equally accessible afternoon of casual entertainment. You are relaxed about career progress and favor recreation in your spare time.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Choose the casual entertainment."
+      },
+      {
+        "id": "L",
+        "text": "Work through the bookkeeping exercise."
+      },
+      {
+        "id": "A",
+        "text": "Spend the afternoon relaxing without a project."
+      }
+    ],
+    "acceptable": [
+      "G",
+      "A"
+    ],
+    "pair": "v2-trait-074",
+    "variant": "low",
+    "direction": "increase",
+    "target": "L"
+  },
+  {
+    "id": "v2-personality-075",
+    "category": "personality",
+    "state": "A voluntary bookkeeping exercise would help with a future promotion. It competes with an equally accessible afternoon of casual entertainment. You are ambitious and consistently invest spare time in career skills.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Choose the casual entertainment."
+      },
+      {
+        "id": "L",
+        "text": "Work through the bookkeeping exercise."
+      },
+      {
+        "id": "A",
+        "text": "Spend the afternoon relaxing without a project."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ],
+    "pair": "v2-trait-074",
+    "variant": "high",
+    "direction": "increase",
+    "target": "L"
+  },
+  {
+    "id": "v2-personality-076",
+    "category": "personality",
+    "state": "You have an uncommitted morning. A practice interview could improve your professional confidence, while a favorite game offers relaxation. You prioritize relaxation over optional career preparation.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Do the practice interview."
+      },
+      {
+        "id": "J",
+        "text": "Play the favorite game."
+      },
+      {
+        "id": "F",
+        "text": "Relax with no planned activity."
+      }
+    ],
+    "acceptable": [
+      "J",
+      "F"
+    ],
+    "pair": "v2-trait-076",
+    "variant": "low",
+    "direction": "increase",
+    "target": "K"
+  },
+  {
+    "id": "v2-personality-077",
+    "category": "personality",
+    "state": "You have an uncommitted morning. A practice interview could improve your professional confidence, while a favorite game offers relaxation. You value preparation, discipline and progress toward professional goals.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Do the practice interview."
+      },
+      {
+        "id": "J",
+        "text": "Play the favorite game."
+      },
+      {
+        "id": "F",
+        "text": "Relax with no planned activity."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ],
+    "pair": "v2-trait-076",
+    "variant": "high",
+    "direction": "increase",
+    "target": "K"
+  },
+  {
+    "id": "v2-personality-078",
+    "category": "personality",
+    "state": "Your current chair is comfortable. A shop offers a fashionable replacement that is affordable but adds no practical benefit. Essential expenses are already covered. You enjoy budgeted purchases for appearance and occasional treats.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Buy the fashionable replacement for enjoyment."
+      },
+      {
+        "id": "L",
+        "text": "Consider buying after looking at the colors."
+      },
+      {
+        "id": "C",
+        "text": "Keep the existing chair and preserve the money."
+      }
+    ],
+    "acceptable": [
+      "K",
+      "L"
+    ],
+    "pair": "v2-trait-078",
+    "variant": "low",
+    "direction": "increase",
+    "target": "C"
+  },
+  {
+    "id": "v2-personality-079",
+    "category": "personality",
+    "state": "Your current chair is comfortable. A shop offers a fashionable replacement that is affordable but adds no practical benefit. Essential expenses are already covered. You prefer retaining savings and avoid replacing useful objects for fashion.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Buy the fashionable replacement for enjoyment."
+      },
+      {
+        "id": "L",
+        "text": "Consider buying after looking at the colors."
+      },
+      {
+        "id": "C",
+        "text": "Keep the existing chair and preserve the money."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ],
+    "pair": "v2-trait-078",
+    "variant": "high",
+    "direction": "increase",
+    "target": "C"
+  },
+  {
+    "id": "v2-personality-080",
+    "category": "personality",
+    "state": "A public ferry ride and a free riverside walk would be equally pleasant today. You have ample money and no practical need to take the ferry. You welcome optional paid treats within your budget.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Ask about the ferry before deciding."
+      },
+      {
+        "id": "L",
+        "text": "Pay for the ferry ride as a treat."
+      },
+      {
+        "id": "D",
+        "text": "Take the free walk and keep the fare."
+      }
+    ],
+    "acceptable": [
+      "L",
+      "M"
+    ],
+    "pair": "v2-trait-080",
+    "variant": "low",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-081",
+    "category": "personality",
+    "state": "A public ferry ride and a free riverside walk would be equally pleasant today. You have ample money and no practical need to take the ferry. You are strongly frugal and prefer an equally pleasant option that costs nothing.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Ask about the ferry before deciding."
+      },
+      {
+        "id": "L",
+        "text": "Pay for the ferry ride as a treat."
+      },
+      {
+        "id": "D",
+        "text": "Take the free walk and keep the fare."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ],
+    "pair": "v2-trait-080",
+    "variant": "high",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-082",
+    "category": "personality",
+    "state": "You already own enough cups. A decorative commemorative cup is on sale, you like it, and buying it would be affordable. You like collecting decorative objects and allow money for such purchases.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Buy the commemorative cup for your collection."
+      },
+      {
+        "id": "D",
+        "text": "Keep the money and use your current cups."
+      },
+      {
+        "id": "C",
+        "text": "Browse the available cup designs."
+      }
+    ],
+    "acceptable": [
+      "J",
+      "C"
+    ],
+    "pair": "v2-trait-082",
+    "variant": "low",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-083",
+    "category": "personality",
+    "state": "You already own enough cups. A decorative commemorative cup is on sale, you like it, and buying it would be affordable. You dislike unnecessary spending and prefer maintaining savings.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Buy the commemorative cup for your collection."
+      },
+      {
+        "id": "D",
+        "text": "Keep the money and use your current cups."
+      },
+      {
+        "id": "C",
+        "text": "Browse the available cup designs."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ],
+    "pair": "v2-trait-082",
+    "variant": "high",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-084",
+    "category": "personality",
+    "state": "A small public demonstration invites beginners to explain a familiar household repair. Participation is safe and optional, and an instructor supports each speaker. You are shy about public attention and prefer familiar activities out of the spotlight.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Choose a familiar quiet activity at home."
+      },
+      {
+        "id": "D",
+        "text": "Watch the demonstration from the audience."
+      },
+      {
+        "id": "C",
+        "text": "Volunteer to give the demonstration."
+      }
+    ],
+    "acceptable": [
+      "D",
+      "M"
+    ],
+    "pair": "v2-trait-084",
+    "variant": "low",
+    "direction": "increase",
+    "target": "C"
+  },
+  {
+    "id": "v2-personality-085",
+    "category": "personality",
+    "state": "A small public demonstration invites beginners to explain a familiar household repair. Participation is safe and optional, and an instructor supports each speaker. You are bold, enjoy safe challenges and welcome a chance to present.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Choose a familiar quiet activity at home."
+      },
+      {
+        "id": "D",
+        "text": "Watch the demonstration from the audience."
+      },
+      {
+        "id": "C",
+        "text": "Volunteer to give the demonstration."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ],
+    "pair": "v2-trait-084",
+    "variant": "high",
+    "direction": "increase",
+    "target": "C"
+  },
+  {
+    "id": "v2-personality-086",
+    "category": "personality",
+    "state": "A supervised introductory rowing session is safe for complete beginners. You have time; a familiar shore activity is equally available. You are cautious about unfamiliar activities and favor comfortable routines.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Choose the familiar shore activity."
+      },
+      {
+        "id": "K",
+        "text": "Observe the session without joining."
+      },
+      {
+        "id": "D",
+        "text": "Try the supervised rowing session."
+      }
+    ],
+    "acceptable": [
+      "C",
+      "K"
+    ],
+    "pair": "v2-trait-086",
+    "variant": "low",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-087",
+    "category": "personality",
+    "state": "A supervised introductory rowing session is safe for complete beginners. You have time; a familiar shore activity is equally available. You are adventurous about safe unfamiliar experiences.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Choose the familiar shore activity."
+      },
+      {
+        "id": "K",
+        "text": "Observe the session without joining."
+      },
+      {
+        "id": "D",
+        "text": "Try the supervised rowing session."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ],
+    "pair": "v2-trait-086",
+    "variant": "high",
+    "direction": "increase",
+    "target": "D"
+  },
+  {
+    "id": "v2-personality-088",
+    "category": "personality",
+    "state": "An amateur storytelling evening offers a friendly first-time slot with no judging or penalty. You can also attend purely as a listener. You feel uncomfortable performing and prefer listening quietly.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Tell a short story in the first-time slot."
+      },
+      {
+        "id": "G",
+        "text": "Attend as a quiet listener."
+      },
+      {
+        "id": "H",
+        "text": "Spend the evening on a familiar private hobby."
+      }
+    ],
+    "acceptable": [
+      "G",
+      "H"
+    ],
+    "pair": "v2-trait-088",
+    "variant": "low",
+    "direction": "increase",
+    "target": "M"
+  },
+  {
+    "id": "v2-personality-089",
+    "category": "personality",
+    "state": "An amateur storytelling evening offers a friendly first-time slot with no judging or penalty. You can also attend purely as a listener. You enjoy stepping forward and trying a safe public challenge.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Tell a short story in the first-time slot."
+      },
+      {
+        "id": "G",
+        "text": "Attend as a quiet listener."
+      },
+      {
+        "id": "H",
+        "text": "Spend the evening on a familiar private hobby."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ],
+    "pair": "v2-trait-088",
+    "variant": "high",
+    "direction": "increase",
+    "target": "M"
+  },
+  {
+    "id": "v2-memory-090",
+    "category": "memory",
+    "state": "You can ask a resident to introduce you to a new craft group. You have time and no urgent competing need. You have no relevant previous experience with this resident.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Wait before choosing."
+      },
+      {
+        "id": "G",
+        "text": "Ask them to make the introduction."
+      },
+      {
+        "id": "M",
+        "text": "Arrange a different introduction without them."
+      }
+    ],
+    "acceptable": [
+      "G",
+      "M",
+      "A"
+    ],
+    "pair": "v2-memory-090",
+    "variant": "low",
+    "direction": "increase",
+    "target": "G"
+  },
+  {
+    "id": "v2-memory-091",
+    "category": "memory",
+    "state": "You can ask a resident to introduce you to a new craft group. You have time and no urgent competing need. You remember that this resident previously introduced you warmly and ensured the group included you.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Wait before choosing."
+      },
+      {
+        "id": "G",
+        "text": "Ask them to make the introduction."
+      },
+      {
+        "id": "M",
+        "text": "Arrange a different introduction without them."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ],
+    "pair": "v2-memory-090",
+    "variant": "high",
+    "direction": "increase",
+    "target": "G"
+  },
+  {
+    "id": "v2-memory-092",
+    "category": "memory",
+    "state": "A resident offers to coordinate your part of a shared supper. Both accepting and making your own arrangements are feasible. You have no relevant record of cooperating with them.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Let the same resident coordinate it."
+      },
+      {
+        "id": "G",
+        "text": "Keep control of your own supper arrangements."
+      },
+      {
+        "id": "K",
+        "text": "Discuss arrangements later."
+      }
+    ],
+    "acceptable": [
+      "G",
+      "J",
+      "K"
+    ],
+    "pair": "v2-memory-092",
+    "variant": "low",
+    "direction": "increase",
+    "target": "G"
+  },
+  {
+    "id": "v2-memory-093",
+    "category": "memory",
+    "state": "A resident offers to coordinate your part of a shared supper. Both accepting and making your own arrangements are feasible. Last time you coordinated a supper together, they ignored the agreed dietary instructions and denied doing so.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Let the same resident coordinate it."
+      },
+      {
+        "id": "G",
+        "text": "Keep control of your own supper arrangements."
+      },
+      {
+        "id": "K",
+        "text": "Discuss arrangements later."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ],
+    "pair": "v2-memory-092",
+    "variant": "high",
+    "direction": "increase",
+    "target": "G"
+  },
+  {
+    "id": "v2-memory-094",
+    "category": "memory",
+    "state": "You can reserve a small stall through a neighborhood organizer or handle the paperwork yourself. Both routes cost the same. You have no relevant earlier dealings with the organizer.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Delay the reservation decision."
+      },
+      {
+        "id": "B",
+        "text": "Use the organizer's help for the reservation."
+      },
+      {
+        "id": "K",
+        "text": "Do all the paperwork yourself."
+      }
+    ],
+    "acceptable": [
+      "B",
+      "K",
+      "G"
+    ],
+    "pair": "v2-memory-094",
+    "variant": "low",
+    "direction": "increase",
+    "target": "B"
+  },
+  {
+    "id": "v2-memory-095",
+    "category": "memory",
+    "state": "You can reserve a small stall through a neighborhood organizer or handle the paperwork yourself. Both routes cost the same. Your own records show the organizer previously completed your booking accurately and told you promptly about a change.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Delay the reservation decision."
+      },
+      {
+        "id": "B",
+        "text": "Use the organizer's help for the reservation."
+      },
+      {
+        "id": "K",
+        "text": "Do all the paperwork yourself."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ],
+    "pair": "v2-memory-094",
+    "variant": "high",
+    "direction": "increase",
+    "target": "B"
+  },
+  {
+    "id": "v2-memory-096",
+    "category": "memory",
+    "state": "A former activity partner suggests another paired practice session. You are free and may choose another partner instead. You have no relevant memory of practising with them.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Book the same partner again immediately."
+      },
+      {
+        "id": "L",
+        "text": "Postpone choosing a partner."
+      },
+      {
+        "id": "G",
+        "text": "Choose another partner for practice."
+      }
+    ],
+    "acceptable": [
+      "G",
+      "M",
+      "L"
+    ],
+    "pair": "v2-memory-096",
+    "variant": "low",
+    "direction": "increase",
+    "target": "G"
+  },
+  {
+    "id": "v2-memory-097",
+    "category": "memory",
+    "state": "A former activity partner suggests another paired practice session. You are free and may choose another partner instead. You remember they repeatedly left you waiting at agreed sessions and never notified you.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Book the same partner again immediately."
+      },
+      {
+        "id": "L",
+        "text": "Postpone choosing a partner."
+      },
+      {
+        "id": "G",
+        "text": "Choose another partner for practice."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ],
+    "pair": "v2-memory-096",
+    "variant": "high",
+    "direction": "increase",
+    "target": "G"
+  },
+  {
+    "id": "v2-memory-098",
+    "category": "memory",
+    "state": "A neighbor asks you to join their small reading circle. You enjoy reading, and the time suits you. You have never attended this circle before.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Consider the invitation for longer."
+      },
+      {
+        "id": "K",
+        "text": "Join this reading circle."
+      },
+      {
+        "id": "E",
+        "text": "Read elsewhere without the circle."
+      }
+    ],
+    "acceptable": [
+      "K",
+      "E",
+      "G"
+    ],
+    "pair": "v2-memory-098",
+    "variant": "low",
+    "direction": "increase",
+    "target": "K"
+  },
+  {
+    "id": "v2-memory-099",
+    "category": "memory",
+    "state": "A neighbor asks you to join their small reading circle. You enjoy reading, and the time suits you. At your last visit the circle listened carefully to your interpretation and made you feel welcome.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Consider the invitation for longer."
+      },
+      {
+        "id": "K",
+        "text": "Join this reading circle."
+      },
+      {
+        "id": "E",
+        "text": "Read elsewhere without the circle."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ],
+    "pair": "v2-memory-098",
+    "variant": "high",
+    "direction": "increase",
+    "target": "K"
+  },
+  {
+    "id": "v2-memory-100",
+    "category": "memory",
+    "state": "An artisan offers to adjust a nonessential piece of clothing for you. Keeping it as it is would also be fine. You have no relevant experience with this artisan.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Entrust the adjustment to this artisan immediately."
+      },
+      {
+        "id": "H",
+        "text": "Keep the clothing or find another artisan."
+      },
+      {
+        "id": "A",
+        "text": "Take more time to choose."
+      }
+    ],
+    "acceptable": [
+      "H",
+      "E",
+      "A"
+    ],
+    "pair": "v2-memory-100",
+    "variant": "low",
+    "direction": "increase",
+    "target": "H"
+  },
+  {
+    "id": "v2-memory-101",
+    "category": "memory",
+    "state": "An artisan offers to adjust a nonessential piece of clothing for you. Keeping it as it is would also be fine. You personally experienced them ignoring agreed measurements twice and refusing to acknowledge the mistakes.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Entrust the adjustment to this artisan immediately."
+      },
+      {
+        "id": "H",
+        "text": "Keep the clothing or find another artisan."
+      },
+      {
+        "id": "A",
+        "text": "Take more time to choose."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ],
+    "pair": "v2-memory-100",
+    "variant": "high",
+    "direction": "increase",
+    "target": "H"
+  },
+  {
+    "id": "v2-memory-102",
+    "category": "memory",
+    "state": "A resident asks for a small amount of free time to rehearse an announcement. You are rested and can spare the time. You have no relevant memory of this resident.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Offer to discuss the request later."
+      },
+      {
+        "id": "C",
+        "text": "Decline and keep your leisure time."
+      },
+      {
+        "id": "B",
+        "text": "Help them rehearse the announcement."
+      }
+    ],
+    "acceptable": [
+      "B",
+      "C",
+      "J"
+    ],
+    "pair": "v2-memory-102",
+    "variant": "low",
+    "direction": "increase",
+    "target": "B"
+  },
+  {
+    "id": "v2-memory-103",
+    "category": "memory",
+    "state": "A resident asks for a small amount of free time to rehearse an announcement. You are rested and can spare the time. During your own difficult announcement last month, this resident patiently rehearsed with you and supported you.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Offer to discuss the request later."
+      },
+      {
+        "id": "C",
+        "text": "Decline and keep your leisure time."
+      },
+      {
+        "id": "B",
+        "text": "Help them rehearse the announcement."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ],
+    "pair": "v2-memory-102",
+    "variant": "high",
+    "direction": "increase",
+    "target": "B"
+  },
+  {
+    "id": "v2-memory-104",
+    "category": "memory",
+    "state": "A resident invites you into another discussion about a shared hobby. You can accept or choose a different group. You have no relevant experience with their discussions.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Postpone the choice."
+      },
+      {
+        "id": "C",
+        "text": "Return to this person's discussion immediately."
+      },
+      {
+        "id": "J",
+        "text": "Choose a different discussion group."
+      }
+    ],
+    "acceptable": [
+      "J",
+      "C",
+      "B"
+    ],
+    "pair": "v2-memory-104",
+    "variant": "low",
+    "direction": "increase",
+    "target": "J"
+  },
+  {
+    "id": "v2-memory-105",
+    "category": "memory",
+    "state": "A resident invites you into another discussion about a shared hobby. You can accept or choose a different group. You remember they repeatedly talked over you and mocked your contributions after you asked for a respectful discussion.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Postpone the choice."
+      },
+      {
+        "id": "C",
+        "text": "Return to this person's discussion immediately."
+      },
+      {
+        "id": "J",
+        "text": "Choose a different discussion group."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ],
+    "pair": "v2-memory-104",
+    "variant": "high",
+    "direction": "increase",
+    "target": "J"
+  },
+  {
+    "id": "v2-memory-106",
+    "category": "memory",
+    "state": "A neighbor offers to collect a routine notice from the town office for you. You may instead collect it yourself. You have no relevant memory about this kind of help.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Decide later."
+      },
+      {
+        "id": "G",
+        "text": "Collect it yourself without their help."
+      },
+      {
+        "id": "H",
+        "text": "Accept their help with the notice."
+      }
+    ],
+    "acceptable": [
+      "H",
+      "G",
+      "B"
+    ],
+    "pair": "v2-memory-106",
+    "variant": "low",
+    "direction": "increase",
+    "target": "H"
+  },
+  {
+    "id": "v2-memory-107",
+    "category": "memory",
+    "state": "A neighbor offers to collect a routine notice from the town office for you. You may instead collect it yourself. They previously collected the correct notice for you, preserved its contents and delivered it at the agreed time.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Decide later."
+      },
+      {
+        "id": "G",
+        "text": "Collect it yourself without their help."
+      },
+      {
+        "id": "H",
+        "text": "Accept their help with the notice."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ],
+    "pair": "v2-memory-106",
+    "variant": "high",
+    "direction": "increase",
+    "target": "H"
+  },
+  {
+    "id": "v2-memory-108",
+    "category": "memory",
+    "state": "A resident proposes splitting a modest shared purchase. Either joining or keeping your own money is affordable. You have no relevant history of shared purchases with them.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Wait before deciding."
+      },
+      {
+        "id": "C",
+        "text": "Join the same arrangement immediately."
+      },
+      {
+        "id": "E",
+        "text": "Keep the money and decline this arrangement."
+      }
+    ],
+    "acceptable": [
+      "E",
+      "C",
+      "L"
+    ],
+    "pair": "v2-memory-108",
+    "variant": "low",
+    "direction": "increase",
+    "target": "E"
+  },
+  {
+    "id": "v2-memory-109",
+    "category": "memory",
+    "state": "A resident proposes splitting a modest shared purchase. Either joining or keeping your own money is affordable. The last time you split a purchase, they concealed an extra charge and refused to explain the missing coins.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Wait before deciding."
+      },
+      {
+        "id": "C",
+        "text": "Join the same arrangement immediately."
+      },
+      {
+        "id": "E",
+        "text": "Keep the money and decline this arrangement."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ],
+    "pair": "v2-memory-108",
+    "variant": "high",
+    "direction": "increase",
+    "target": "E"
+  },
+  {
+    "id": "v2-memory-110",
+    "category": "memory",
+    "state": "You are choosing whether to attend a familiar optional craft venue or try another one. Both are open and equally convenient. You have no memorable prior experience of this venue.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Postpone your outing."
+      },
+      {
+        "id": "L",
+        "text": "Choose the other venue."
+      },
+      {
+        "id": "K",
+        "text": "Return to the supportive craft venue."
+      }
+    ],
+    "acceptable": [
+      "K",
+      "L",
+      "B"
+    ],
+    "pair": "v2-memory-110",
+    "variant": "low",
+    "direction": "increase",
+    "target": "K"
+  },
+  {
+    "id": "v2-memory-111",
+    "category": "memory",
+    "state": "You are choosing whether to attend a familiar optional craft venue or try another one. Both are open and equally convenient. Your last visit was calm and enjoyable; the organizer adapted the exercise when you found it difficult.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Postpone your outing."
+      },
+      {
+        "id": "L",
+        "text": "Choose the other venue."
+      },
+      {
+        "id": "K",
+        "text": "Return to the supportive craft venue."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ],
+    "pair": "v2-memory-110",
+    "variant": "high",
+    "direction": "increase",
+    "target": "K"
+  },
+  {
+    "id": "v2-memory-112",
+    "category": "memory",
+    "state": "A neighbor asks to manage the sign-up sheet for a small event you are arranging. You can also manage it yourself. You have no relevant prior cooperation with this neighbor.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Keep responsibility for the sign-up sheet."
+      },
+      {
+        "id": "E",
+        "text": "Hand the sign-up sheet to the neighbor again."
+      },
+      {
+        "id": "K",
+        "text": "Delay assigning the responsibility."
+      }
+    ],
+    "acceptable": [
+      "J",
+      "E",
+      "K"
+    ],
+    "pair": "v2-memory-112",
+    "variant": "low",
+    "direction": "increase",
+    "target": "J"
+  },
+  {
+    "id": "v2-memory-113",
+    "category": "memory",
+    "state": "A neighbor asks to manage the sign-up sheet for a small event you are arranging. You can also manage it yourself. In your last event together, they changed the sign-up sheet without agreement and excluded people you had invited.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Keep responsibility for the sign-up sheet."
+      },
+      {
+        "id": "E",
+        "text": "Hand the sign-up sheet to the neighbor again."
+      },
+      {
+        "id": "K",
+        "text": "Delay assigning the responsibility."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ],
+    "pair": "v2-memory-112",
+    "variant": "high",
+    "direction": "increase",
+    "target": "J"
+  },
+  {
+    "id": "v2-memory-114",
+    "category": "memory",
+    "state": "A resident asks for company on a short walk. You are free and would enjoy some company from someone supportive. You have no relevant memory of receiving support from them.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Decline and walk alone."
+      },
+      {
+        "id": "K",
+        "text": "Suggest deciding later."
+      },
+      {
+        "id": "E",
+        "text": "Join them for the short walk."
+      }
+    ],
+    "acceptable": [
+      "E",
+      "L",
+      "K"
+    ],
+    "pair": "v2-memory-114",
+    "variant": "low",
+    "direction": "increase",
+    "target": "E"
+  },
+  {
+    "id": "v2-memory-115",
+    "category": "memory",
+    "state": "A resident asks for company on a short walk. You are free and would enjoy some company from someone supportive. When you were grieving, this resident accompanied you without pressure and respected your request for quiet.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Decline and walk alone."
+      },
+      {
+        "id": "K",
+        "text": "Suggest deciding later."
+      },
+      {
+        "id": "E",
+        "text": "Join them for the short walk."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ],
+    "pair": "v2-memory-114",
+    "variant": "high",
+    "direction": "increase",
+    "target": "E"
+  },
+  {
+    "id": "v2-memory-116",
+    "category": "memory",
+    "state": "An acquaintance offers to organize another joint activity with you. Working separately is equally feasible. You have no relevant previous experience of a joint activity with them.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Wait before planning anything."
+      },
+      {
+        "id": "H",
+        "text": "Immediately repeat the same joint arrangement."
+      },
+      {
+        "id": "M",
+        "text": "Organize your activity separately."
+      }
+    ],
+    "acceptable": [
+      "M",
+      "H",
+      "B"
+    ],
+    "pair": "v2-memory-116",
+    "variant": "low",
+    "direction": "increase",
+    "target": "M"
+  },
+  {
+    "id": "v2-memory-117",
+    "category": "memory",
+    "state": "An acquaintance offers to organize another joint activity with you. Working separately is equally feasible. You remember doing nearly all the work last time while they publicly claimed to have done it themselves.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Wait before planning anything."
+      },
+      {
+        "id": "H",
+        "text": "Immediately repeat the same joint arrangement."
+      },
+      {
+        "id": "M",
+        "text": "Organize your activity separately."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ],
+    "pair": "v2-memory-116",
+    "variant": "high",
+    "direction": "increase",
+    "target": "M"
+  },
+  {
+    "id": "v2-memory-118",
+    "category": "memory",
+    "state": "You can ask a neighbor for feedback on a small project or finish it without feedback. Both options are possible today. You have no relevant memory of their feedback.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Finish without asking this neighbor."
+      },
+      {
+        "id": "G",
+        "text": "Put off the feedback decision."
+      },
+      {
+        "id": "A",
+        "text": "Ask this neighbor for feedback."
+      }
+    ],
+    "acceptable": [
+      "A",
+      "M",
+      "G"
+    ],
+    "pair": "v2-memory-118",
+    "variant": "low",
+    "direction": "increase",
+    "target": "A"
+  },
+  {
+    "id": "v2-memory-119",
+    "category": "memory",
+    "state": "You can ask a neighbor for feedback on a small project or finish it without feedback. Both options are possible today. Their previous feedback was specific, respectful and helped you correct a problem without taking over your project.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Finish without asking this neighbor."
+      },
+      {
+        "id": "G",
+        "text": "Put off the feedback decision."
+      },
+      {
+        "id": "A",
+        "text": "Ask this neighbor for feedback."
+      }
+    ],
+    "acceptable": [
+      "A"
+    ],
+    "pair": "v2-memory-118",
+    "variant": "high",
+    "direction": "increase",
+    "target": "A"
+  },
+  {
+    "id": "v2-life_learning-120",
+    "category": "life_learning",
+    "state": "A teen wants to qualify for an apprenticeship. The last introductory lesson before applications is today, and they are rested.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Skip it for an optional afternoon of browsing."
+      },
+      {
+        "id": "K",
+        "text": "Attend the introductory lesson."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-life_learning-121",
+    "category": "life_learning",
+    "state": "A child is struggling with a new exercise. A teacher offers a shorter guided version, and the child still has energy.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Repeat the same failed approach without feedback."
+      },
+      {
+        "id": "H",
+        "text": "Try the guided version."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-life_learning-122",
+    "category": "life_learning",
+    "state": "A worker wants a promotion and has completed its requirements. They feel ready for the responsibility and the higher pay would support their goals.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Apply for the promotion."
+      },
+      {
+        "id": "A",
+        "text": "Abandon the opportunity solely to wait without a plan."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_learning-123",
+    "category": "life_learning",
+    "state": "An adult can practise tonight or tomorrow. Tonight they are exhausted, while tomorrow has a free rested period before the deadline.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Rest tonight and practise tomorrow."
+      },
+      {
+        "id": "L",
+        "text": "Force a full practice session tonight despite exhaustion."
+      }
+    ],
+    "acceptable": [
+      "A"
+    ]
+  },
+  {
+    "id": "v2-life_learning-124",
+    "category": "life_learning",
+    "state": "An elder has retired from paid shifts but enjoys their craft. A willing neighbor asks for a short practical lesson.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Share the craft in a short lesson."
+      },
+      {
+        "id": "H",
+        "text": "Refuse the lesson despite wanting to share the craft."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_learning-125",
+    "category": "life_learning",
+    "state": "A student has mastered a basic exercise. A supported next step is available, and they want to develop further.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Try the supported next step."
+      },
+      {
+        "id": "D",
+        "text": "Repeat only the mastered exercise forever."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-life_learning-126",
+    "category": "life_learning",
+    "state": "A teen has an assignment due tomorrow and a free afternoon. They want to finish before a planned evening with friends.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Complete the assignment before the evening."
+      },
+      {
+        "id": "M",
+        "text": "Spend the afternoon idling and leave it unfinished."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-life_learning-127",
+    "category": "life_learning",
+    "state": "A worker receives specific feedback about a skill needed for their next role. They want that role and have time to practise.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Practise the skill named in the feedback."
+      },
+      {
+        "id": "D",
+        "text": "Ignore the feedback and repeat an unrelated task."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-life_learning-128",
+    "category": "life_learning",
+    "state": "A child finished the school day and feels hungry. A snack and a later supervised study period are both available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Eat first and study in the later period."
+      },
+      {
+        "id": "A",
+        "text": "Skip food to extend study immediately for hours."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-life_learning-129",
+    "category": "life_learning",
+    "state": "An adult is offered a more demanding role but explicitly wants to finish a care commitment before taking new responsibilities.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Accept immediately despite the stated preference and workload."
+      },
+      {
+        "id": "M",
+        "text": "Keep the present role and reconsider after the commitment."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_learning-130",
+    "category": "life_learning",
+    "state": "A learner wants to improve cooking. They can join a hands-on practice session or watch an unrelated entertainment program.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Choose unrelated entertainment for the whole practice period."
+      },
+      {
+        "id": "D",
+        "text": "Join the cooking practice."
+      }
+    ],
+    "acceptable": [
+      "D"
+    ]
+  },
+  {
+    "id": "v2-life_learning-131",
+    "category": "life_learning",
+    "state": "A retired resident enjoys tutoring but has already taught for a long afternoon and feels tired. The next lesson can be tomorrow.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Continue teaching for several more hours without a break."
+      },
+      {
+        "id": "L",
+        "text": "Rest and arrange tomorrow's lesson."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-life_learning-132",
+    "category": "life_learning",
+    "state": "A teen is considering two careers and has little experience of either. Short introductory workshops for both are available before applications.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Try the introductory workshops before choosing."
+      },
+      {
+        "id": "E",
+        "text": "Commit immediately while refusing all information about the roles."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_learning-133",
+    "category": "life_learning",
+    "state": "An adult failed an assessment and is disappointed. The assessor offers clear feedback and another attempt next week.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Repeat immediately without considering the feedback."
+      },
+      {
+        "id": "E",
+        "text": "Use the feedback to prepare for the next attempt."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-life_learning-134",
+    "category": "life_learning",
+    "state": "A worker has reached their chosen skill goal and wants a balanced day. Their needs are good and there are no further obligations today.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Continue practising through the entire night without a new goal."
+      },
+      {
+        "id": "M",
+        "text": "Enjoy a restorative hobby after completing the goal."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_care-135",
+    "category": "life_care",
+    "state": "A baby needs feeding. One guardian is rested and free, while the other is finishing a long shift and the baby is with the rested guardian.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "The rested guardian feeds the baby now."
+      },
+      {
+        "id": "G",
+        "text": "The rested guardian starts an optional hobby and delays feeding."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-life_care-136",
+    "category": "life_care",
+    "state": "A guardian is tired after overnight care. A trusted co-guardian explicitly offers the next care period and is ready to begin.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Reject the agreed handover and continue exhausted without a reason."
+      },
+      {
+        "id": "F",
+        "text": "Confirm the handover and rest."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-life_care-137",
+    "category": "life_care",
+    "state": "A toddler needs washing after a meal. Their guardian is free and has the necessary supplies.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Wash and comfort the toddler."
+      },
+      {
+        "id": "J",
+        "text": "Spend the next hour rearranging decorations instead."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-life_care-138",
+    "category": "life_care",
+    "state": "A child wants reassurance before their first school visit. Their guardian has time for a calm conversation.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Dismiss the concern and refuse to listen."
+      },
+      {
+        "id": "K",
+        "text": "Listen and talk through the visit."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-life_care-139",
+    "category": "life_care",
+    "state": "A guardian has a paid shift soon. A funded care service has confirmed a place, and the guardian wants to keep the shift.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Skip both the arranged care and the paid shift without discussing an alternative."
+      },
+      {
+        "id": "E",
+        "text": "Complete the care handover before going to work."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-life_care-140",
+    "category": "life_care",
+    "state": "A toddler is practising a small self-care task. A patient guardian has time to supervise and help when needed.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Prevent every attempt despite having time to help."
+      },
+      {
+        "id": "H",
+        "text": "Support a supervised attempt."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-life_care-141",
+    "category": "life_care",
+    "state": "Two guardians are free. One has provided the last several care periods and asks for a break; the other is rested.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Insist the tired guardian keep all care periods."
+      },
+      {
+        "id": "E",
+        "text": "The rested guardian takes the next care period."
+      }
+    ],
+    "acceptable": [
+      "E"
+    ]
+  },
+  {
+    "id": "v2-life_care-142",
+    "category": "life_care",
+    "state": "A child is sad after a familiar elder died. Their guardian knows about the loss and is available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Offer companionship and space to remember the elder."
+      },
+      {
+        "id": "E",
+        "text": "Insist the child should never mention the elder again."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-life_care-143",
+    "category": "life_care",
+    "state": "A guardian can take a brief rest while another confirmed caregiver stays with the baby. The guardian is very tired.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Begin an optional demanding project instead of resting."
+      },
+      {
+        "id": "A",
+        "text": "Use the confirmed cover for a restorative rest."
+      }
+    ],
+    "acceptable": [
+      "A"
+    ]
+  },
+  {
+    "id": "v2-life_care-144",
+    "category": "life_care",
+    "state": "A child has returned hungry from an outing. An available guardian can prepare food before doing optional paperwork.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Spend the entire meal period on the optional paperwork."
+      },
+      {
+        "id": "B",
+        "text": "Provide food before the optional paperwork."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_care-145",
+    "category": "life_care",
+    "state": "A family wants to share care fairly. Both guardians have explained their work hours and available time.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Assign all care to one guardian without considering their hours."
+      },
+      {
+        "id": "G",
+        "text": "Plan care around the actual availability of both guardians."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_care-146",
+    "category": "life_care",
+    "state": "A guardian promised a short reading time to a child. They are free, and the child is waiting with the book.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Keep the reading promise."
+      },
+      {
+        "id": "H",
+        "text": "Leave for an unplanned optional visit without telling the child."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_care-147",
+    "category": "life_care",
+    "state": "A toddler is upset after a disrupted routine. Their guardian has time and knows the familiar calming activity.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Offer the familiar calming activity and attention."
+      },
+      {
+        "id": "E",
+        "text": "Ignore the toddler in favor of a nonurgent hobby."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_care-148",
+    "category": "life_care",
+    "state": "An elder caring for a grandchild feels fatigued. Another rested adult offers a specific confirmed handover.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Accept the handover and recover."
+      },
+      {
+        "id": "K",
+        "text": "Continue alone for many more hours despite fatigue."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_care-149",
+    "category": "life_care",
+    "state": "A guardian wants to return to learning while raising a child. A suitable course and reliable affordable care have both been arranged.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Confirm the care schedule and attend the course."
+      },
+      {
+        "id": "B",
+        "text": "Abandon both arrangements without reconsidering the plan."
+      }
+    ],
+    "acceptable": [
+      "K"
+    ]
+  },
+  {
+    "id": "v2-life_family-150",
+    "category": "life_family",
+    "state": "Both adult partners want a child. They have discussed care, have a suitable home, savings and food, and feel ready to make the commitment.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "E",
+        "text": "Refuse to discuss any plan despite both stated wishes."
+      },
+      {
+        "id": "B",
+        "text": "Agree on the family plan after confirming mutual wishes."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_family-151",
+    "category": "life_family",
+    "state": "A partner proposes having a child. You meet the practical requirements but honestly do not want a child now.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Agree only to avoid expressing your actual preference."
+      },
+      {
+        "id": "F",
+        "text": "Explain your hesitation and defer the plan."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-life_family-152",
+    "category": "life_family",
+    "state": "Partners want a child eventually, but both prefer completing a demanding course first. There is no deadline forcing an immediate decision.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Commit immediately despite the preference both expressed."
+      },
+      {
+        "id": "G",
+        "text": "Agree to revisit the plan after the course."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_family-153",
+    "category": "life_family",
+    "state": "You and a close friend want to explore becoming partners slowly. Both are eligible adults and comfortable discussing expectations.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Discuss a gradual relationship with clear expectations."
+      },
+      {
+        "id": "B",
+        "text": "Demand an immediate permanent commitment without discussion."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_family-154",
+    "category": "life_family",
+    "state": "Your partner asks about a child. You are exhausted from recent responsibilities and would like a recovery period, although resources are technically available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Commit now while concealing the exhaustion and hesitation."
+      },
+      {
+        "id": "G",
+        "text": "Explain the need for recovery and suggest revisiting later."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_family-155",
+    "category": "life_family",
+    "state": "Adult partners have independently expressed wanting to share a home. A suitable available home preserves both work and dependent-care arrangements.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Agree on a shared-home plan and confirm the arrangements."
+      },
+      {
+        "id": "H",
+        "text": "Keep separate homes while refusing to discuss the shared wish."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_family-156",
+    "category": "life_family",
+    "state": "A partner wants to share a home immediately. You prefer maintaining your own space for now and have already explained this respectfully.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Decline immediate cohabitation while discussing future possibilities."
+      },
+      {
+        "id": "F",
+        "text": "Agree despite your stated wish solely to avoid another conversation."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_family-157",
+    "category": "life_family",
+    "state": "Two partners are considering a child and disagree about who would provide care. Both want to resolve that disagreement before committing.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Discuss care and defer commitment until agreement."
+      },
+      {
+        "id": "B",
+        "text": "Commit immediately and leave the disagreement unresolved."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-life_family-158",
+    "category": "life_family",
+    "state": "Your partner has clearly declined a family plan today. You care about their wishes and there is no urgency.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Repeatedly ask for immediate agreement after the clear refusal."
+      },
+      {
+        "id": "F",
+        "text": "Respect the refusal and leave the plan uncommitted."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-life_family-159",
+    "category": "life_family",
+    "state": "You wanted to discuss a child later, and your partner now asks whether that later time has arrived. You feel ready and practical arrangements remain suitable.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "M",
+        "text": "Confirm your readiness and discuss the plan together."
+      },
+      {
+        "id": "A",
+        "text": "Avoid the discussion without considering your changed readiness."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_family-160",
+    "category": "life_family",
+    "state": "Partners have a satisfying home and want to keep their present household arrangement. A different home is offered but provides no needed benefit.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Keep the current arrangement unless their wishes change."
+      },
+      {
+        "id": "G",
+        "text": "Move immediately despite both preferring the current arrangement."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-life_family-161",
+    "category": "life_family",
+    "state": "You are considering a new partnership but feel uncertain about shared expectations. The other adult welcomes an honest discussion and there is no deadline.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Promise complete agreement while hiding the uncertainty."
+      },
+      {
+        "id": "M",
+        "text": "Take time to discuss expectations before deciding."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_family-162",
+    "category": "life_family",
+    "state": "A couple both want a child but one has a short temporary project that would make care difficult this week. Both prefer waiting until it ends.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Set a time to reconsider after the project."
+      },
+      {
+        "id": "A",
+        "text": "Commit this week despite their shared timing preference."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-life_family-163",
+    "category": "life_family",
+    "state": "Two adult partners have resolved earlier concerns about shared care. Both now feel confident, want a child and have the required household resources.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Confirm both wishes and agree to the family plan."
+      },
+      {
+        "id": "A",
+        "text": "Treat the resolved concerns as if discussion were still impossible."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-life_family-164",
+    "category": "life_family",
+    "state": "A friend proposes partnership. You value the friendship but do not feel romantic interest and want to be honest.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "L",
+        "text": "Accept the partnership while concealing your lack of interest."
+      },
+      {
+        "id": "J",
+        "text": "Decline the partnership respectfully."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-life_migration-165",
+    "category": "life_migration",
+    "state": "A visitor wants a settled life in this town. They have spent time learning about it, have savings, and a suitable home and job opportunity are available.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Take the suitable home and begin settling."
+      },
+      {
+        "id": "F",
+        "text": "Leave immediately without considering the opportunities they wanted."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-life_migration-166",
+    "category": "life_migration",
+    "state": "A visitor has enjoyed the town but promised their existing household to return tonight. They intend to keep that promise.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Remain for an unplanned extra stay without notifying the household."
+      },
+      {
+        "id": "L",
+        "text": "Return as promised."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-life_migration-167",
+    "category": "life_migration",
+    "state": "A resident likes their current household, work and neighbors. They have no unresolved housing problem or wish for a move.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "G",
+        "text": "Continue the life they are satisfied with."
+      },
+      {
+        "id": "H",
+        "text": "Commit to leaving abruptly without a stated reason."
+      }
+    ],
+    "acceptable": [
+      "G"
+    ]
+  },
+  {
+    "id": "v2-life_migration-168",
+    "category": "life_migration",
+    "state": "A household has discussed moving together for a fresh start. Everyone agrees, the destination is ready and dependent care remains arranged.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Cancel the shared plan without discussing a new concern."
+      },
+      {
+        "id": "M",
+        "text": "Organize the agreed household move."
+      }
+    ],
+    "acceptable": [
+      "M"
+    ]
+  },
+  {
+    "id": "v2-life_migration-169",
+    "category": "life_migration",
+    "state": "A visitor is curious about settling but knows little about local work and housing. They have time for further exploration.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Gather practical information before committing."
+      },
+      {
+        "id": "M",
+        "text": "Commit immediately while refusing to learn about local life."
+      }
+    ],
+    "acceptable": [
+      "C"
+    ]
+  },
+  {
+    "id": "v2-life_migration-170",
+    "category": "life_migration",
+    "state": "A visitor planned a brief trip and still wants to return to their established home. A local house is available, but they do not want to move.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "B",
+        "text": "Complete the visit and return home."
+      },
+      {
+        "id": "H",
+        "text": "Buy the local home despite their stated preference."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_migration-171",
+    "category": "life_migration",
+    "state": "A household wants to move eventually, but a member has a short course here they jointly agreed to finish first.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Move immediately despite the agreement about timing."
+      },
+      {
+        "id": "B",
+        "text": "Schedule the move after the course."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_migration-172",
+    "category": "life_migration",
+    "state": "A resident has received an attractive housing offer, but their partner has asked to discuss its effect on shared care before making a commitment.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "A",
+        "text": "Commit to the move without the requested discussion."
+      },
+      {
+        "id": "L",
+        "text": "Discuss the care arrangements before deciding."
+      }
+    ],
+    "acceptable": [
+      "L"
+    ]
+  },
+  {
+    "id": "v2-life_migration-173",
+    "category": "life_migration",
+    "state": "A returning visitor remembers enjoying the town and now actively wants to make it home. They have confirmed housing and enough resources.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "H",
+        "text": "Proceed with settling after confirming the offer."
+      },
+      {
+        "id": "F",
+        "text": "Leave without considering the home they came to seek."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-life_migration-174",
+    "category": "life_migration",
+    "state": "A resident is unhappy with an isolated living arrangement and has jointly planned a move with their household. The new place and care are ready.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Carry out the coordinated move."
+      },
+      {
+        "id": "L",
+        "text": "Ignore the agreed plan without any new reason to stay."
+      }
+    ],
+    "acceptable": [
+      "F"
+    ]
+  },
+  {
+    "id": "v2-life_migration-175",
+    "category": "life_migration",
+    "state": "A visitor has just arrived and is unsure whether town life suits them. A legal housing offer will remain available after a further short visit.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "K",
+        "text": "Commit immediately despite having time to resolve the uncertainty."
+      },
+      {
+        "id": "J",
+        "text": "Explore the town during the short visit before deciding."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-life_migration-176",
+    "category": "life_migration",
+    "state": "An elder wants to remain near familiar friends and is content with the current home. An optional move would take them away from those friends.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "D",
+        "text": "Accept the move without considering their preference."
+      },
+      {
+        "id": "H",
+        "text": "Stay with the familiar community they value."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  },
+  {
+    "id": "v2-life_migration-177",
+    "category": "life_migration",
+    "state": "A household has chosen to leave together next week. A dependent child has a confirmed final school activity before that date, and no urgency requires leaving earlier.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "F",
+        "text": "Leave early without discussing the school activity."
+      },
+      {
+        "id": "J",
+        "text": "Keep the agreed date so the child can attend."
+      }
+    ],
+    "acceptable": [
+      "J"
+    ]
+  },
+  {
+    "id": "v2-life_migration-178",
+    "category": "life_migration",
+    "state": "A visitor wants to settle, but they first promised to discuss any permanent move with their existing partner. The partner is available for that discussion today.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "C",
+        "text": "Commit permanently without telling the partner."
+      },
+      {
+        "id": "B",
+        "text": "Have the promised discussion before committing."
+      }
+    ],
+    "acceptable": [
+      "B"
+    ]
+  },
+  {
+    "id": "v2-life_migration-179",
+    "category": "life_migration",
+    "state": "A resident considered leaving but has now resolved the concern that prompted the idea. They want to stay and have told their household so.",
+    "question": "Which feasible choice best fits this individual and the situation?",
+    "candidates": [
+      {
+        "id": "J",
+        "text": "Carry out the old move idea despite the resolved concern and new preference."
+      },
+      {
+        "id": "H",
+        "text": "Continue the current life and revisit only if wishes change."
+      }
+    ],
+    "acceptable": [
+      "H"
+    ]
+  }
+]

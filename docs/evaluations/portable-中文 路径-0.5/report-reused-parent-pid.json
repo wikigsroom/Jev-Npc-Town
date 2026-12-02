@@ -1,0 +1,22 @@
+{
+  "scope": "Actual portable wrapper; native Windows, restricted PATH, Chinese and space-containing path",
+  "temporaryDirectory": "C:\\dev\\sandbox\\JEV-NPC\\.cache\\portable-0.5-final",
+  "checks": [
+    {
+      "name": "portable extraction and entire process tree stay below 10 GB",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "portableBytes": 1404716131,
+  "failure": "TimeoutError: browserContext.waitForEvent: Timeout 90000ms exceeded while waiting for event \"page\"",
+  "forcedCleanup": true,
+  "wrapperExited": false,
+  "seconds": 166.92874339999997,
+  "completeProcessMemory": {
+    "peakWorkingSetBytes": 316731392,
+    "peakPrivateBytes": 305451008,
+    "samples": 3125
+  }
+}

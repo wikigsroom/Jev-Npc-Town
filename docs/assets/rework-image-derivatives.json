@@ -1,0 +1,630 @@
+[
+  {
+    "file": "assets/public/art/paint-plaster-blue.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "d8a7f14568244a2d4d420745a01eefaf0e481d3b25dd390d1405fe209b0c1e36"
+  },
+  {
+    "file": "assets/public/art/paint-plaster-ochre.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "093d8456a950c6ec5b54b9314386448798e945bb5fe7eabb2fc1cf75fe4901cc"
+  },
+  {
+    "file": "assets/public/art/paint-brick.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "a6816d1ea2b78e84fc96c157e3339bcbb3c7ec1c82eb3300c760b6c3c50dee1a"
+  },
+  {
+    "file": "assets/public/art/paint-cobble.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "0478455f9bf08e46f5011e9ede32a89720b54b9d04c3c516b9382a8641509de0"
+  },
+  {
+    "file": "assets/public/art/paint-granite.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "7e226525c3ff0d3e2b2300e1cd01c9bcc6d1667328a3d73b0487f498fe2d9f68"
+  },
+  {
+    "file": "assets/public/art/paint-roof-tile.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "2c642ab3f5b945f833b4ab4f8a9de1b95ba240554d46bb79b2ff11a190c6fe73"
+  },
+  {
+    "file": "assets/public/art/paint-timber.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; color .78, contrast .75, brightness 1.15",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "690e997672e646c43695ea448549e84bb19e9a65736285a80de6dd3edd0bd567"
+  },
+  {
+    "file": "assets/public/art/paint-brush.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize; neutral luminance pigment",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "ce90c811e1157140a01d61d535a88defcfc33bb2487572099a33c6a6555aad66"
+  },
+  {
+    "file": "assets/public/art/paint-water.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "equal 3x3 grid crop; two-pixel edge exclusion; 512px resize",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "750ea1c0057af2dce5fe1d21f30a4849e9eb0bdd2b88afce2514f4f1767e585a"
+  },
+  {
+    "file": "assets/public/art/paint-earth.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "f5a4ca8aec9ea814ea7968188e675eff58e15bec2e09c4728589670ffb01bb5d"
+  },
+  {
+    "file": "assets/public/art/paint-grass.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "c86a08005c4e6d0d17bc65482ec0bc837df0534a702531c4693af96973a046b4"
+  },
+  {
+    "file": "assets/public/art/paint-roof-slate.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "016c7f5eed1dd3c4187691b156768ba85e25b9d8b9602a3c452023e90cfcfc32"
+  },
+  {
+    "file": "assets/public/art/paint-roof-metal.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "b2a24258c36275ecaf4dbe3037eb0caa23e7002650bcc57dc627278c6d822eae"
+  },
+  {
+    "file": "assets/public/art/paint-plaster-bone.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "46d2a9f89b880d1e817c773fac8dd2a41bc0f3dcb4a8081f406f7af26f187a01"
+  },
+  {
+    "file": "assets/public/art/paint-brick-wash.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "18bec5668a1da8c11545e029e00a5603c904c1b4feb98c5aa285c0ee8b7fe2c3"
+  },
+  {
+    "file": "assets/public/art/paint-notices.webp",
+    "source": "output/imagegen/rework-ground-surfaces.png",
+    "source_sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      512,
+      512
+    ],
+    "method": "inspected additional surface; equal grid crop, 512px resize and restrained saturation",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "9a53dd8c2739d15a3e9e5e29ebc8d78040ddc67d11cb262912c094f57c043bf3"
+  },
+  {
+    "file": "assets/public/art/paint-atlas.webp",
+    "source": "output/imagegen/rework-materials.png",
+    "source_sha256": "45de42334000cbf480bd4249bf2713c29c2abc0f08fe581f4b34d4390816d655",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "method": "16 inspected surfaces from both Sub2 material sheets packed into 2048px 4x4 atlas; original surfaces use reduced saturation/contrast and lifted value; neutral brush preserves clothing tint",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "dd67a62ef2ec5eb94f42f8e5164bb24f5a703c629c57267e857ab3f36d3a1a77",
+    "additional_source": {
+      "file": "output/imagegen/rework-ground-surfaces.png",
+      "sha256": "3983147f4cc676ada7402d48cc65996bc002a6cfee0c25f0ad47478b6fbb4e27"
+    }
+  },
+  {
+    "file": "assets/public/art/portrait-0.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 0; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "a508992bfea01a285514ceb856244fb58ef8f6c4f5f1ea2edc8dcc854121a8b5"
+  },
+  {
+    "file": "assets/public/art/portrait-1.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 1; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "6df190921d40fa2b1d25d417c12c56649f770febab47e9e5e69d3b8c8b66862f"
+  },
+  {
+    "file": "assets/public/art/portrait-2.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 2; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "f43a18fc683c64224f9a11d742d942c12e7a37fcfc15ffba930d5fe6a3bba55e"
+  },
+  {
+    "file": "assets/public/art/portrait-3.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 3; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "8c3105fac74b7c7389ecd20547eaf3c4491d381ebd71a7821a8828eb89ab1468"
+  },
+  {
+    "file": "assets/public/art/portrait-4.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 4; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "e2a10d233a6481edcbdd950d0d2aed5769c47d4adf432d189071e4359709b4bd"
+  },
+  {
+    "file": "assets/public/art/portrait-5.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 5; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "8e914e6e3ee87253020fc681b767c02723e425fe630fd16b0e479d7a221d253c"
+  },
+  {
+    "file": "assets/public/art/portrait-6.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 6; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "43f8a422b6930c423672ea3090af55d4f26eb753fe537d825560016c3ada687c"
+  },
+  {
+    "file": "assets/public/art/portrait-7.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 7; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "0c12abcc628b115247b849a0b328173877aac6892e453b4237ebd6f3f4a4c3ec"
+  },
+  {
+    "file": "assets/public/art/portrait-8.webp",
+    "source": "output/imagegen/rework-portraits.png",
+    "source_sha256": "07102f59ee425e407fba475e12ac7ecec9b92c6b61269e60cb4bb4a44766c4d6",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "identity 8; equal-grid portrait crop, focus on face",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "94c04ef75e1bb2485fe8b17c238d568364ff6e12162c9ad8bb1966702ca1fba4"
+  },
+  {
+    "file": "assets/public/art/title.webp",
+    "source": "output/imagegen/rework-town.png",
+    "source_sha256": "7b7571d62db27d5fcc6c6dc157cb34b648f957d31f434773e14051b504d5b52c",
+    "source_dimensions": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "method": "inspected original harbor painting used only for title/menu art",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "f732cbb11c3de0d99a10ee9b8f313dfaa3d3e013eb0337333931a10a0c216277"
+  },
+  {
+    "file": "assets/public/art/age-0-0.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 0, stage 0; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "1e8fd87641d736a09c6e6b385b5ae1663451b778f7cd43834e31ff076844a309"
+  },
+  {
+    "file": "assets/public/art/age-0-1.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 0, stage 1; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "ddfde0fff3cde302897e44ab1006782feeb17d209388ad64c57e2717f08378fe"
+  },
+  {
+    "file": "assets/public/art/age-0-2.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 0, stage 2; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "30dbfab0213245a26cb7b9b025a6881478f0c328e867880f7d2ea5daf83c19be"
+  },
+  {
+    "file": "assets/public/art/age-0-3.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 0, stage 3; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "42a21d874ae57834c803a069e2952ea8e0bf77e263057d916eb51ee3a042681d"
+  },
+  {
+    "file": "assets/public/art/age-0-4.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 0, stage 4; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "9b9f4e005bb3a9f11b6c29d686a526ae51c545b2488a5409887a056dfc3a0fab"
+  },
+  {
+    "file": "assets/public/art/age-0-5.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 0, stage 5; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "7f99995e5e4897a093a23908018ea2ba65ba82341e236f657d2acaaac0cc666d"
+  },
+  {
+    "file": "assets/public/art/age-1-0.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 1, stage 0; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "ef5db63c6eb37ab54e15692fa0fa5c4e35dd42bd7de693920f331ce6137edff5"
+  },
+  {
+    "file": "assets/public/art/age-1-1.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 1, stage 1; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "2e35c08864b109c2c3559df7a730b1cda67769719907fef196f3c228ff2d4435"
+  },
+  {
+    "file": "assets/public/art/age-1-2.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 1, stage 2; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "c1d0676e862db000386c3b75a92259dbf3e09ad789d2224f772c209d28d082c2"
+  },
+  {
+    "file": "assets/public/art/age-1-3.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 1, stage 3; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "3d02749a8298995afa3e89a559e7b6d3c5a8ea13d2b7d053d88df7064ee50411"
+  },
+  {
+    "file": "assets/public/art/age-1-4.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 1, stage 4; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "db98adb08041ca8cc6539ad7d496420c7cbd812ee02dcf5a816e805367437e2e"
+  },
+  {
+    "file": "assets/public/art/age-1-5.webp",
+    "source": "output/imagegen/rework-life-stages.png",
+    "source_sha256": "575b4ba5a2b882f1c37f00634f4b77aae96a2bb572317d6e2a886b619938c5a5",
+    "source_dimensions": [
+      1774,
+      887
+    ],
+    "dimensions": [
+      320,
+      360
+    ],
+    "method": "inspected six-stage sheet; row 1, stage 5; face-centered crop",
+    "image_review": "Main agent visually inspected source: accepted for this purpose",
+    "sha256": "1ae43352d931732dbb3b314a730a53e57e35d084ac6ef56c2305382e653f78b0"
+  }
+]

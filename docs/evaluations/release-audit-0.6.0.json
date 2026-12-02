@@ -1,0 +1,43 @@
+{
+  "scope": "Packaged native directory intended for the portable archive; resource identity and package inventory. The self-extracting EXE and clean-machine behavior require separate verification.",
+  "checks": [
+    {
+      "name": "embedded integrity manifest matches build input",
+      "ok": true
+    },
+    {
+      "name": "packaged desktop/main.cjs matches reviewed source",
+      "ok": true
+    },
+    {
+      "name": "packaged desktop/preload.cjs matches reviewed source",
+      "ok": true
+    },
+    {
+      "name": "all runtime resource hashes match",
+      "ok": true
+    },
+    {
+      "name": "no gateway skill, environment file, training set or user saves packaged",
+      "ok": true
+    },
+    {
+      "name": "adaptation identity town-head.safetensors",
+      "ok": true
+    },
+    {
+      "name": "adaptation identity town-lora.safetensors",
+      "ok": true
+    },
+    {
+      "name": "model and runtime attribution included",
+      "ok": true
+    }
+  ],
+  "mismatches": [],
+  "checkedFiles": 2807,
+  "forbiddenNames": [],
+  "adaptation": "town-v5-epoch3",
+  "passed": true,
+  "version": "0.6.0"
+}

@@ -1,0 +1,25 @@
+{
+  "classification": "Offline development screening, with previously observed production obligations reported separately; no new acceptance evidence",
+  "script_sha256": "3fa8a6a6ae77ad21f060d23f641a9bbbd9cab690a8ae4b8946e142b55743fb98",
+  "sources": [
+    "label-diagnostic-v6",
+    "label-diagnostic-v6-full"
+  ],
+  "modes": [
+    "native",
+    "opaque",
+    "numeric",
+    "text-only",
+    "neutral-label"
+  ],
+  "methods": [
+    "mean-probability",
+    "mean-logit-then-softmax"
+  ],
+  "parameters": "All five previously recorded label modes have weight 1/5. No subset selection, learned weights, temperature, or threshold fitting.",
+  "thresholds": {
+    "paired_target_probability_increase": 0.05
+  },
+  "invariants": "Align candidates by original IDs. Require identical cases and candidate sets in all modes. Validate stored probabilities against logits.",
+  "limitations": "These two experimental adapters are not shipping v5. Cached CUDA results cannot establish CPU latency, RAM cost, or new unseen quality."
+}

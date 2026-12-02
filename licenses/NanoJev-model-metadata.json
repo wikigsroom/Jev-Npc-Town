@@ -1,0 +1,10 @@
+{
+  "id": "C-Tianyu/NanoJev",
+  "metadata_api_retrieved": false,
+  "review_date": "2026-09-21",
+  "model_card": "https://huggingface.co/C-Tianyu/NanoJev",
+  "base_model_card": "https://huggingface.co/Qwen/Qwen3-0.6B",
+  "observed_license_statement": "NanoJev source code: MIT. Qwen3 base: upstream Apache-2.0. The NanoJev model card does not separately declare a weight license tag.",
+  "original_checkpoint_sha256": "f68c47d66998231b86b7e91b4ed5e82ae23acf104c8b7cd6d165c3ac7b7ffe1b",
+  "note": "Primary model cards were manually inspected through web retrieval. This record is not a successful API metadata download and does not infer additional weight licensing."
+}

@@ -1,0 +1,39 @@
+node_modules/
+.venv/
+.cache/
+.pytest_cache/
+.tmp/
+.tools/
+__pycache__/
+*.pyc
+frontend-dist/
+dist/
+packaging/backend/
+packaging/work/
+models/nanojev/*.safetensors
+data/
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.sqlite3*
+*.db-journal
+*.tsbuildinfo
+
+# Keep only explicitly selected documentation evidence in Git.
+/docs/evaluations/
+/docs/screenshots/0.6.2/
+/docs/screenshots/**/*.png
+
+# Original image sources are part of the reproducible art pipeline.
+/output/*
+!/output/imagegen/
+
+# Windows/macOS editor state
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

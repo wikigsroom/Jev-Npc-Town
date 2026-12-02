@@ -1,0 +1,4931 @@
+{
+  "seed": 7142,
+  "days": 244,
+  "seconds": 2015.2669378999854,
+  "source": "Deterministic recorded test choices, NO MODEL",
+  "daily": [
+    {
+      "day": 1,
+      "residents": 10,
+      "visitors": 0,
+      "births": 0,
+      "outside_births": 0,
+      "deaths": 0,
+      "immigrations": 2,
+      "emigrations": 0,
+      "historical_people": 11,
+      "ledger": 49,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 2,
+      "residents": 10,
+      "visitors": 0,
+      "births": 0,
+      "outside_births": 0,
+      "deaths": 0,
+      "immigrations": 2,
+      "emigrations": 0,
+      "historical_people": 13,
+      "ledger": 102,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 3,
+      "residents": 10,
+      "visitors": 0,
+      "births": 0,
+      "outside_births": 0,
+      "deaths": 0,
+      "immigrations": 2,
+      "emigrations": 0,
+      "historical_people": 15,
+      "ledger": 160,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 4,
+      "residents": 10,
+      "visitors": 0,
+      "births": 0,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 16,
+      "ledger": 218,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 5,
+      "residents": 12,
+      "visitors": 1,
+      "births": 2,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 19,
+      "ledger": 271,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 6,
+      "residents": 13,
+      "visitors": 1,
+      "births": 3,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 20,
+      "ledger": 307,
+      "stages": {
+        "infant": 3,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 7,
+      "residents": 13,
+      "visitors": 0,
+      "births": 3,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 21,
+      "ledger": 353,
+      "stages": {
+        "infant": 1,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 8,
+      "residents": 13,
+      "visitors": 0,
+      "births": 3,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 22,
+      "ledger": 401,
+      "stages": {
+        "infant": 0,
+        "toddler": 3,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 9,
+      "residents": 13,
+      "visitors": 0,
+      "births": 3,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 23,
+      "ledger": 455,
+      "stages": {
+        "infant": 0,
+        "toddler": 3,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 10,
+      "residents": 14,
+      "visitors": 0,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 26,
+      "ledger": 510,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 2,
+        "teen": 0,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 11,
+      "residents": 14,
+      "visitors": 1,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 3,
+      "emigrations": 0,
+      "historical_people": 27,
+      "ledger": 567,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 3,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 12,
+      "residents": 8,
+      "visitors": 1,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 4,
+      "emigrations": 7,
+      "historical_people": 28,
+      "ledger": 618,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 13,
+      "residents": 7,
+      "visitors": 0,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 6,
+      "emigrations": 10,
+      "historical_people": 28,
+      "ledger": 658,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 14,
+      "residents": 9,
+      "visitors": 1,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 8,
+      "emigrations": 10,
+      "historical_people": 29,
+      "ledger": 697,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 15,
+      "residents": 10,
+      "visitors": 0,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 30,
+      "ledger": 743,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 16,
+      "residents": 10,
+      "visitors": 0,
+      "births": 4,
+      "outside_births": 0,
+      "deaths": 1,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 31,
+      "ledger": 792,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 17,
+      "residents": 11,
+      "visitors": 0,
+      "births": 5,
+      "outside_births": 0,
+      "deaths": 2,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 33,
+      "ledger": 848,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 18,
+      "residents": 12,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 2,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 34,
+      "ledger": 899,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 19,
+      "residents": 12,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 2,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 34,
+      "ledger": 947,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 1,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 20,
+      "residents": 12,
+      "visitors": 1,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 2,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 35,
+      "ledger": 998,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 21,
+      "residents": 12,
+      "visitors": 1,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 2,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 35,
+      "ledger": 1050,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 22,
+      "residents": 12,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 3,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 36,
+      "ledger": 1099,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 1,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 23,
+      "residents": 12,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 4,
+      "immigrations": 9,
+      "emigrations": 10,
+      "historical_people": 37,
+      "ledger": 1144,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 1,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 24,
+      "residents": 5,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 5,
+      "immigrations": 10,
+      "emigrations": 18,
+      "historical_people": 38,
+      "ledger": 1172,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 3,
+        "elder": 2
+      }
+    },
+    {
+      "day": 25,
+      "residents": 7,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 6,
+      "immigrations": 12,
+      "emigrations": 18,
+      "historical_people": 38,
+      "ledger": 1200,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 3
+      }
+    },
+    {
+      "day": 26,
+      "residents": 7,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 8,
+      "immigrations": 13,
+      "emigrations": 18,
+      "historical_people": 39,
+      "ledger": 1232,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 27,
+      "residents": 7,
+      "visitors": 0,
+      "births": 6,
+      "outside_births": 0,
+      "deaths": 8,
+      "immigrations": 13,
+      "emigrations": 18,
+      "historical_people": 39,
+      "ledger": 1266,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 28,
+      "residents": 9,
+      "visitors": 1,
+      "births": 7,
+      "outside_births": 0,
+      "deaths": 10,
+      "immigrations": 14,
+      "emigrations": 18,
+      "historical_people": 42,
+      "ledger": 1309,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 29,
+      "residents": 9,
+      "visitors": 0,
+      "births": 8,
+      "outside_births": 0,
+      "deaths": 12,
+      "immigrations": 14,
+      "emigrations": 18,
+      "historical_people": 43,
+      "ledger": 1354,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 30,
+      "residents": 11,
+      "visitors": 0,
+      "births": 8,
+      "outside_births": 0,
+      "deaths": 12,
+      "immigrations": 16,
+      "emigrations": 18,
+      "historical_people": 43,
+      "ledger": 1380,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 31,
+      "residents": 11,
+      "visitors": 0,
+      "births": 8,
+      "outside_births": 0,
+      "deaths": 12,
+      "immigrations": 16,
+      "emigrations": 18,
+      "historical_people": 43,
+      "ledger": 1415,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 32,
+      "residents": 11,
+      "visitors": 1,
+      "births": 8,
+      "outside_births": 0,
+      "deaths": 16,
+      "immigrations": 16,
+      "emigrations": 18,
+      "historical_people": 43,
+      "ledger": 1463,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 33,
+      "residents": 11,
+      "visitors": 0,
+      "births": 8,
+      "outside_births": 0,
+      "deaths": 17,
+      "immigrations": 16,
+      "emigrations": 18,
+      "historical_people": 43,
+      "ledger": 1502,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 34,
+      "residents": 12,
+      "visitors": 0,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 19,
+      "immigrations": 16,
+      "emigrations": 18,
+      "historical_people": 44,
+      "ledger": 1539,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 35,
+      "residents": 11,
+      "visitors": 0,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 21,
+      "immigrations": 16,
+      "emigrations": 18,
+      "historical_people": 45,
+      "ledger": 1574,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 36,
+      "residents": 7,
+      "visitors": 0,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 22,
+      "immigrations": 19,
+      "emigrations": 25,
+      "historical_people": 46,
+      "ledger": 1606,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 37,
+      "residents": 6,
+      "visitors": 1,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 22,
+      "immigrations": 21,
+      "emigrations": 28,
+      "historical_people": 47,
+      "ledger": 1635,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 38,
+      "residents": 8,
+      "visitors": 1,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 23,
+      "immigrations": 23,
+      "emigrations": 28,
+      "historical_people": 49,
+      "ledger": 1667,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 39,
+      "residents": 9,
+      "visitors": 3,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 24,
+      "immigrations": 24,
+      "emigrations": 28,
+      "historical_people": 49,
+      "ledger": 1699,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 40,
+      "residents": 10,
+      "visitors": 0,
+      "births": 9,
+      "outside_births": 0,
+      "deaths": 25,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 50,
+      "ledger": 1757,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 41,
+      "residents": 11,
+      "visitors": 1,
+      "births": 10,
+      "outside_births": 0,
+      "deaths": 25,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 52,
+      "ledger": 1813,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 42,
+      "residents": 13,
+      "visitors": 0,
+      "births": 12,
+      "outside_births": 0,
+      "deaths": 25,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 55,
+      "ledger": 1874,
+      "stages": {
+        "infant": 3,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 43,
+      "residents": 14,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 26,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 56,
+      "ledger": 1931,
+      "stages": {
+        "infant": 3,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 44,
+      "residents": 13,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 27,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 56,
+      "ledger": 1980,
+      "stages": {
+        "infant": 1,
+        "toddler": 3,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 45,
+      "residents": 13,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 27,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 56,
+      "ledger": 2018,
+      "stages": {
+        "infant": 0,
+        "toddler": 4,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 46,
+      "residents": 13,
+      "visitors": 1,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 29,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 56,
+      "ledger": 2072,
+      "stages": {
+        "infant": 0,
+        "toddler": 3,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 47,
+      "residents": 13,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 30,
+      "immigrations": 25,
+      "emigrations": 28,
+      "historical_people": 56,
+      "ledger": 2122,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 3,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 48,
+      "residents": 3,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 30,
+      "immigrations": 25,
+      "emigrations": 38,
+      "historical_people": 56,
+      "ledger": 2165,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 2,
+        "elder": 0
+      }
+    },
+    {
+      "day": 49,
+      "residents": 5,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 31,
+      "immigrations": 27,
+      "emigrations": 38,
+      "historical_people": 58,
+      "ledger": 2201,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 50,
+      "residents": 6,
+      "visitors": 0,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 34,
+      "immigrations": 28,
+      "emigrations": 38,
+      "historical_people": 58,
+      "ledger": 2247,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 51,
+      "residents": 8,
+      "visitors": 1,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 34,
+      "immigrations": 30,
+      "emigrations": 38,
+      "historical_people": 60,
+      "ledger": 2265,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 52,
+      "residents": 9,
+      "visitors": 2,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 34,
+      "immigrations": 31,
+      "emigrations": 38,
+      "historical_people": 60,
+      "ledger": 2326,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 53,
+      "residents": 9,
+      "visitors": 1,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 34,
+      "immigrations": 31,
+      "emigrations": 38,
+      "historical_people": 61,
+      "ledger": 2379,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 54,
+      "residents": 9,
+      "visitors": 1,
+      "births": 13,
+      "outside_births": 0,
+      "deaths": 35,
+      "immigrations": 31,
+      "emigrations": 38,
+      "historical_people": 62,
+      "ledger": 2435,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 55,
+      "residents": 11,
+      "visitors": 0,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 35,
+      "immigrations": 31,
+      "emigrations": 38,
+      "historical_people": 65,
+      "ledger": 2493,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 56,
+      "residents": 11,
+      "visitors": 1,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 36,
+      "immigrations": 31,
+      "emigrations": 38,
+      "historical_people": 66,
+      "ledger": 2535,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 57,
+      "residents": 10,
+      "visitors": 0,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 38,
+      "immigrations": 31,
+      "emigrations": 38,
+      "historical_people": 66,
+      "ledger": 2572,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 58,
+      "residents": 11,
+      "visitors": 1,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 39,
+      "immigrations": 32,
+      "emigrations": 38,
+      "historical_people": 66,
+      "ledger": 2632,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 59,
+      "residents": 11,
+      "visitors": 1,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 39,
+      "immigrations": 32,
+      "emigrations": 38,
+      "historical_people": 67,
+      "ledger": 2688,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 60,
+      "residents": 7,
+      "visitors": 0,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 39,
+      "immigrations": 34,
+      "emigrations": 44,
+      "historical_people": 67,
+      "ledger": 2743,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 1,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 61,
+      "residents": 9,
+      "visitors": 2,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 40,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 68,
+      "ledger": 2789,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 62,
+      "residents": 9,
+      "visitors": 1,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 40,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 68,
+      "ledger": 2833,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 63,
+      "residents": 9,
+      "visitors": 0,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 41,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 68,
+      "ledger": 2887,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 64,
+      "residents": 9,
+      "visitors": 0,
+      "births": 15,
+      "outside_births": 0,
+      "deaths": 42,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 68,
+      "ledger": 2935,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 65,
+      "residents": 10,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 43,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 70,
+      "ledger": 2975,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 66,
+      "residents": 10,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 43,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 70,
+      "ledger": 3017,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 67,
+      "residents": 10,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 43,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 70,
+      "ledger": 3057,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 68,
+      "residents": 10,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 43,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 70,
+      "ledger": 3100,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 69,
+      "residents": 10,
+      "visitors": 1,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 44,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 71,
+      "ledger": 3148,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 1,
+        "adult": 5,
+        "elder": 3
+      }
+    },
+    {
+      "day": 70,
+      "residents": 9,
+      "visitors": 1,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 45,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 72,
+      "ledger": 3186,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 1,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 71,
+      "residents": 9,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 45,
+      "immigrations": 36,
+      "emigrations": 44,
+      "historical_people": 72,
+      "ledger": 3224,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 1,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 72,
+      "residents": 3,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 46,
+      "immigrations": 37,
+      "emigrations": 51,
+      "historical_people": 73,
+      "ledger": 3262,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 3,
+        "elder": 0
+      }
+    },
+    {
+      "day": 73,
+      "residents": 4,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 46,
+      "immigrations": 38,
+      "emigrations": 51,
+      "historical_people": 73,
+      "ledger": 3290,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 74,
+      "residents": 5,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 46,
+      "immigrations": 39,
+      "emigrations": 51,
+      "historical_people": 74,
+      "ledger": 3320,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 75,
+      "residents": 7,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 46,
+      "immigrations": 41,
+      "emigrations": 51,
+      "historical_people": 74,
+      "ledger": 3350,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 76,
+      "residents": 8,
+      "visitors": 0,
+      "births": 16,
+      "outside_births": 0,
+      "deaths": 47,
+      "immigrations": 42,
+      "emigrations": 51,
+      "historical_people": 74,
+      "ledger": 3387,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 77,
+      "residents": 10,
+      "visitors": 0,
+      "births": 17,
+      "outside_births": 0,
+      "deaths": 48,
+      "immigrations": 43,
+      "emigrations": 51,
+      "historical_people": 75,
+      "ledger": 3427,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 78,
+      "residents": 12,
+      "visitors": 0,
+      "births": 18,
+      "outside_births": 0,
+      "deaths": 49,
+      "immigrations": 44,
+      "emigrations": 51,
+      "historical_people": 76,
+      "ledger": 3468,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 2
+      }
+    },
+    {
+      "day": 79,
+      "residents": 13,
+      "visitors": 0,
+      "births": 19,
+      "outside_births": 0,
+      "deaths": 51,
+      "immigrations": 44,
+      "emigrations": 51,
+      "historical_people": 78,
+      "ledger": 3508,
+      "stages": {
+        "infant": 2,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 2
+      }
+    },
+    {
+      "day": 80,
+      "residents": 13,
+      "visitors": 1,
+      "births": 19,
+      "outside_births": 0,
+      "deaths": 51,
+      "immigrations": 44,
+      "emigrations": 51,
+      "historical_people": 79,
+      "ledger": 3542,
+      "stages": {
+        "infant": 1,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 2
+      }
+    },
+    {
+      "day": 81,
+      "residents": 14,
+      "visitors": 1,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 52,
+      "immigrations": 44,
+      "emigrations": 51,
+      "historical_people": 80,
+      "ledger": 3583,
+      "stages": {
+        "infant": 1,
+        "toddler": 3,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 4
+      }
+    },
+    {
+      "day": 82,
+      "residents": 14,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 52,
+      "immigrations": 44,
+      "emigrations": 51,
+      "historical_people": 80,
+      "ledger": 3618,
+      "stages": {
+        "infant": 1,
+        "toddler": 2,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 5
+      }
+    },
+    {
+      "day": 83,
+      "residents": 13,
+      "visitors": 1,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 54,
+      "immigrations": 44,
+      "emigrations": 51,
+      "historical_people": 80,
+      "ledger": 3659,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 2,
+        "teen": 0,
+        "adult": 5,
+        "elder": 4
+      }
+    },
+    {
+      "day": 84,
+      "residents": 0,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 56,
+      "immigrations": 45,
+      "emigrations": 64,
+      "historical_people": 80,
+      "ledger": 3696,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 0,
+        "elder": 0
+      }
+    },
+    {
+      "day": 85,
+      "residents": 2,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 57,
+      "immigrations": 47,
+      "emigrations": 64,
+      "historical_people": 81,
+      "ledger": 3710,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 2,
+        "elder": 0
+      }
+    },
+    {
+      "day": 86,
+      "residents": 4,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 57,
+      "immigrations": 49,
+      "emigrations": 64,
+      "historical_people": 81,
+      "ledger": 3727,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 87,
+      "residents": 4,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 0,
+      "deaths": 57,
+      "immigrations": 49,
+      "emigrations": 64,
+      "historical_people": 81,
+      "ledger": 3751,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 88,
+      "residents": 6,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 1,
+      "deaths": 58,
+      "immigrations": 51,
+      "emigrations": 64,
+      "historical_people": 83,
+      "ledger": 3783,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 89,
+      "residents": 6,
+      "visitors": 0,
+      "births": 20,
+      "outside_births": 1,
+      "deaths": 58,
+      "immigrations": 51,
+      "emigrations": 64,
+      "historical_people": 83,
+      "ledger": 3815,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 1
+      }
+    },
+    {
+      "day": 90,
+      "residents": 9,
+      "visitors": 1,
+      "births": 21,
+      "outside_births": 1,
+      "deaths": 59,
+      "immigrations": 53,
+      "emigrations": 64,
+      "historical_people": 86,
+      "ledger": 3854,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 91,
+      "residents": 9,
+      "visitors": 0,
+      "births": 21,
+      "outside_births": 1,
+      "deaths": 59,
+      "immigrations": 53,
+      "emigrations": 64,
+      "historical_people": 86,
+      "ledger": 3898,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 92,
+      "residents": 12,
+      "visitors": 0,
+      "births": 22,
+      "outside_births": 1,
+      "deaths": 61,
+      "immigrations": 55,
+      "emigrations": 64,
+      "historical_people": 88,
+      "ledger": 3947,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 93,
+      "residents": 13,
+      "visitors": 0,
+      "births": 22,
+      "outside_births": 1,
+      "deaths": 61,
+      "immigrations": 56,
+      "emigrations": 64,
+      "historical_people": 88,
+      "ledger": 3992,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 1
+      }
+    },
+    {
+      "day": 94,
+      "residents": 15,
+      "visitors": 1,
+      "births": 24,
+      "outside_births": 1,
+      "deaths": 63,
+      "immigrations": 56,
+      "emigrations": 64,
+      "historical_people": 92,
+      "ledger": 4042,
+      "stages": {
+        "infant": 2,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 1
+      }
+    },
+    {
+      "day": 95,
+      "residents": 15,
+      "visitors": 1,
+      "births": 24,
+      "outside_births": 1,
+      "deaths": 65,
+      "immigrations": 56,
+      "emigrations": 64,
+      "historical_people": 93,
+      "ledger": 4082,
+      "stages": {
+        "infant": 2,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 2
+      }
+    },
+    {
+      "day": 96,
+      "residents": 9,
+      "visitors": 0,
+      "births": 25,
+      "outside_births": 1,
+      "deaths": 66,
+      "immigrations": 58,
+      "emigrations": 73,
+      "historical_people": 94,
+      "ledger": 4121,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 97,
+      "residents": 10,
+      "visitors": 1,
+      "births": 25,
+      "outside_births": 1,
+      "deaths": 67,
+      "immigrations": 59,
+      "emigrations": 73,
+      "historical_people": 94,
+      "ledger": 4162,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 98,
+      "residents": 12,
+      "visitors": 0,
+      "births": 25,
+      "outside_births": 1,
+      "deaths": 69,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 94,
+      "ledger": 4207,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 99,
+      "residents": 12,
+      "visitors": 1,
+      "births": 25,
+      "outside_births": 1,
+      "deaths": 70,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 97,
+      "ledger": 4254,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 100,
+      "residents": 12,
+      "visitors": 3,
+      "births": 25,
+      "outside_births": 1,
+      "deaths": 71,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 98,
+      "ledger": 4303,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 101,
+      "residents": 13,
+      "visitors": 1,
+      "births": 26,
+      "outside_births": 1,
+      "deaths": 71,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 101,
+      "ledger": 4354,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 102,
+      "residents": 14,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 71,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 103,
+      "ledger": 4399,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 7,
+        "elder": 3
+      }
+    },
+    {
+      "day": 103,
+      "residents": 13,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 72,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 103,
+      "ledger": 4444,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 2,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 104,
+      "residents": 13,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 72,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 103,
+      "ledger": 4490,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 2,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 105,
+      "residents": 13,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 73,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 103,
+      "ledger": 4534,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 2,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 106,
+      "residents": 13,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 73,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 104,
+      "ledger": 4577,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 2,
+        "teen": 1,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 107,
+      "residents": 13,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 73,
+      "immigrations": 61,
+      "emigrations": 73,
+      "historical_people": 104,
+      "ledger": 4621,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 3,
+        "teen": 1,
+        "adult": 6,
+        "elder": 3
+      }
+    },
+    {
+      "day": 108,
+      "residents": 3,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 74,
+      "immigrations": 62,
+      "emigrations": 83,
+      "historical_people": 104,
+      "ledger": 4654,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 2,
+        "elder": 0
+      }
+    },
+    {
+      "day": 109,
+      "residents": 4,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 74,
+      "immigrations": 63,
+      "emigrations": 83,
+      "historical_people": 105,
+      "ledger": 4681,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 3,
+        "elder": 0
+      }
+    },
+    {
+      "day": 110,
+      "residents": 6,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 74,
+      "immigrations": 65,
+      "emigrations": 83,
+      "historical_people": 106,
+      "ledger": 4699,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 111,
+      "residents": 8,
+      "visitors": 0,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 74,
+      "immigrations": 67,
+      "emigrations": 83,
+      "historical_people": 108,
+      "ledger": 4753,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 112,
+      "residents": 9,
+      "visitors": 1,
+      "births": 27,
+      "outside_births": 1,
+      "deaths": 76,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 110,
+      "ledger": 4819,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 113,
+      "residents": 10,
+      "visitors": 0,
+      "births": 28,
+      "outside_births": 1,
+      "deaths": 77,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 112,
+      "ledger": 4883,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 114,
+      "residents": 11,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 78,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 114,
+      "ledger": 4940,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 115,
+      "residents": 11,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 78,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 116,
+      "ledger": 4986,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 116,
+      "residents": 11,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 79,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 117,
+      "ledger": 5031,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 117,
+      "residents": 11,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 80,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 119,
+      "ledger": 5081,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 118,
+      "residents": 10,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 81,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 119,
+      "ledger": 5134,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 119,
+      "residents": 10,
+      "visitors": 1,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 81,
+      "immigrations": 68,
+      "emigrations": 83,
+      "historical_people": 119,
+      "ledger": 5183,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 120,
+      "residents": 1,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 83,
+      "immigrations": 68,
+      "emigrations": 92,
+      "historical_people": 119,
+      "ledger": 5231,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 1,
+        "elder": 0
+      }
+    },
+    {
+      "day": 121,
+      "residents": 2,
+      "visitors": 1,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 84,
+      "immigrations": 69,
+      "emigrations": 92,
+      "historical_people": 119,
+      "ledger": 5248,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 2,
+        "elder": 0
+      }
+    },
+    {
+      "day": 122,
+      "residents": 4,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 84,
+      "immigrations": 71,
+      "emigrations": 92,
+      "historical_people": 119,
+      "ledger": 5259,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 123,
+      "residents": 6,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 85,
+      "immigrations": 73,
+      "emigrations": 92,
+      "historical_people": 120,
+      "ledger": 5280,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 124,
+      "residents": 7,
+      "visitors": 0,
+      "births": 29,
+      "outside_births": 1,
+      "deaths": 85,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 120,
+      "ledger": 5313,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 125,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 86,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 121,
+      "ledger": 5350,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 126,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 88,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 121,
+      "ledger": 5389,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 127,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 89,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 122,
+      "ledger": 5424,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 128,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 89,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 122,
+      "ledger": 5455,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 129,
+      "residents": 8,
+      "visitors": 1,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 91,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 123,
+      "ledger": 5489,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 130,
+      "residents": 8,
+      "visitors": 1,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 92,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5515,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 131,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 93,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5535,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 132,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 95,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5560,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 133,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 97,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5592,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 134,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 99,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5618,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 135,
+      "residents": 8,
+      "visitors": 1,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 99,
+      "immigrations": 74,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5640,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 136,
+      "residents": 8,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 101,
+      "immigrations": 75,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5667,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 137,
+      "residents": 10,
+      "visitors": 0,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 103,
+      "immigrations": 77,
+      "emigrations": 92,
+      "historical_people": 124,
+      "ledger": 5697,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 138,
+      "residents": 10,
+      "visitors": 1,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 103,
+      "immigrations": 77,
+      "emigrations": 92,
+      "historical_people": 125,
+      "ledger": 5735,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 139,
+      "residents": 10,
+      "visitors": 1,
+      "births": 30,
+      "outside_births": 1,
+      "deaths": 103,
+      "immigrations": 77,
+      "emigrations": 92,
+      "historical_people": 126,
+      "ledger": 5775,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 140,
+      "residents": 11,
+      "visitors": 0,
+      "births": 31,
+      "outside_births": 1,
+      "deaths": 104,
+      "immigrations": 77,
+      "emigrations": 92,
+      "historical_people": 127,
+      "ledger": 5816,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 141,
+      "residents": 12,
+      "visitors": 0,
+      "births": 32,
+      "outside_births": 1,
+      "deaths": 106,
+      "immigrations": 78,
+      "emigrations": 92,
+      "historical_people": 129,
+      "ledger": 5863,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 3
+      }
+    },
+    {
+      "day": 142,
+      "residents": 13,
+      "visitors": 1,
+      "births": 32,
+      "outside_births": 1,
+      "deaths": 106,
+      "immigrations": 79,
+      "emigrations": 92,
+      "historical_people": 130,
+      "ledger": 5904,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 1,
+        "adult": 7,
+        "elder": 3
+      }
+    },
+    {
+      "day": 143,
+      "residents": 13,
+      "visitors": 0,
+      "births": 32,
+      "outside_births": 1,
+      "deaths": 107,
+      "immigrations": 79,
+      "emigrations": 92,
+      "historical_people": 130,
+      "ledger": 5950,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 4
+      }
+    },
+    {
+      "day": 144,
+      "residents": 3,
+      "visitors": 1,
+      "births": 32,
+      "outside_births": 1,
+      "deaths": 107,
+      "immigrations": 79,
+      "emigrations": 102,
+      "historical_people": 132,
+      "ledger": 5990,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 3,
+        "elder": 0
+      }
+    },
+    {
+      "day": 145,
+      "residents": 6,
+      "visitors": 0,
+      "births": 33,
+      "outside_births": 1,
+      "deaths": 108,
+      "immigrations": 81,
+      "emigrations": 102,
+      "historical_people": 134,
+      "ledger": 6016,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 146,
+      "residents": 8,
+      "visitors": 0,
+      "births": 33,
+      "outside_births": 1,
+      "deaths": 110,
+      "immigrations": 83,
+      "emigrations": 102,
+      "historical_people": 136,
+      "ledger": 6032,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 147,
+      "residents": 9,
+      "visitors": 0,
+      "births": 33,
+      "outside_births": 1,
+      "deaths": 111,
+      "immigrations": 84,
+      "emigrations": 102,
+      "historical_people": 137,
+      "ledger": 6082,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 148,
+      "residents": 10,
+      "visitors": 0,
+      "births": 33,
+      "outside_births": 1,
+      "deaths": 111,
+      "immigrations": 85,
+      "emigrations": 102,
+      "historical_people": 138,
+      "ledger": 6148,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 149,
+      "residents": 10,
+      "visitors": 0,
+      "births": 33,
+      "outside_births": 1,
+      "deaths": 111,
+      "immigrations": 85,
+      "emigrations": 102,
+      "historical_people": 139,
+      "ledger": 6214,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 150,
+      "residents": 11,
+      "visitors": 1,
+      "births": 34,
+      "outside_births": 1,
+      "deaths": 112,
+      "immigrations": 85,
+      "emigrations": 102,
+      "historical_people": 140,
+      "ledger": 6280,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 151,
+      "residents": 12,
+      "visitors": 3,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 114,
+      "immigrations": 85,
+      "emigrations": 102,
+      "historical_people": 142,
+      "ledger": 6339,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 152,
+      "residents": 12,
+      "visitors": 0,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 116,
+      "immigrations": 85,
+      "emigrations": 102,
+      "historical_people": 143,
+      "ledger": 6391,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 153,
+      "residents": 12,
+      "visitors": 0,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 117,
+      "immigrations": 85,
+      "emigrations": 102,
+      "historical_people": 144,
+      "ledger": 6441,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 154,
+      "residents": 12,
+      "visitors": 0,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 118,
+      "immigrations": 86,
+      "emigrations": 102,
+      "historical_people": 144,
+      "ledger": 6498,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 155,
+      "residents": 14,
+      "visitors": 0,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 119,
+      "immigrations": 88,
+      "emigrations": 102,
+      "historical_people": 146,
+      "ledger": 6555,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 2,
+        "teen": 0,
+        "adult": 11,
+        "elder": 0
+      }
+    },
+    {
+      "day": 156,
+      "residents": 8,
+      "visitors": 1,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 119,
+      "immigrations": 88,
+      "emigrations": 108,
+      "historical_people": 147,
+      "ledger": 6616,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 157,
+      "residents": 9,
+      "visitors": 0,
+      "births": 35,
+      "outside_births": 1,
+      "deaths": 119,
+      "immigrations": 89,
+      "emigrations": 108,
+      "historical_people": 147,
+      "ledger": 6669,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 158,
+      "residents": 11,
+      "visitors": 0,
+      "births": 36,
+      "outside_births": 1,
+      "deaths": 119,
+      "immigrations": 90,
+      "emigrations": 108,
+      "historical_people": 148,
+      "ledger": 6733,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 159,
+      "residents": 13,
+      "visitors": 1,
+      "births": 37,
+      "outside_births": 1,
+      "deaths": 121,
+      "immigrations": 91,
+      "emigrations": 108,
+      "historical_people": 151,
+      "ledger": 6802,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 160,
+      "residents": 13,
+      "visitors": 0,
+      "births": 37,
+      "outside_births": 1,
+      "deaths": 121,
+      "immigrations": 91,
+      "emigrations": 108,
+      "historical_people": 151,
+      "ledger": 6862,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 161,
+      "residents": 14,
+      "visitors": 1,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 121,
+      "immigrations": 91,
+      "emigrations": 108,
+      "historical_people": 153,
+      "ledger": 6915,
+      "stages": {
+        "infant": 1,
+        "toddler": 2,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 162,
+      "residents": 14,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 121,
+      "immigrations": 91,
+      "emigrations": 108,
+      "historical_people": 154,
+      "ledger": 6970,
+      "stages": {
+        "infant": 1,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 163,
+      "residents": 14,
+      "visitors": 1,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 121,
+      "immigrations": 91,
+      "emigrations": 108,
+      "historical_people": 156,
+      "ledger": 7019,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 1,
+        "teen": 1,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 164,
+      "residents": 14,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 122,
+      "immigrations": 92,
+      "emigrations": 108,
+      "historical_people": 156,
+      "ledger": 7078,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 2,
+        "teen": 1,
+        "adult": 10,
+        "elder": 0
+      }
+    },
+    {
+      "day": 165,
+      "residents": 14,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 123,
+      "immigrations": 92,
+      "emigrations": 108,
+      "historical_people": 156,
+      "ledger": 7140,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 2,
+        "teen": 1,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 166,
+      "residents": 13,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 124,
+      "immigrations": 92,
+      "emigrations": 108,
+      "historical_people": 156,
+      "ledger": 7199,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 3,
+        "teen": 1,
+        "adult": 9,
+        "elder": 0
+      }
+    },
+    {
+      "day": 167,
+      "residents": 15,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 124,
+      "immigrations": 94,
+      "emigrations": 108,
+      "historical_people": 156,
+      "ledger": 7250,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 3,
+        "teen": 1,
+        "adult": 8,
+        "elder": 3
+      }
+    },
+    {
+      "day": 168,
+      "residents": 7,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 124,
+      "immigrations": 95,
+      "emigrations": 117,
+      "historical_people": 156,
+      "ledger": 7289,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 4,
+        "elder": 2
+      }
+    },
+    {
+      "day": 169,
+      "residents": 7,
+      "visitors": 3,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 125,
+      "immigrations": 98,
+      "emigrations": 120,
+      "historical_people": 157,
+      "ledger": 7331,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 5,
+        "elder": 1
+      }
+    },
+    {
+      "day": 170,
+      "residents": 9,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 127,
+      "immigrations": 100,
+      "emigrations": 120,
+      "historical_people": 157,
+      "ledger": 7371,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 171,
+      "residents": 9,
+      "visitors": 0,
+      "births": 38,
+      "outside_births": 1,
+      "deaths": 127,
+      "immigrations": 100,
+      "emigrations": 120,
+      "historical_people": 157,
+      "ledger": 7415,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 3
+      }
+    },
+    {
+      "day": 172,
+      "residents": 10,
+      "visitors": 0,
+      "births": 39,
+      "outside_births": 1,
+      "deaths": 127,
+      "immigrations": 100,
+      "emigrations": 120,
+      "historical_people": 160,
+      "ledger": 7452,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 3
+      }
+    },
+    {
+      "day": 173,
+      "residents": 10,
+      "visitors": 0,
+      "births": 40,
+      "outside_births": 1,
+      "deaths": 131,
+      "immigrations": 101,
+      "emigrations": 120,
+      "historical_people": 162,
+      "ledger": 7482,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 174,
+      "residents": 10,
+      "visitors": 2,
+      "births": 40,
+      "outside_births": 1,
+      "deaths": 132,
+      "immigrations": 102,
+      "emigrations": 120,
+      "historical_people": 163,
+      "ledger": 7512,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 175,
+      "residents": 12,
+      "visitors": 0,
+      "births": 40,
+      "outside_births": 1,
+      "deaths": 132,
+      "immigrations": 104,
+      "emigrations": 120,
+      "historical_people": 164,
+      "ledger": 7549,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 176,
+      "residents": 12,
+      "visitors": 0,
+      "births": 40,
+      "outside_births": 1,
+      "deaths": 132,
+      "immigrations": 104,
+      "emigrations": 120,
+      "historical_people": 165,
+      "ledger": 7587,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 177,
+      "residents": 13,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 133,
+      "immigrations": 104,
+      "emigrations": 120,
+      "historical_people": 166,
+      "ledger": 7630,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 178,
+      "residents": 13,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 136,
+      "immigrations": 104,
+      "emigrations": 120,
+      "historical_people": 167,
+      "ledger": 7673,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 179,
+      "residents": 13,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 136,
+      "immigrations": 104,
+      "emigrations": 120,
+      "historical_people": 167,
+      "ledger": 7710,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 2,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 180,
+      "residents": 6,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 139,
+      "immigrations": 104,
+      "emigrations": 126,
+      "historical_people": 168,
+      "ledger": 7752,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 181,
+      "residents": 7,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 140,
+      "immigrations": 105,
+      "emigrations": 126,
+      "historical_people": 168,
+      "ledger": 7788,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 182,
+      "residents": 9,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 140,
+      "immigrations": 107,
+      "emigrations": 126,
+      "historical_people": 168,
+      "ledger": 7831,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 183,
+      "residents": 10,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 141,
+      "immigrations": 108,
+      "emigrations": 126,
+      "historical_people": 168,
+      "ledger": 7867,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 184,
+      "residents": 10,
+      "visitors": 0,
+      "births": 41,
+      "outside_births": 1,
+      "deaths": 142,
+      "immigrations": 108,
+      "emigrations": 126,
+      "historical_people": 170,
+      "ledger": 7907,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 185,
+      "residents": 11,
+      "visitors": 0,
+      "births": 42,
+      "outside_births": 1,
+      "deaths": 142,
+      "immigrations": 108,
+      "emigrations": 126,
+      "historical_people": 172,
+      "ledger": 7947,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 186,
+      "residents": 12,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 142,
+      "immigrations": 108,
+      "emigrations": 126,
+      "historical_people": 174,
+      "ledger": 7978,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 187,
+      "residents": 12,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 143,
+      "immigrations": 108,
+      "emigrations": 126,
+      "historical_people": 175,
+      "ledger": 8020,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 188,
+      "residents": 11,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 145,
+      "immigrations": 108,
+      "emigrations": 126,
+      "historical_people": 175,
+      "ledger": 8062,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 1,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 189,
+      "residents": 12,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 145,
+      "immigrations": 109,
+      "emigrations": 126,
+      "historical_people": 175,
+      "ledger": 8104,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 1,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 190,
+      "residents": 14,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 145,
+      "immigrations": 111,
+      "emigrations": 126,
+      "historical_people": 175,
+      "ledger": 8143,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 1,
+        "adult": 8,
+        "elder": 3
+      }
+    },
+    {
+      "day": 191,
+      "residents": 12,
+      "visitors": 1,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 147,
+      "immigrations": 111,
+      "emigrations": 126,
+      "historical_people": 176,
+      "ledger": 8179,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 1,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 192,
+      "residents": 2,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 147,
+      "immigrations": 111,
+      "emigrations": 136,
+      "historical_people": 176,
+      "ledger": 8216,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 2,
+        "elder": 0
+      }
+    },
+    {
+      "day": 193,
+      "residents": 4,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 152,
+      "immigrations": 113,
+      "emigrations": 136,
+      "historical_people": 177,
+      "ledger": 8248,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 194,
+      "residents": 5,
+      "visitors": 1,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 152,
+      "immigrations": 114,
+      "emigrations": 136,
+      "historical_people": 177,
+      "ledger": 8290,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 195,
+      "residents": 8,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 154,
+      "immigrations": 117,
+      "emigrations": 136,
+      "historical_people": 179,
+      "ledger": 8337,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 196,
+      "residents": 8,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 156,
+      "immigrations": 117,
+      "emigrations": 136,
+      "historical_people": 179,
+      "ledger": 8380,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 197,
+      "residents": 10,
+      "visitors": 0,
+      "births": 43,
+      "outside_births": 1,
+      "deaths": 156,
+      "immigrations": 119,
+      "emigrations": 136,
+      "historical_people": 180,
+      "ledger": 8439,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 1
+      }
+    },
+    {
+      "day": 198,
+      "residents": 12,
+      "visitors": 0,
+      "births": 44,
+      "outside_births": 1,
+      "deaths": 156,
+      "immigrations": 120,
+      "emigrations": 136,
+      "historical_people": 181,
+      "ledger": 8497,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 1
+      }
+    },
+    {
+      "day": 199,
+      "residents": 12,
+      "visitors": 0,
+      "births": 44,
+      "outside_births": 1,
+      "deaths": 157,
+      "immigrations": 120,
+      "emigrations": 136,
+      "historical_people": 182,
+      "ledger": 8549,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 10,
+        "elder": 1
+      }
+    },
+    {
+      "day": 200,
+      "residents": 13,
+      "visitors": 0,
+      "births": 45,
+      "outside_births": 1,
+      "deaths": 157,
+      "immigrations": 120,
+      "emigrations": 136,
+      "historical_people": 184,
+      "ledger": 8603,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 2
+      }
+    },
+    {
+      "day": 201,
+      "residents": 15,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 157,
+      "immigrations": 120,
+      "emigrations": 136,
+      "historical_people": 186,
+      "ledger": 8640,
+      "stages": {
+        "infant": 3,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 2
+      }
+    },
+    {
+      "day": 202,
+      "residents": 15,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 157,
+      "immigrations": 120,
+      "emigrations": 136,
+      "historical_people": 187,
+      "ledger": 8671,
+      "stages": {
+        "infant": 2,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 9,
+        "elder": 2
+      }
+    },
+    {
+      "day": 203,
+      "residents": 15,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 157,
+      "immigrations": 120,
+      "emigrations": 136,
+      "historical_people": 189,
+      "ledger": 8716,
+      "stages": {
+        "infant": 0,
+        "toddler": 3,
+        "child": 1,
+        "teen": 0,
+        "adult": 9,
+        "elder": 2
+      }
+    },
+    {
+      "day": 204,
+      "residents": 6,
+      "visitors": 1,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 157,
+      "immigrations": 120,
+      "emigrations": 145,
+      "historical_people": 189,
+      "ledger": 8762,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 205,
+      "residents": 6,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 158,
+      "immigrations": 120,
+      "emigrations": 145,
+      "historical_people": 189,
+      "ledger": 8778,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 4,
+        "elder": 0
+      }
+    },
+    {
+      "day": 206,
+      "residents": 8,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 159,
+      "immigrations": 123,
+      "emigrations": 145,
+      "historical_people": 189,
+      "ledger": 8802,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 207,
+      "residents": 10,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 160,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 189,
+      "ledger": 8846,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 208,
+      "residents": 10,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 161,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 189,
+      "ledger": 8891,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 209,
+      "residents": 10,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 163,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 190,
+      "ledger": 8937,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 210,
+      "residents": 10,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 164,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 190,
+      "ledger": 8976,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 211,
+      "residents": 10,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 164,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 191,
+      "ledger": 9012,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 212,
+      "residents": 10,
+      "visitors": 2,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 164,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 191,
+      "ledger": 9049,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 2,
+        "teen": 0,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 213,
+      "residents": 10,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 165,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 191,
+      "ledger": 9080,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 2,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 214,
+      "residents": 9,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 166,
+      "immigrations": 125,
+      "emigrations": 145,
+      "historical_people": 191,
+      "ledger": 9105,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 2,
+        "adult": 6,
+        "elder": 1
+      }
+    },
+    {
+      "day": 215,
+      "residents": 10,
+      "visitors": 2,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 168,
+      "immigrations": 127,
+      "emigrations": 145,
+      "historical_people": 191,
+      "ledger": 9141,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 2,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 216,
+      "residents": 4,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 168,
+      "immigrations": 129,
+      "emigrations": 153,
+      "historical_people": 191,
+      "ledger": 9183,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 3,
+        "elder": 1
+      }
+    },
+    {
+      "day": 217,
+      "residents": 5,
+      "visitors": 3,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 169,
+      "immigrations": 131,
+      "emigrations": 153,
+      "historical_people": 192,
+      "ledger": 9220,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 218,
+      "residents": 6,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 1,
+      "deaths": 170,
+      "immigrations": 132,
+      "emigrations": 153,
+      "historical_people": 193,
+      "ledger": 9256,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 219,
+      "residents": 8,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 2,
+      "deaths": 171,
+      "immigrations": 134,
+      "emigrations": 153,
+      "historical_people": 195,
+      "ledger": 9282,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 220,
+      "residents": 8,
+      "visitors": 1,
+      "births": 47,
+      "outside_births": 2,
+      "deaths": 172,
+      "immigrations": 134,
+      "emigrations": 153,
+      "historical_people": 196,
+      "ledger": 9319,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 221,
+      "residents": 9,
+      "visitors": 3,
+      "births": 47,
+      "outside_births": 2,
+      "deaths": 173,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 196,
+      "ledger": 9361,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 222,
+      "residents": 9,
+      "visitors": 0,
+      "births": 47,
+      "outside_births": 2,
+      "deaths": 173,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 196,
+      "ledger": 9400,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 223,
+      "residents": 10,
+      "visitors": 2,
+      "births": 48,
+      "outside_births": 2,
+      "deaths": 173,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 198,
+      "ledger": 9440,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 224,
+      "residents": 11,
+      "visitors": 0,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 174,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 199,
+      "ledger": 9480,
+      "stages": {
+        "infant": 2,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 225,
+      "residents": 11,
+      "visitors": 0,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 176,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 200,
+      "ledger": 9519,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 226,
+      "residents": 11,
+      "visitors": 0,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 176,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 201,
+      "ledger": 9555,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 1
+      }
+    },
+    {
+      "day": 227,
+      "residents": 11,
+      "visitors": 0,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 176,
+      "immigrations": 135,
+      "emigrations": 153,
+      "historical_people": 201,
+      "ledger": 9595,
+      "stages": {
+        "infant": 0,
+        "toddler": 2,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 228,
+      "residents": 3,
+      "visitors": 0,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 178,
+      "immigrations": 137,
+      "emigrations": 162,
+      "historical_people": 201,
+      "ledger": 9633,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 3,
+        "elder": 0
+      }
+    },
+    {
+      "day": 229,
+      "residents": 5,
+      "visitors": 0,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 179,
+      "immigrations": 139,
+      "emigrations": 162,
+      "historical_people": 202,
+      "ledger": 9657,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 230,
+      "residents": 6,
+      "visitors": 1,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 180,
+      "immigrations": 140,
+      "emigrations": 162,
+      "historical_people": 202,
+      "ledger": 9690,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 231,
+      "residents": 8,
+      "visitors": 1,
+      "births": 49,
+      "outside_births": 2,
+      "deaths": 180,
+      "immigrations": 142,
+      "emigrations": 162,
+      "historical_people": 203,
+      "ledger": 9727,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 8,
+        "elder": 0
+      }
+    },
+    {
+      "day": 232,
+      "residents": 10,
+      "visitors": 0,
+      "births": 50,
+      "outside_births": 2,
+      "deaths": 182,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 205,
+      "ledger": 9782,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 233,
+      "residents": 10,
+      "visitors": 0,
+      "births": 50,
+      "outside_births": 2,
+      "deaths": 182,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 206,
+      "ledger": 9833,
+      "stages": {
+        "infant": 1,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 234,
+      "residents": 10,
+      "visitors": 0,
+      "births": 50,
+      "outside_births": 2,
+      "deaths": 183,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 206,
+      "ledger": 9881,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 2
+      }
+    },
+    {
+      "day": 235,
+      "residents": 10,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 184,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 208,
+      "ledger": 9928,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 1
+      }
+    },
+    {
+      "day": 236,
+      "residents": 10,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 184,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 209,
+      "ledger": 9983,
+      "stages": {
+        "infant": 1,
+        "toddler": 1,
+        "child": 0,
+        "teen": 0,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 237,
+      "residents": 10,
+      "visitors": 2,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 184,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 210,
+      "ledger": 10041,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 3
+      }
+    },
+    {
+      "day": 238,
+      "residents": 9,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 185,
+      "immigrations": 143,
+      "emigrations": 162,
+      "historical_people": 210,
+      "ledger": 10091,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 5,
+        "elder": 2
+      }
+    },
+    {
+      "day": 239,
+      "residents": 10,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 186,
+      "immigrations": 144,
+      "emigrations": 162,
+      "historical_people": 210,
+      "ledger": 10119,
+      "stages": {
+        "infant": 0,
+        "toddler": 1,
+        "child": 1,
+        "teen": 0,
+        "adult": 6,
+        "elder": 2
+      }
+    },
+    {
+      "day": 240,
+      "residents": 3,
+      "visitors": 1,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 186,
+      "immigrations": 145,
+      "emigrations": 170,
+      "historical_people": 212,
+      "ledger": 10173,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 3,
+        "elder": 0
+      }
+    },
+    {
+      "day": 241,
+      "residents": 6,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 186,
+      "immigrations": 148,
+      "emigrations": 170,
+      "historical_people": 212,
+      "ledger": 10217,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 5,
+        "elder": 0
+      }
+    },
+    {
+      "day": 242,
+      "residents": 7,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 2,
+      "deaths": 186,
+      "immigrations": 149,
+      "emigrations": 170,
+      "historical_people": 213,
+      "ledger": 10265,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 1,
+        "adult": 6,
+        "elder": 0
+      }
+    },
+    {
+      "day": 243,
+      "residents": 7,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 3,
+      "deaths": 186,
+      "immigrations": 149,
+      "emigrations": 170,
+      "historical_people": 214,
+      "ledger": 10308,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    },
+    {
+      "day": 244,
+      "residents": 7,
+      "visitors": 0,
+      "births": 51,
+      "outside_births": 3,
+      "deaths": 187,
+      "immigrations": 149,
+      "emigrations": 170,
+      "historical_people": 214,
+      "ledger": 10351,
+      "stages": {
+        "infant": 0,
+        "toddler": 0,
+        "child": 0,
+        "teen": 0,
+        "adult": 7,
+        "elder": 0
+      }
+    }
+  ],
+  "second_generation": [
+    "n19324",
+    "n19943",
+    "n28531",
+    "n29208",
+    "n38843",
+    "n50966",
+    "n51897",
+    "n54600",
+    "n60254",
+    "n63402",
+    "n64960",
+    "n68965",
+    "n77006",
+    "n83365",
+    "n92132",
+    "n92510",
+    "n95453",
+    "n104782",
+    "n115616",
+    "n116314",
+    "n119190",
+    "n124365",
+    "n125121",
+    "n133032",
+    "n134459",
+    "n135417",
+    "n150332",
+    "n157789"
+  ],
+  "max_career_level": 3,
+  "stages_reached": [
+    "adult",
+    "child",
+    "elder",
+    "teen",
+    "toddler"
+  ],
+  "invariants_passed": true,
+  "player_age": 25,
+  "model_requests": 0,
+  "outside_births": 3,
+  "complete_life_gate": true
+}

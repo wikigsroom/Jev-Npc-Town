@@ -1,0 +1,110 @@
+[
+  {
+    "slot": "performance-9-2301",
+    "count": 9,
+    "seed": 2301,
+    "world_id": "f6931674b44a49e4b2db5835b2cae0a0",
+    "time": 540.0,
+    "state_sha256": "7247581ec1246ae36232a64919eb3408b9a813e24e45f3a63e57a2ded32b261c",
+    "decision_counts": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "steps": 0
+    },
+    "source": "Explicitly prepared lawful performance fixture",
+    "alterations": "Initial town with full player needs"
+  },
+  {
+    "slot": "performance-21-2301",
+    "count": 21,
+    "seed": 2301,
+    "world_id": "716b8172f56a475e81fd8ba5181ea3c9",
+    "time": 540.0,
+    "state_sha256": "89b6cd36e7b11cb357e5f42b23085f390e57176a3ddfa2abc46147935b36f32d",
+    "decision_counts": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "steps": 0
+    },
+    "source": "Explicitly prepared lawful performance fixture",
+    "alterations": "21-person visitors stay two days to sustain the pressure population; lifecycle verification is separate"
+  },
+  {
+    "slot": "performance-9-7142",
+    "count": 9,
+    "seed": 7142,
+    "world_id": "e4740c9b99af4134b28f4e9ad8e7a4da",
+    "time": 540.0,
+    "state_sha256": "33b000e5d2b570b0bd04bffe75bb4dc568ea6e0be0f421be0bea6aca057f93d5",
+    "decision_counts": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "steps": 0
+    },
+    "source": "Explicitly prepared lawful performance fixture",
+    "alterations": "Initial town with full player needs"
+  },
+  {
+    "slot": "performance-21-7142",
+    "count": 21,
+    "seed": 7142,
+    "world_id": "4c009948a9154479ae9a0e618f6e7c2b",
+    "time": 540.0,
+    "state_sha256": "0068b7190200bbf4f2d4143e65676b901da5dc7c2c265ddd0300b12d84419a86",
+    "decision_counts": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "steps": 0
+    },
+    "source": "Explicitly prepared lawful performance fixture",
+    "alterations": "21-person visitors stay two days to sustain the pressure population; lifecycle verification is separate"
+  },
+  {
+    "slot": "performance-9-9027",
+    "count": 9,
+    "seed": 9027,
+    "world_id": "55ea13872b574ddba56d1b82b3779912",
+    "time": 540.0,
+    "state_sha256": "2c19ba33b6084bbad908a2506031aff46138ebc4656ae488caac31282c3bec21",
+    "decision_counts": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "steps": 0
+    },
+    "source": "Explicitly prepared lawful performance fixture",
+    "alterations": "Initial town with full player needs"
+  },
+  {
+    "slot": "performance-21-9027",
+    "count": 21,
+    "seed": 9027,
+    "world_id": "49c58294bb47423280c09a9bb0d07ed0",
+    "time": 540.0,
+    "state_sha256": "637859a80adcd2c1d1d54a86e6a8be254cc40db0b8c8eaf69f914c7a3adcf61d",
+    "decision_counts": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "steps": 0
+    },
+    "source": "Explicitly prepared lawful performance fixture",
+    "alterations": "21-person visitors stay two days to sustain the pressure population; lifecycle verification is separate"
+  }
+]

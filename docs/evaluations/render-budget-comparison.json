@@ -1,0 +1,67 @@
+{
+  "createdAt": "2026-09-22T22:54:56.884Z",
+  "scope": "Sequential native 21-person, seed 2301 runs on the same machine; same backend, model and fixture recipe. Whole-game memory includes all owned processes.",
+  "limitations": "Other applications remained active, so host load was not held constant. The baseline overlapped a 43.43-second rule suite and a 6.82-second type check; the later run overlapped below-normal compression of an inactive test cache. World/history identifiers are regenerated. The corrected harness checks zero initial counters and uses a separate working save slot; the original baseline began with zero counters too. No claim of an isolated causal estimate or a new portable EXE.",
+  "cpuMetric": "Unweighted mean of native Electron percentCPUUsage readings after minute zero; host readings are reported separately.",
+  "resourceChanges": [
+    "ui/assets/index-C1BqQgvs.js",
+    "ui/index.html",
+    "ui/assets/index-BNsN9DMj.js"
+  ],
+  "before": {
+    "source": "docs/evaluations/realtime-0.6.0/21-2301/report.json",
+    "sourceSha256": "3c447e1088fbee9f7ba20a95edd49df9f8debbb7ba428e178d0794e157d78071",
+    "integritySha": "0a685207b88f747d927f41ccbdc4a4c414a741e74b03dc11323016d2255cbdd1",
+    "passed": false,
+    "realSeconds": 1873.366385,
+    "simulationMinutes": 1800.209507600055,
+    "adopted": 350,
+    "eligible": 501,
+    "coverage": 0.6986027944111777,
+    "modelErrors": 0,
+    "inference": {
+      "samples": 342,
+      "p50": 5.162004299927503,
+      "p95": 7.471624199999496,
+      "max": 9.718301299959421
+    },
+    "frameP95ms": 10.399999976158142,
+    "peakWorkingSetBytes": 3993010176,
+    "peakPrivateBytes": 4892606464,
+    "peakJobCommitBytes": 5208236032,
+    "meanRendererAndGPUCPU": 17.914600893308304,
+    "meanElectronCPU": 18.942013296608692,
+    "meanHostCPU": 98.84526167175555,
+    "minuteSamples": 29,
+    "failedChecks": [
+      "model adoption at least 70%"
+    ]
+  },
+  "after": {
+    "source": "docs/evaluations/realtime-0.6-rendercap-r1/21-2301/report.json",
+    "sourceSha256": "ef14eeccf7c7f407fa4a641a93397313bb1a184c4464143d134c45601745e8e7",
+    "integritySha": "1ebcbcfefae9a27deaf2784602e2feb4ea0f82a93c1affec71282e46af2bc39e",
+    "passed": true,
+    "realSeconds": 1880.3075551,
+    "simulationMinutes": 1802.2175582997734,
+    "adopted": 397,
+    "eligible": 562,
+    "coverage": 0.7064056939501779,
+    "modelErrors": 0,
+    "inference": {
+      "samples": 419,
+      "p50": 4.314639199990779,
+      "p95": 6.75790510000661,
+      "max": 9.307962200022303
+    },
+    "frameP95ms": 23.5,
+    "peakWorkingSetBytes": 3963633664,
+    "peakPrivateBytes": 4779139072,
+    "peakJobCommitBytes": 5213175808,
+    "meanRendererAndGPUCPU": 10.256065403775628,
+    "meanElectronCPU": 11.364855058893788,
+    "meanHostCPU": 95.53399693208833,
+    "minuteSamples": 29,
+    "failedChecks": []
+  }
+}

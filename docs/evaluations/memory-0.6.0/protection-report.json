@@ -1,0 +1,328 @@
+{
+  "scope": "Native service with actual CPU NanoJev. Host-pressure readings are explicitly simulated; no real host exhaustion.",
+  "checks": [
+    {
+      "name": "low commit headroom refuses model before loading",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "startup refusal has no model-sized allocation",
+      "ok": true,
+      "detail": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7982460928,
+        "kernel_peak_commit_bytes": 17616896,
+        "groups": [
+          {
+            "commit_limit_bytes": 7982460928,
+            "peak_commit_bytes": 17616896,
+            "pids": [
+              27652
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 17539072,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 17616896,
+        "working_set_bytes": 27447296,
+        "peak_private_bytes": 17616896,
+        "peak_working_set_bytes": 27447296,
+        "host": {
+          "available_physical_bytes": 17959727104,
+          "available_commit_bytes": 3000000000
+        },
+        "processes": [
+          {
+            "pid": 27652,
+            "private_bytes": 17616896,
+            "working_set_bytes": 27447296,
+            "peak_working_set_bytes": 27447296
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      }
+    },
+    {
+      "name": "real local JEV makes decisions before protection",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "protection releases the entire model process tree",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "protection saves the current town",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "simulation remains frozen after protection",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "model reload preserves this town and pause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "real inference resumes after memory recovery",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "group peaks remain below 10 GB",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "kernel aggregate commit budget stays below 8 GB",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "data_directory": "C:\\dev\\sandbox\\JEV-NPC\\docs\\evaluations\\memory-0.6.0\\protection-0c4fd6dc",
+  "startup_refusal": {
+    "loaded": false,
+    "error": "内存保护：加载本地 JEV 前需要至少 6 GB 可用物理内存和系统提交空间。请关闭不用的应用后重试。",
+    "calls": 0,
+    "pending": 0,
+    "running": 0,
+    "queued": 0,
+    "requests": 0,
+    "provider": "local-nanojev",
+    "model": "C-Tianyu/NanoJev",
+    "offline": true,
+    "device": "cpu"
+  },
+  "before_pressure": {
+    "model": {
+      "loaded": true,
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 4,
+      "load_seconds": 3.793223000015132,
+      "provider": "local-nanojev",
+      "model": "C-Tianyu/NanoJev",
+      "offline": true,
+      "town_adaptation": true,
+      "error": null,
+      "pending": 2,
+      "running": 1,
+      "queued": 1,
+      "requests": 6
+    },
+    "memory": {
+      "protected": true,
+      "ceiling_bytes": 10000000000,
+      "commit_budget_bytes": 8000000000,
+      "kernel_commit_limit_bytes": 7982460928,
+      "kernel_peak_commit_bytes": 4602540032,
+      "groups": [
+        {
+          "commit_limit_bytes": 7982460928,
+          "peak_commit_bytes": 4602540032,
+          "pids": [
+            27652,
+            33252,
+            27100,
+            36652
+          ]
+        }
+      ],
+      "pre_assignment_private_bytes": 17539072,
+      "soft_limit_bytes": 7500000000,
+      "owner_alive": true,
+      "private_bytes": 3551948800,
+      "working_set_bytes": 2878377984,
+      "peak_private_bytes": 3611561984,
+      "peak_working_set_bytes": 2921725952,
+      "host": {
+        "available_physical_bytes": 15177666560,
+        "available_commit_bytes": 20918546432
+      },
+      "processes": [
+        {
+          "pid": 27100,
+          "private_bytes": 1273856,
+          "working_set_bytes": 7643136,
+          "peak_working_set_bytes": 7647232
+        },
+        {
+          "pid": 27652,
+          "private_bytes": 18792448,
+          "working_set_bytes": 31223808,
+          "peak_working_set_bytes": 31252480
+        },
+        {
+          "pid": 33252,
+          "private_bytes": 847872,
+          "working_set_bytes": 4247552,
+          "peak_working_set_bytes": 4247552
+        },
+        {
+          "pid": 36652,
+          "private_bytes": 3531034624,
+          "working_set_bytes": 2835263488,
+          "peak_working_set_bytes": 2880131072
+        }
+      ],
+      "sample_interval_ms": 200,
+      "reason": null
+    },
+    "stats": {
+      "eligible": 9,
+      "model": 3,
+      "fallback": 1,
+      "stale": 1,
+      "errors": 0,
+      "seconds": [
+        3.142914399970323,
+        3.071318899979815,
+        2.1533824999351054
+      ],
+      "tree": "town-life-1",
+      "steps": 992,
+      "stuck": 0
+    }
+  },
+  "after_release": {
+    "model": {
+      "loaded": false,
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 4,
+      "load_seconds": 3.793223000015132,
+      "provider": "local-nanojev",
+      "model": "C-Tianyu/NanoJev",
+      "offline": true,
+      "town_adaptation": true,
+      "error": "内存保护：系统剩余内存不足，已暂停小镇并释放本地 JEV。",
+      "pending": 0,
+      "running": 0,
+      "queued": 0,
+      "requests": 6
+    },
+    "memory": {
+      "protected": true,
+      "ceiling_bytes": 10000000000,
+      "commit_budget_bytes": 8000000000,
+      "kernel_commit_limit_bytes": 7982460928,
+      "kernel_peak_commit_bytes": 4602540032,
+      "groups": [
+        {
+          "commit_limit_bytes": 7982460928,
+          "peak_commit_bytes": 4602540032,
+          "pids": [
+            27652
+          ]
+        }
+      ],
+      "pre_assignment_private_bytes": 17539072,
+      "soft_limit_bytes": 7500000000,
+      "owner_alive": true,
+      "private_bytes": 19243008,
+      "working_set_bytes": 31551488,
+      "peak_private_bytes": 3611561984,
+      "peak_working_set_bytes": 2921725952,
+      "host": {
+        "available_physical_bytes": 17687654400,
+        "available_commit_bytes": 1000000000
+      },
+      "processes": [
+        {
+          "pid": 27652,
+          "private_bytes": 19243008,
+          "working_set_bytes": 31551488,
+          "peak_working_set_bytes": 31776768
+        }
+      ],
+      "sample_interval_ms": 200,
+      "reason": "内存保护：系统剩余内存不足，已暂停小镇并释放本地 JEV。"
+    }
+  },
+  "resumed": {
+    "model": {
+      "loaded": true,
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 2,
+      "load_seconds": 3.6309209000319242,
+      "provider": "local-nanojev",
+      "model": "C-Tianyu/NanoJev",
+      "offline": true,
+      "town_adaptation": true,
+      "error": null,
+      "pending": 2,
+      "running": 1,
+      "queued": 1,
+      "requests": 4
+    },
+    "memory": {
+      "protected": true,
+      "ceiling_bytes": 10000000000,
+      "commit_budget_bytes": 8000000000,
+      "kernel_commit_limit_bytes": 7982460928,
+      "kernel_peak_commit_bytes": 4603756544,
+      "groups": [
+        {
+          "commit_limit_bytes": 7982460928,
+          "peak_commit_bytes": 4603756544,
+          "pids": [
+            27652,
+            10480,
+            33080,
+            13896
+          ]
+        }
+      ],
+      "pre_assignment_private_bytes": 17539072,
+      "soft_limit_bytes": 7500000000,
+      "owner_alive": true,
+      "private_bytes": 3507937280,
+      "working_set_bytes": 2849935360,
+      "peak_private_bytes": 3612557312,
+      "peak_working_set_bytes": 2921725952,
+      "host": {
+        "available_physical_bytes": 15223091200,
+        "available_commit_bytes": 20982149120
+      },
+      "processes": [
+        {
+          "pid": 10480,
+          "private_bytes": 847872,
+          "working_set_bytes": 4247552,
+          "peak_working_set_bytes": 4247552
+        },
+        {
+          "pid": 13896,
+          "private_bytes": 3486433280,
+          "working_set_bytes": 2806173696,
+          "peak_working_set_bytes": 2874310656
+        },
+        {
+          "pid": 27652,
+          "private_bytes": 19369984,
+          "working_set_bytes": 31866880,
+          "peak_working_set_bytes": 31895552
+        },
+        {
+          "pid": 33080,
+          "private_bytes": 1286144,
+          "working_set_bytes": 7647232,
+          "peak_working_set_bytes": 7651328
+        }
+      ],
+      "sample_interval_ms": 200,
+      "reason": null
+    }
+  },
+  "exited": true
+}

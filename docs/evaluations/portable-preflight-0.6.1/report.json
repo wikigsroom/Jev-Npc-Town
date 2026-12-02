@@ -1,0 +1,12 @@
+{
+  "scope": "Portable test preflight only; no executable launched",
+  "version": "0.6.1",
+  "diskBeforeBytes": 1511088128,
+  "portableBytes": 1404738255,
+  "unpackedBytes": 2138933503,
+  "unpackedCopies": 1,
+  "diskReserveBytes": 512000000,
+  "requiredDiskBytes": 4232855346,
+  "failure": "Insufficient disk for the staged archive, complete runtime and save reserve",
+  "checks": []
+}

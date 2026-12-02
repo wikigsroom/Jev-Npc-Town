@@ -1,0 +1,27 @@
+{
+  "version": "town-v5-epoch3",
+  "base": "C-Tianyu/NanoJev",
+  "method": "Cumulative local LoRA on final 12 query/value attention projections and original decision head",
+  "export_rank": 32,
+  "head_sha256": "5e3ba4c69f296b262165649e49311acdb20a5c9cee55b759eb56ea5573c6e3e9",
+  "lora_sha256": "9961bbc4511b3a206d69effd302c695774c913d74066f18fd838da6b140c35ec",
+  "v5_training": {
+    "runtime_synthetic_scenarios": 396,
+    "runtime_repeats": 2,
+    "authored_scenarios": 426,
+    "socialiqa_train_examples": 300,
+    "epochs": 4,
+    "selected_epoch": 3,
+    "development_runtime_accepted": "88/88",
+    "development_general_accepted": "49/60"
+  },
+  "selection": "Runtime plus generic development accepted choices; lower loss breaks ties",
+  "sources": [
+    "https://huggingface.co/C-Tianyu/NanoJev",
+    "https://github.com/TianyuCodings/NanoJev",
+    "https://maartensap.com/social-iqa/"
+  ],
+  "data_notice": "SocialIQA training data is CC BY 4.0; see bundled licenses/SocialIQA-training.txt. Other fixtures are project-authored. Earlier cumulative adapters also used SocialIQA training samples and paired state supervision.",
+  "limits": "Development fixtures share game templates and are not independent evidence of human-like reasoning. General personality/memory quality did not meet the original G0 design target. Runtime agenda selection is performed by explicit versioned world rules; chosen answers are actual NanoJev outputs.",
+  "runtime": "Local CPU float32 inference; no network or runtime training required"
+}

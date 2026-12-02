@@ -1,0 +1,207 @@
+{
+  "scope": "Actual packaged runtime, real CPU JEV, whole-process accounting and deliberate abrupt game-window exit.",
+  "checks": [
+    {
+      "name": "all Electron processes appear in whole-game accounting",
+      "ok": true,
+      "detail": [
+        23736,
+        24468,
+        35460,
+        19620
+      ]
+    },
+    {
+      "name": "actual model and backend also counted",
+      "ok": true,
+      "detail": [
+        {
+          "pid": 19200,
+          "private_bytes": 30388224,
+          "working_set_bytes": 43597824,
+          "peak_working_set_bytes": 45744128
+        },
+        {
+          "pid": 19620,
+          "private_bytes": 241827840,
+          "working_set_bytes": 333320192,
+          "peak_working_set_bytes": 333320192
+        },
+        {
+          "pid": 19900,
+          "private_bytes": 1441792,
+          "working_set_bytes": 8581120,
+          "peak_working_set_bytes": 8581120
+        },
+        {
+          "pid": 23736,
+          "private_bytes": 84844544,
+          "working_set_bytes": 122331136,
+          "peak_working_set_bytes": 129204224
+        },
+        {
+          "pid": 24468,
+          "private_bytes": 317648896,
+          "working_set_bytes": 178065408,
+          "peak_working_set_bytes": 211021824
+        },
+        {
+          "pid": 26260,
+          "private_bytes": 1433600,
+          "working_set_bytes": 8581120,
+          "peak_working_set_bytes": 8581120
+        },
+        {
+          "pid": 26724,
+          "private_bytes": 3299045376,
+          "working_set_bytes": 2562416640,
+          "peak_working_set_bytes": 2577989632
+        },
+        {
+          "pid": 35460,
+          "private_bytes": 15769600,
+          "working_set_bytes": 57122816,
+          "peak_working_set_bytes": 64819200
+        }
+      ]
+    },
+    {
+      "name": "aggregate kernel budget below 10 GB",
+      "ok": true,
+      "detail": [
+        {
+          "commit_limit_bytes": 7938740224,
+          "peak_commit_bytes": 4926681088,
+          "pids": [
+            23736,
+            19200,
+            19900,
+            26724,
+            26260,
+            24468,
+            35460,
+            19620
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aggregate working-set and private peaks below 10 GB",
+      "ok": true
+    },
+    {
+      "name": "memory usage is visible in settings",
+      "ok": true
+    },
+    {
+      "name": "abrupt window exit leaves no model or service process",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "launcherPid": 3596,
+  "mainPid": 23736,
+  "model": {
+    "loaded": true,
+    "device": "cpu",
+    "precision": "fp32",
+    "embedding_storage": "float16",
+    "calls": 4,
+    "load_seconds": 3.4511273000389338,
+    "provider": "local-nanojev",
+    "model": "C-Tianyu/NanoJev",
+    "offline": true,
+    "town_adaptation": true,
+    "error": null,
+    "pending": 1,
+    "running": 1,
+    "queued": 0,
+    "requests": 5
+  },
+  "memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7938740224,
+    "kernel_peak_commit_bytes": 4926681088,
+    "groups": [
+      {
+        "commit_limit_bytes": 7938740224,
+        "peak_commit_bytes": 4926681088,
+        "pids": [
+          23736,
+          19200,
+          19900,
+          26724,
+          26260,
+          24468,
+          35460,
+          19620
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 61259776,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 3992399872,
+    "working_set_bytes": 3314016256,
+    "peak_private_bytes": 3995762688,
+    "peak_working_set_bytes": 3320705024,
+    "host": {
+      "available_physical_bytes": 14242308096,
+      "available_commit_bytes": 28211134464
+    },
+    "processes": [
+      {
+        "pid": 19200,
+        "private_bytes": 30388224,
+        "working_set_bytes": 43597824,
+        "peak_working_set_bytes": 45744128
+      },
+      {
+        "pid": 19620,
+        "private_bytes": 241827840,
+        "working_set_bytes": 333320192,
+        "peak_working_set_bytes": 333320192
+      },
+      {
+        "pid": 19900,
+        "private_bytes": 1441792,
+        "working_set_bytes": 8581120,
+        "peak_working_set_bytes": 8581120
+      },
+      {
+        "pid": 23736,
+        "private_bytes": 84844544,
+        "working_set_bytes": 122331136,
+        "peak_working_set_bytes": 129204224
+      },
+      {
+        "pid": 24468,
+        "private_bytes": 317648896,
+        "working_set_bytes": 178065408,
+        "peak_working_set_bytes": 211021824
+      },
+      {
+        "pid": 26260,
+        "private_bytes": 1433600,
+        "working_set_bytes": 8581120,
+        "peak_working_set_bytes": 8581120
+      },
+      {
+        "pid": 26724,
+        "private_bytes": 3299045376,
+        "working_set_bytes": 2562416640,
+        "peak_working_set_bytes": 2577989632
+      },
+      {
+        "pid": 35460,
+        "private_bytes": 15769600,
+        "working_set_bytes": 57122816,
+        "peak_working_set_bytes": 64819200
+      }
+    ],
+    "sample_interval_ms": 200,
+    "reason": null
+  }
+}

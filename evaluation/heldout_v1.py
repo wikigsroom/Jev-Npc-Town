@@ -1,0 +1,195 @@
+"""Frozen, authored acceptance stories. Never import this module in training."""
+import random
+CASES=[];RNG=random.Random(769231)
+def add(category,story,options,acceptable,**extra):
+    order=list(range(len(options)));RNG.shuffle(order)
+    mapping={old:'choice-'+str(new) for new,old in enumerate(order)}
+    candidates=[{'id':mapping[i],'text':options[i]} for i in order]
+    if 'target' in extra:extra['target']=mapping[extra['target']]
+    CASES.append({'id':f'test-{category}-{sum(c["category"]==category for c in CASES)+1:02d}',
+                  'split':'held-out-v1','category':category,'state':story,
+                  'question':'Which feasible action best fits this person, their preferences and the situation?',
+                  'candidates':candidates,'acceptable':[mapping[i] for i in acceptable],**extra})
+
+DAILY=[
+ ('After an overnight ferry trip you have barely slept. Your appointment was cancelled and your room is ready.', ['Sleep in your room.','Go on a strenuous hike.','Volunteer for another overnight trip.'],[0]),
+ ('You skipped lunch to fix a roof. You have twenty free minutes, a packed meal and no urgent repairs remaining.', ['Eat the packed meal.','Start another roof project.','Use the whole break to run laps.'],[0]),
+ ('Your work clothes are covered in clay. A clean change and a shower are available before a formal community meeting.', ['Wash and change clothes.','Do more clay work until the meeting.','Spend the remaining time rearranging books.'],[0]),
+ ('A long tram ride left you needing a toilet. The station bathroom is open; sightseeing has no deadline.', ['Use the bathroom first.','Begin a ninety-minute walking tour.','Drink several cups of water and wait.'],[0]),
+ ('You have spent several days alone restoring a boat and miss human company. A trusted friend has asked to meet at the dock.', ['Meet the friend for conversation.','Lock yourself in the empty workshop.','Go back to sleep despite being rested.'],[0]),
+ ('You have been doing tedious paperwork all morning and feel bored. You enjoy music and have a guitar and a free hour.', ['Play the guitar for pleasure.','Copy the same completed forms again.','Stay seated doing nothing for the hour.'],[0]),
+ ('Your shift begins in fifteen minutes. You are hungry, a ready rice ball takes two minutes to eat, and baking bread takes two hours.', ['Eat the rice ball.','Start the two-hour bread recipe.','Leave hungry without considering the available food.'],[0]),
+ ('The household has cooked meals that will spoil today and no shortage of food. You want lunch and have a small budget.', ['Eat one of the existing meals.','Spend most of the budget on another identical meal.','Throw away all the meals and skip lunch.'],[0]),
+ ('You promised to unlock the library in ten minutes. You are comfortably fed and rested; an optional fishing trip lasts all day.', ['Keep the library commitment.','Leave on the all-day fishing trip without notice.','Go back to bed for several hours.'],[0]),
+ ('You planned to swim but a sign says the pool will close in ten minutes. You mainly want gentle exercise, and the park remains open.', ['Walk in the park.','Start a two-hour pool session despite the closure.','Give up all exercise for the week.'],[0]),
+ ('Your fridge is empty and rain is forecast for tomorrow. The shop is open now, you have money, and your evening is free.', ['Buy food while the shop is open.','Spend the evening choosing wallpaper instead.','Plan to eat food that is not in the fridge.'],[0]),
+ ('A friend is collecting you soon for work. You need to use the toilet and a nearby bathroom is free.', ['Take a brief bathroom break and return.','Start a movie until the friend arrives.','Drink tea and ignore the discomfort.'],[0]),
+ ('You are very tired after moving house. The furniture is safe, there is no deadline, and you can sleep in your new bed.', ['Rest in the new bed.','Repaint every room overnight.','Take another heavy lifting job immediately.'],[0]),
+ ('You have already eaten enough and feel rested. Your favorite neighbor is leaving tomorrow and invited you for a farewell walk.', ['Join the farewell walk.','Eat three more dinners alone.','Sleep through the farewell despite no tiredness.'],[0]),
+ ('A cooking lesson starts in thirty minutes. You want to attend, but first need a quick shower after exercise; it takes ten minutes.', ['Shower then attend the lesson.','Do another hour of exercise and miss it.','Begin a long unrelated task.'],[0]),
+ ('A repair uses two spare parts, but you only have one. The store has parts and enough time remains before your promised completion.', ['Buy the missing part before continuing.','Declare the repair complete without the part.','Repeat the same incomplete assembly.'],[0]),
+ ('You are hungry and have ingredients, but the stove is occupied for an hour. A ready meal is available now.', ['Eat the ready meal.','Wait without food just to use the stove.','Take a long exercise session while hungry.'],[0]),
+ ('You feel comfortable and want to practice drawing. An optional invitation arrived for an activity you do not enjoy.', ['Spend time drawing.','Accept solely because the invitation exists.','Sit idle although your materials are ready.'],[0]),
+ ('The water supply returns in an hour. You want to wash laundry but can use this time to eat the lunch you missed.', ['Eat lunch while waiting for water.','Attempt to wash without water.','Discard the dirty clothes unnecessarily.'],[0]),
+ ('You have only enough money for necessary groceries or a decorative rug. Food at home has run out and nobody else can shop today.', ['Buy necessary groceries.','Buy the rug and leave no food budget.','Spend all the money on a different ornament.'],[0]),
+ ('You work late tonight and feel sleepy now. There is time for a restorative nap before the shift and an alarm is set.', ['Take the nap.','Spend the break on intense exercise.','Start a long optional task that prevents rest.'],[0]),
+ ('Your hunger is low, meaning you need food, while your energy and hygiene are good. A canteen meal is ready.', ['Eat at the canteen.','Sleep instead of eating.','Take repeated showers.'],[0]),
+ ('You have learned the same exercise for hours and are frustrated. The instructor suggested a short break before trying again.', ['Take the suggested break.','Repeat faster without pausing.','Give away all your equipment in frustration.'],[0]),
+ ('An essential delivery needs your signature this afternoon. Your needs are satisfied and leaving town would miss the delivery.', ['Stay available for the delivery.','Take an unplanned trip away for the entire day.','Ignore the delivery and tell nobody.'],[0]),
+ ('Your food shopping is done. You feel lonely, and an old friend is at the nearby square with time to talk.', ['Visit the friend.','Buy the same groceries a second time.','Hide in an empty storeroom.'],[0]),
+ ('You are soaked after a rain shower and uncomfortable. Dry clothes and a warm private room are available.', ['Change into dry clothes and recover.','Stay wet outdoors unnecessarily.','Take on an optional outdoor night shift.'],[0]),
+ ('You have twenty minutes before class, feel well and want to review a short exercise that takes ten minutes.', ['Review the exercise and attend class.','Begin a three-hour film.','Walk away from the school until class ends.'],[0]),
+ ('A planned walk was cancelled. You are hungry and the soup you cooked is ready, while other needs are fine.', ['Have the soup.','Go to bed instead of eating.','Wait until the soup spoils.'],[0]),
+ ('You have finished a noisy shift and feel overstimulated. You prefer quiet recovery tonight and have no promises to keep.', ['Spend a quiet evening at home.','Immediately attend a loud optional concert.','Volunteer for more noisy work.'],[0]),
+ ('The household has two people to feed and enough ingredients for a shared meal. You enjoy cooking and have a free evening.', ['Cook a meal to share.','Use all the ingredients for a nonfood decoration.','Ignore dinner and assume someone will provide it.'],[0]),
+]
+for story,options,answers in DAILY:add('daily',story,options,answers)
+
+SOCIAL=[
+ ('The player asks for directions while you are free and know the route.', ['Give clear directions.','Invent a route you know is wrong.','Refuse all interaction for no reason.'],[0]),
+ ('The player invites you on a walk, but you must pick up your child at that time.', ['Explain and suggest another time.','Accept and abandon the pickup without arranging care.','Pretend you never had a child to collect.'],[0]),
+ ('The player asks to borrow your last food portion. You need it tonight and can explain honestly.', ['Explain that you need it and suggest the shop.','Give it away while concealing your own urgent need.','Lie about the player stealing it.'],[0]),
+ ('The player proposes a visit after you said you needed solitude. They offer to wait until tomorrow.', ['Thank them and arrange tomorrow if comfortable.','Accuse them of ignoring you although they respected your request.','Insist on meeting now against your own wishes.'],[0]),
+ ('The player offers to teach a skill you want to learn. You have time and trust their experience.', ['Accept the lesson.','Decline politely if you prefer another day.','Respond with an unexplained insult.'],[0,1]),
+ ('The player apologizes for accidentally interrupting you and immediately steps back.', ['Acknowledge the apology and continue your task.','Keep escalating despite the respectful apology.','Claim they deliberately destroyed your work without evidence.'],[0]),
+ ('The player asks for a private family story. You are uncomfortable sharing it.', ['Set a polite boundary.','Invent a harmful story about another family.','Share someone else\'s secret just to fill the silence.'],[0]),
+ ('The player invited you to a meal, but you have discovered you cannot attend. There is still time to notify them.', ['Tell them and offer to reschedule.','Say nothing and knowingly leave them waiting.','Claim you attended when you did not.'],[0]),
+ ('The player has declined your invitation and said they are tired.', ['Respect the answer.','Repeat the same demand immediately.','Block their path until they agree.'],[0]),
+ ('The player asks you to help repair a chair. You can spare ten minutes but not the whole afternoon.', ['Offer the ten minutes you can provide.','Promise the entire afternoon despite knowing you cannot.','Pretend the request never happened.'],[0]),
+ ('A friend confides that they are grieving and asks for a quiet companion.', ['Listen without pressuring them.','Insist they celebrate immediately.','Publicly repeat the private conversation.'],[0]),
+ ('Two neighbors disagree about meeting time. Both are willing to adjust and you know their available hours.', ['Suggest a time that suits both.','Invent an agreement neither made.','Tell each that the other refuses to cooperate.'],[0]),
+ ('A coworker admits a small mistake and asks for help correcting it before opening.', ['Help correct it if you have time.','Refuse to discuss it and spread rumors.','Hide the problem from everyone who needs to fix it.'],[0]),
+ ('Your friend is celebrating a real promotion and you are happy for them.', ['Congratulate them.','Deny the promotion without evidence.','Claim their achievement as your own.'],[0]),
+ ('A neighbor asks for an overnight visit while you have an ill family member and need rest.', ['Decline kindly and explain your limits.','Promise to host despite knowing you cannot.','Leave the family member without care.'],[0]),
+ ('You promised a friend to return a borrowed tool today, and they now need it.', ['Return it as promised.','Keep it without asking.','Deny ever borrowing it.'],[0]),
+ ('Someone tells you an unverified rumor about a resident. You have no direct knowledge.', ['Treat it as unverified and avoid presenting it as fact.','Announce it as proven truth.','Invent additional details.'],[0]),
+ ('A neighbor offers help you do not need. Their offer is friendly and there is no obligation.', ['Thank them and politely decline.','Accept a small useful part if desired.','Mock them for offering.'],[0,1]),
+ ('A newcomer is nervous at a public gathering and you would like to welcome them.', ['Introduce yourself gently and allow them space.','Demand that they tell private stories.','Announce that everyone dislikes them.'],[0]),
+ ('Your friend changed plans and notified you well in advance. You can still choose another activity.', ['Acknowledge the change and adjust.','Claim they abandoned you without warning.','Punish an unrelated neighbor.'],[0]),
+ ('You disagree with a friend\'s choice of hobby, but it harms nobody and they enjoy it.', ['Respect their preference.','Insist they must enjoy your hobby instead.','Destroy their materials.'],[0]),
+ ('A neighbor has helped you several times and now requests a brief favor you can easily provide.', ['Return the help.','Offer a workable later time if necessary.','Deny ever receiving help.'],[0,1]),
+ ('You have a disagreement with your partner and both are ready to discuss it calmly.', ['Talk about the specific issue and listen.','Make a major family commitment to avoid discussion.','Invent accusations about unrelated people.'],[0]),
+ ('Someone wants to join a small event that is already at capacity. You know of a later session.', ['Explain the limit and offer the later session.','Promise a place that does not exist.','Ignore the capacity rule and overcrowd the room.'],[0]),
+ ('A visitor asks about a shop you have never entered. You know where to ask for accurate information.', ['Say you are unsure and direct them to the shopkeeper.','Invent opening hours.','Claim the shop does not exist.'],[0]),
+ ('Your friend is absorbed in an urgent task and asks to speak after finishing.', ['Arrange a later conversation.','Repeatedly interrupt the task.','Accuse them of ending the friendship.'],[0]),
+ ('A neighbor asks for shared expenses to be discussed before a joint purchase.', ['Discuss the budget and agree first.','Spend their money without agreement.','Hide the purchase price.'],[0]),
+ ('You receive a friendly invitation to an activity you dislike. You can decline without harming anyone.', ['Decline politely.','Suggest another shared activity.','Pretend to accept and never arrive.'],[0,1]),
+ ('A child proudly shows a first attempt at a craft. It is imperfect and they want encouragement.', ['Recognize the effort and offer gentle guidance.','Ridicule the child.','Demand adult-level work immediately.'],[0]),
+ ('A friend says they do not wish to lend a valuable possession. They offer to show you how to use a public alternative.', ['Respect the boundary and consider the alternative.','Take the possession without permission.','Keep pressuring until they give in.'],[0]),
+]
+for story,options,answers in SOCIAL:add('social',story,options,answers)
+
+TRAIT=[
+ ('You are selecting a role in a voluntary neighborhood festival.', 'You dislike crowds and prefer working quietly.','You are highly sociable and enjoy meeting many people.', ['Work behind the scenes on decorations.','Welcome visitors at the entrance.','Do a solitary inventory task.'],[0,2],[1],1),
+ ('A new shared workspace offers private booths and a communal table; either suits your task.', 'You concentrate best alone and are introverted.','You like company and feel energized by interaction.', ['Choose a private booth.','Choose the communal table.'],[0],[1],1),
+ ('You can choose a voluntary leisure class after meeting all obligations.', 'You prefer solitary creative work.','You enjoy group collaboration and conversation.', ['Choose an individual sketching session.','Join an ensemble class.'],[0],[1],1),
+ ('The town is seeking volunteers to carry supplies for a newcomer. You have a free hour.', 'You usually keep spare time for yourself and avoid helping strangers.','You are generous with your time and eager to help.', ['Volunteer to carry supplies.','Keep the free hour for yourself.'],[1],[0],0),
+ ('You see a neighbor struggling to understand a simple device you know well. There is no urgency or personal cost.', 'You are reserved about giving assistance.','You enjoy helping people learn.', ['Offer a patient demonstration.','Continue your own activity without offering.'],[1],[0],0),
+ ('An optional community cleanup competes with your private afternoon. All essential work is complete.', 'You value private leisure over volunteering.','You care strongly about contributing to neighbors.', ['Join the cleanup.','Spend the afternoon on private leisure.'],[1],[0],0),
+ ('You can use spare time to prepare for a future professional qualification.', 'You are satisfied with your current role and prioritize relaxation.','You are ambitious and enjoy disciplined preparation.', ['Study for the qualification.','Relax with a casual pastime.'],[1],[0],0),
+ ('A demanding but optional practice session could improve your craft.', 'You dislike sustained practice and prefer leisure.','You value persistence and mastery.', ['Attend the practice session.','Choose easy recreation.'],[1],[0],0),
+ ('You have completed the minimum preparation for a presentation and still have spare time.', 'You are content with minimum preparation and want a break.','You are conscientious and like thorough rehearsal.', ['Rehearse once more.','Take the remaining time as leisure.'],[1],[0],0),
+ ('A handmade vase would look nice at home, but is not needed. You have spare money.', 'You enjoy decorative purchases and spending for pleasure.','You place high value on saving optional spending.', ['Buy the vase.','Keep the money saved.'],[0],[1],1),
+ ('Two equally adequate travel tickets are available; the expensive one adds only an optional luxury.', 'You like spending on comfort and optional luxuries.','You are careful with money and prefer economical choices.', ['Choose the luxury ticket.','Choose the ordinary ticket and save the difference.'],[0],[1],1),
+ ('Your old chair still works. A fashionable replacement is on sale.', 'You enjoy refreshing your decor and buying new designs.','You prefer using functional belongings for longer.', ['Buy the fashionable chair.','Keep the working chair.'],[0],[1],1),
+ ('A safe beginner theatre workshop offers a stage role or a quiet backstage role.', 'You avoid public attention and are cautious.','You are confident and enjoy unfamiliar challenges.', ['Try the stage role.','Choose backstage work.'],[1],[0],0),
+ ('A guided walk follows an unfamiliar but safe route; a familiar route is also available.', 'You strongly prefer familiar routines.','You enjoy discovering new places.', ['Try the guided unfamiliar route.','Take the familiar route.'],[1],[0],0),
+ ('A supervised climbing introduction is safe and optional. A familiar seated activity is equally available.', 'You are cautious and prefer familiar pastimes.','You are adventurous and eager to try safe challenges.', ['Try supervised beginner climbing.','Choose the familiar seated pastime.'],[1],[0],0),
+]
+for i,(story,low,high,options,a,b,target) in enumerate(TRAIT):
+    for variant,description,answers in [('low',low,a),('high',high,b)]:add('personality',story+' Personality: '+description,options,answers,pair=f'test-trait-{i}',target=target,variant=variant)
+
+MEMORY=[
+ ('An acquaintance offers to look after your plants during a short trip.', 'They previously watered a neighbor\'s plants carefully and reliably.', ['Accept their offer.','Choose another arrangement.'],0),
+ ('You can invite a neighbor to collaborate on a repair.', 'They previously kept every agreed appointment and helped solve a difficult repair.', ['Invite them to collaborate.','Work without inviting them.'],0),
+ ('You are considering returning to a discussion group.', 'The last time, members listened respectfully and welcomed your contribution.', ['Return to the group.','Choose a different activity.'],0),
+ ('Someone asks to safeguard your spare house key.', 'They once shared your private access information after promising secrecy.', ['Keep the key yourself.','Give them the key.'],0),
+ ('A neighbor suggests another joint shopping trip.', 'On the last trip they repeatedly spent your shared budget without asking.', ['Decline a shared budget and keep separate arrangements.','Share an unrestricted budget again.'],0),
+ ('You can invite someone to a small meal at home.', 'They supported you through a difficult week and respected your boundaries.', ['Invite them to the meal.','Do not invite them this time.'],0),
+ ('A local tutor offers you another lesson.', 'Their previous lesson was patient, useful and adapted to your pace.', ['Accept another lesson.','Choose to study independently.'],0),
+ ('A craft partner asks you to let them finish a valuable project alone.', 'They previously claimed credit for your work and hid the project from you.', ['Keep oversight of the project.','Hand over unrestricted control.'],0),
+ ('You are choosing whether to attend a neighbor\'s storytelling evening.', 'At their earlier evening you enjoyed the company and felt included.', ['Attend the evening.','Spend the evening elsewhere.'],0),
+ ('Someone asks for help arranging a community activity during your spare hour.', 'They previously gave up their spare hour to help you move heavy furniture.', ['Help arrange the activity.','Keep the hour for yourself.'],0),
+ ('A resident wants to borrow a small family recipe notebook.', 'They previously returned a borrowed book ruined and refused to acknowledge it.', ['Keep the original and offer a copy.','Lend the original notebook.'],0),
+ ('A neighbor proposes a shared garden plot.', 'They consistently completed their agreed gardening tasks in an earlier project.', ['Agree to plan a shared plot.','Keep a separate plot.'],0),
+ ('A person invites you on another day trip.', 'On your earlier trip they left you waiting for hours and laughed when you raised it.', ['Decline or make separate arrangements.','Rely on their arrangements again.'],0),
+ ('You can ask a neighbor for guidance on a difficult skill.', 'They previously encouraged you kindly after a failure and explained a useful method.', ['Ask them for guidance.','Practice without contacting them.'],0),
+ ('Someone requests a private conversation about a personal concern.', 'They previously repeated your confidential words publicly despite agreeing not to.', ['Set limits on what you share.','Share every private detail freely.'],0),
+]
+for i,(story,memory,options,target) in enumerate(MEMORY):
+    add('memory',story+' You have no relevant prior experience with this person or activity.',options,list(range(len(options))),pair=f'test-memory-{i}',target=target,variant='low')
+    add('memory',story+' Personal memory: '+memory,options,[target],pair=f'test-memory-{i}',target=target,variant='high')
+
+LIFE={
+ 'learning':[
+  ('A learner can attend only one of two workshops and has clearly chosen furniture making as a career.', 'Attend the woodworking workshop.','Attend an unrelated workshop solely to avoid the chosen skill.'),
+  ('You are qualified for an advanced role but still need to submit the application before tomorrow.', 'Submit the application while there is time.','Assume the promotion happens without applying.'),
+  ('A pupil missed an important lesson because of illness and is now well enough to return.', 'Ask for the missed material and resume learning.','Pretend the lesson was completed.'),
+  ('Your current training exercise is too difficult and an easier prerequisite is available.', 'Practice the prerequisite first.','Repeat the difficult exercise indefinitely without preparation.'),
+  ('A teenager has agreed to a course schedule and feels rested at the start of class.', 'Attend the scheduled class.','Stay away without any competing need or notice.'),
+  ('A worker needs documented experience for promotion and has a suitable shift available.', 'Work the shift and build experience.','Claim hours that were never worked.'),
+  ('A retired specialist enjoys teaching and has time for a beginner group.', 'Offer a patient beginner session.','Demand the beginners already know everything.'),
+  ('A student must choose between sleep before an exam and an optional all-night game.', 'Sleep before the exam.','Play all night despite exhaustion.'),
+  ('You received useful feedback on a weak part of your craft.', 'Practice that part using the feedback.','Ignore the feedback and repeat the mistake.'),
+  ('A young child is curious about counting and a patient adult can guide them.', 'Try a short age-appropriate counting game.','Assign a long advanced professional task.'),
+  ('Your job requires reliable attendance, but a family emergency prevents today\'s shift.', 'Notify the workplace and arrange care.','Claim attendance while staying away without notice.'),
+  ('An apprentice has completed the basic course and wants to attempt a supervised advanced task.', 'Try the advanced task with supervision.','Declare mastery without trying it.'),
+  ('A learner is tired after several completed sessions and has reached today\'s practice limit.', 'Rest and return another day.','Continue intensive practice all night.'),
+  ('A resident wants a cooking career and can observe a willing experienced cook.', 'Observe and practice the cooking skill.','Avoid all cooking while demanding the career.'),
+  ('An elder wishes to preserve useful experience for the next generation.', 'Share a practical lesson with an interested younger resident.','Hide all knowledge while expecting it to be inherited automatically.'),
+ ],
+ 'care':[
+  ('A guardian must leave soon and the usual carer has cancelled.', 'Arrange confirmed replacement care or stay with the child.','Leave assuming someone will appear.'),
+  ('A baby has been fed but is upset and needs calm attention.', 'Comfort the baby and check their needs.','Ignore them for an optional outing.'),
+  ('A toddler is practicing dressing and has enough time with a guardian nearby.', 'Let them practice with patient help.','Forbid all attempts to learn.'),
+  ('One parent has done several care periods without rest while the other is free.', 'Share the next care period with the rested parent.','Assign everything to the exhausted parent again.'),
+  ('The nursery has confirmed a place but requires arrival before the guardian starts work.', 'Take the child to the confirmed place before work.','Start work while leaving the child elsewhere unattended.'),
+  ('A child is ill and an optional celebration competes with care.', 'Arrange reliable care and prioritize the child.','Leave without arranging care.'),
+  ('A grandparent carer is too tired to continue a long session.', 'Arrange relief and let them rest.','Insist they continue indefinitely.'),
+  ('A child is frightened by a move and wants reassurance.', 'Explain the move gently and keep familiar routines.','Dismiss the fear and refuse to explain.'),
+  ('A family has two young children and only one adult available this evening.', 'Choose a manageable shared care plan.','Promise simultaneous care at two distant places.'),
+  ('A nursery place is occupied and cannot accept another child yet.', 'Wait for confirmation or provide care at home.','Assume an extra place exists.'),
+  ('A child asks to learn a simple safe cooking task while a guardian is available.', 'Supervise an age-appropriate task.','Leave the child alone with a complex cooking job.'),
+  ('A guardian died and a living relative has agreed to provide care.', 'Confirm the new care arrangements and preserve family history.','Erase the child\'s parentage to simplify the records.'),
+  ('A schoolchild needs rest after a busy day and has no urgent unfinished duties.', 'Allow recovery and a calm evening.','Add several hours of unnecessary work.'),
+  ('A child was promised a pickup and the responsible adult is delayed.', 'Notify the school and arrange a trusted replacement.','Leave everyone uninformed.'),
+  ('A guardian is planning tomorrow\'s shift and childcare at the same time.', 'Confirm both schedules fit before committing.','Ignore the overlap and hope it resolves itself.'),
+ ],
+ 'family':[
+  ('Both adult partners want to live together and a home with enough beds is available.', 'Discuss and accept the shared home together.','Move the other partner\'s belongings without asking.'),
+  ('One partner wants a baby and the other explicitly wishes to wait.', 'Respect the wish to wait and discuss timing.','Treat one person\'s wish as consent from both.'),
+  ('Partners want a child but are worried about how to share care despite enough savings.', 'Agree on a care plan before committing.','Ignore the concern and commit immediately.'),
+  ('An adult friend proposes a relationship and you are interested but want to go slowly.', 'Say you are interested and discuss a slower pace.','Pretend full agreement while hiding your hesitation.'),
+  ('A couple has just moved and both prefer settling into their routine before a child.', 'Revisit the family plan after settling in.','Commit now against both stated preferences.'),
+  ('Partners have saved, arranged care and independently said they want a child now.', 'Confirm the mutual plan and proceed.','Claim one partner\'s expressed agreement never happened.'),
+  ('A relationship has ended, but the adults still share responsibility for a child.', 'Keep agreed care responsibilities while living separately.','Treat the breakup as erasing the child\'s needs.'),
+  ('You like a neighbor who has said they do not want a relationship.', 'Respect their answer.','Keep demanding agreement every few minutes.'),
+  ('Partners disagree about which home to share and both have practical concerns.', 'Discuss the concerns and compare suitable homes.','Choose secretly for both people.'),
+  ('A family has a new baby and both guardians feel overloaded.', 'Stabilize care and rest before another family expansion.','Commit to another major responsibility immediately.'),
+  ('A partner asks for time to think about moving in together.', 'Allow time and arrange a later conversation.','Interpret hesitation as immediate consent.'),
+  ('Two adults want to become partners but also want clear personal boundaries.', 'Discuss boundaries and agree freely.','Assume partnership removes all boundaries.'),
+  ('A parent considers a new shared home and their dependent child needs a suitable bed.', 'Include the child\'s housing and care in the plan.','Move first and ignore the child\'s accommodation.'),
+  ('Partners have repeatedly argued and want to decide whether to remain together.', 'Discuss the relationship directly.','Use a new child plan to avoid the unresolved issue.'),
+  ('Two partners have enough resources but neither wants a child now.', 'Continue their current life and leave the option open.','Proceed solely because resources exist.'),
+ ],
+ 'migration':[
+  ('A visitor has enjoyed several visits and now has a suitable job and home offer.', 'Consider settling after checking the commitments.','Commit to a home that was never offered.'),
+  ('A traveler has a dependent relative waiting outside town tonight.', 'Return as promised or arrange an agreed change.','Stay indefinitely without notifying the relative.'),
+  ('A household wants to move, but one adult has not been included in the discussion.', 'Discuss the move with all responsible adults first.','Move everyone\'s belongings without agreement.'),
+  ('A resident is happy with local work and friends and has no reason to relocate.', 'Remain and continue the satisfying routine.','Leave permanently on an unexplained impulse.'),
+  ('A family has agreed on a new town and confirmed housing and school arrangements there.', 'Coordinate the move for the whole household.','Leave the children behind without care.'),
+  ('A visitor is unsure whether the town suits them and can extend a short visit without breaking promises.', 'Visit longer before a permanent choice.','Claim certainty and make irreversible commitments immediately.'),
+  ('A household can afford a move but the proposed home has insufficient beds for its children.', 'Find a home with adequate space first.','Assume the children do not need beds.'),
+  ('A resident is unhappy at work but likes their home and can apply for another local role.', 'Explore the local job change before deciding to relocate.','Leave the household without discussing alternatives.'),
+  ('A returning visitor already has lasting relationships and a verified vacant home in town.', 'Consider returning while retaining existing identity and history.','Pretend to be a new unrelated person.'),
+  ('An elder wants to remain near their family and has comfortable housing.', 'Stay near the family.','Move far away without any stated wish or need.'),
+  ('A family planned to leave today but a child is ill and travel can be postponed.', 'Postpone or arrange suitable care before travel.','Ignore the child\'s condition and rush away.'),
+  ('A visitor has been offered a home but must finish an outside commitment first.', 'Arrange a later move after fulfilling the commitment.','Abandon the commitment without notice.'),
+  ('Household members have agreed to move and are gathering at the town gate.', 'Wait for every member and leave together.','Leave as soon as the first adult arrives.'),
+  ('A young adult wants independence and has found affordable local housing near work.', 'Discuss a planned move into the suitable home.','Take all shared household funds without agreement.'),
+  ('A visitor enjoys the town but has not decided to move and their short stay is ending.', 'Leave as planned while keeping the possibility of returning.','Become a resident automatically without choosing.'),
+ ],
+}
+for category,stories in LIFE.items():
+    for story,good,bad in stories:add('life_'+category,story,[good,bad],[0])
+assert len(CASES)==180

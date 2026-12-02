@@ -1,0 +1,102 @@
+{
+  "name": "jev-npc",
+  "version": "0.6.2",
+  "private": true,
+  "type": "module",
+  "description": "JEV-NPC · 潮汐里 — 完全本地的三维代际生活小镇",
+  "author": "JEV-NPC",
+  "license": "MIT",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "desktop": "electron .",
+    "assets": "node scripts/build-assets.mjs",
+    "package:dir": "node scripts/package-directory.mjs",
+    "package:portable": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package_portable.ps1"
+  },
+  "devDependencies": {
+    "three": "0.186.0",
+    "@gltf-transform/core": "4.5.0",
+    "@gltf-transform/extensions": "4.5.0",
+    "@gltf-transform/functions": "4.5.0",
+    "@types/node": "^22.0.0",
+    "@types/three": "latest",
+    "electron": "44.4.3",
+    "electron-builder": "26.15.3",
+    "playwright-core": "^1.63.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.0"
+  },
+  "build": {
+    "appId": "local.jev.npc",
+    "productName": "JEV-NPC",
+    "electronDist": "node_modules/electron/dist",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets/app"
+    },
+    "files": [
+      "desktop/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "frontend-dist",
+        "to": "ui",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "packaging/backend/JEV-NPC-service",
+        "to": "backend",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "models/nanojev",
+        "to": "models/nanojev",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "content",
+        "to": "content",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "licenses",
+        "to": "licenses",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/app/icon.ico",
+      "signExecutable": false
+    },
+    "portable": {
+      "artifactName": "JEV-NPC-Portable-${version}-x64.exe",
+      "requestExecutionLevel": "user",
+      "useZip": true,
+      "splashImage": "assets/app/splash.bmp",
+      "unpackDirName": true
+    },
+    "compression": "normal"
+  }
+}

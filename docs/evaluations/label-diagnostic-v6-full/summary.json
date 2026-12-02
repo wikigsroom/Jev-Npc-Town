@@ -1,0 +1,65 @@
+{
+  "classification": "Controlled label diagnosis; shipping inference unchanged",
+  "modes": [
+    {
+      "mode": "native",
+      "development_accepted": 46,
+      "production_core_accepted": 8,
+      "production_core_count": 9,
+      "directions": {
+        "trait": 4,
+        "memory": 4
+      },
+      "changed_choices": 0,
+      "changed_development_choices": 0
+    },
+    {
+      "mode": "opaque",
+      "development_accepted": 50,
+      "production_core_accepted": 9,
+      "production_core_count": 9,
+      "directions": {
+        "trait": 4,
+        "memory": 3
+      },
+      "changed_choices": 23,
+      "changed_development_choices": 19
+    },
+    {
+      "mode": "numeric",
+      "development_accepted": 44,
+      "production_core_accepted": 7,
+      "production_core_count": 9,
+      "directions": {
+        "trait": 3,
+        "memory": 3
+      },
+      "changed_choices": 32,
+      "changed_development_choices": 26
+    },
+    {
+      "mode": "text-only",
+      "development_accepted": 48,
+      "production_core_accepted": 4,
+      "production_core_count": 9,
+      "directions": {
+        "trait": 3,
+        "memory": 3
+      },
+      "changed_choices": 26,
+      "changed_development_choices": 19
+    },
+    {
+      "mode": "neutral-label",
+      "development_accepted": 48,
+      "production_core_accepted": 8,
+      "production_core_count": 9,
+      "directions": {
+        "trait": 4,
+        "memory": 4
+      },
+      "changed_choices": 13,
+      "changed_development_choices": 13
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "scope": "Final native unpacked release, restricted PATH and no cloud keys, actual local CPU JEV. Includes lawful prepared 21-person age fixture for visual review.",
+  "checks": [
+    {
+      "name": "head bubble opens its exact real-model record",
+      "ok": true,
+      "detail": {
+        "id": "f5844c361346408fb5f32cdd0df2f9a2:decision126",
+        "source": "model"
+      }
+    },
+    {
+      "name": "real local model active",
+      "ok": true,
+      "detail": {
+        "model": {
+          "loaded": true,
+          "device": "cpu",
+          "precision": "fp32",
+          "calls": 8,
+          "load_seconds": 5.254241400049068,
+          "provider": "local-nanojev",
+          "model": "C-Tianyu/NanoJev",
+          "offline": true,
+          "town_adaptation": true,
+          "error": null,
+          "pending": 0,
+          "running": 0,
+          "queued": 0,
+          "requests": 8
+        },
+        "stats": {
+          "eligible": 8,
+          "model": 8,
+          "fallback": 0,
+          "stale": 0,
+          "errors": 0,
+          "seconds": [
+            4.082490299944766,
+            4.552784399944358,
+            3.926562499953434,
+            3.5803492999402806,
+            4.197722399956547,
+            3.7645001000491902,
+            3.595074799959548,
+            3.7660040999762714
+          ],
+          "tree": "town-life-1",
+          "steps": 1984,
+          "stuck": 0
+        }
+      }
+    },
+    {
+      "name": "immutable actual model record exists",
+      "ok": true,
+      "detail": [
+        {
+          "id": "f5844c361346408fb5f32cdd0df2f9a2:decision126",
+          "status": "executing",
+          "source": "model"
+        }
+      ]
+    },
+    {
+      "name": "scores match candidate IDs",
+      "ok": true,
+      "detail": {
+        "id": "work",
+        "probabilities": [
+          0.9968178272247314,
+          0.00029437014018185437,
+          0.00011691539111780003,
+          0.00003702735193655826,
+          0.00015616997552569956,
+          0.000010195591130468529,
+          0.0013123512035235763,
+          0.0012550519313663244
+        ],
+        "logits": [
+          -2.846987009048462,
+          -10.974472045898438,
+          -11.897859573364258,
+          -13.047653198242188,
+          -11.608365058898926,
+          -14.33735466003418,
+          -9.479734420776367,
+          -9.524377822875977
+        ],
+        "candidate_ids": [
+          "work",
+          "eat",
+          "toilet",
+          "read",
+          "shower",
+          "exercise",
+          "rest",
+          "chat"
+        ],
+        "source": "model",
+        "provider": "local-nanojev",
+        "seconds": 4.082490299944766,
+        "prefix_tokens": 206,
+        "candidate_tokens": [
+          29,
+          28,
+          24,
+          22,
+          22,
+          18,
+          24,
+          24
+        ],
+        "device": "cpu",
+        "precision": "fp32",
+        "calls": 1,
+        "queue_seconds": 0.0006262999959290028,
+        "round_trip_seconds": 4.083224900066853
+      }
+    },
+    {
+      "name": "facts disclosure visible",
+      "ok": true
+    },
+    {
+      "name": "raw actual input displayed",
+      "ok": true
+    },
+    {
+      "name": "actual queue and inference timings recorded and displayed",
+      "ok": true,
+      "detail": {
+        "queue": 0.0006262999959290028,
+        "inference": 4.082490299944766,
+        "roundTrip": 4.083224900066853
+      }
+    },
+    {
+      "name": "past factual input unchanged during live updates",
+      "ok": true
+    },
+    {
+      "name": "same-world rollback removes future UI records",
+      "ok": true
+    },
+    {
+      "name": "saved past decision restored",
+      "ok": true
+    },
+    {
+      "name": "NPC history isolation",
+      "ok": true
+    },
+    {
+      "name": "no renderer errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "no external renderer requests",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "external": [],
+  "metrics": {
+    "frames": 7944,
+    "p50_ms": 6.099999904632568,
+    "p95_ms": 7.399999976158142,
+    "drawCalls": 207,
+    "triangles": 241722,
+    "avatars": 9,
+    "geometries": 86,
+    "textures": 14
+  },
+  "stats": {
+    "eligible": 8,
+    "model": 8,
+    "fallback": 0,
+    "stale": 0,
+    "errors": 0,
+    "seconds": [
+      4.082490299944766,
+      4.552784399944358,
+      3.926562499953434,
+      3.5803492999402806,
+      4.197722399956547,
+      3.7645001000491902,
+      3.595074799959548,
+      3.7660040999762714
+    ],
+    "tree": "town-life-1",
+    "steps": 2046,
+    "stuck": 0
+  },
+  "memory": {
+    "protected": true,
+    "ceiling_bytes": 10000000000,
+    "commit_budget_bytes": 8000000000,
+    "kernel_commit_limit_bytes": 7935528960,
+    "kernel_peak_commit_bytes": 5204078592,
+    "groups": [
+      {
+        "commit_limit_bytes": 7935528960,
+        "peak_commit_bytes": 5204078592,
+        "pids": [
+          28008,
+          33016,
+          35760,
+          13592,
+          1352,
+          20856,
+          34716,
+          35532
+        ]
+      }
+    ],
+    "pre_assignment_private_bytes": 64471040,
+    "soft_limit_bytes": 7500000000,
+    "owner_alive": true,
+    "private_bytes": 4346384384,
+    "working_set_bytes": 3663814656,
+    "peak_private_bytes": 4596850688,
+    "peak_working_set_bytes": 3684139008,
+    "host": {
+      "available_physical_bytes": 10950266880,
+      "available_commit_bytes": 12169768960
+    },
+    "processes": [
+      {
+        "pid": 1352,
+        "private_bytes": 1400832,
+        "working_set_bytes": 8544256,
+        "peak_working_set_bytes": 8564736
+      },
+      {
+        "pid": 13592,
+        "private_bytes": 3507302400,
+        "working_set_bytes": 2792996864,
+        "peak_working_set_bytes": 2870800384
+      },
+      {
+        "pid": 20856,
+        "private_bytes": 376840192,
+        "working_set_bytes": 213786624,
+        "peak_working_set_bytes": 224456704
+      },
+      {
+        "pid": 28008,
+        "private_bytes": 76996608,
+        "working_set_bytes": 116436992,
+        "peak_working_set_bytes": 145121280
+      },
+      {
+        "pid": 33016,
+        "private_bytes": 33288192,
+        "working_set_bytes": 45719552,
+        "peak_working_set_bytes": 46235648
+      },
+      {
+        "pid": 34716,
+        "private_bytes": 15306752,
+        "working_set_bytes": 57008128,
+        "peak_working_set_bytes": 64188416
+      },
+      {
+        "pid": 35532,
+        "private_bytes": 333852672,
+        "working_set_bytes": 420777984,
+        "peak_working_set_bytes": 420777984
+      },
+      {
+        "pid": 35760,
+        "private_bytes": 1396736,
+        "working_set_bytes": 8544256,
+        "peak_working_set_bytes": 8564736
+      }
+    ],
+    "sample_interval_ms": 200,
+    "reason": null
+  },
+  "galleryPeople": [
+    {
+      "id": "player",
+      "stage": "adult",
+      "appearance": 0
+    },
+    {
+      "id": "n1",
+      "stage": "adult",
+      "appearance": 1
+    },
+    {
+      "id": "n2",
+      "stage": "adult",
+      "appearance": 2
+    },
+    {
+      "id": "n3",
+      "stage": "adult",
+      "appearance": 3
+    },
+    {
+      "id": "n4",
+      "stage": "teen",
+      "appearance": 4
+    },
+    {
+      "id": "n5",
+      "stage": "adult",
+      "appearance": 5
+    },
+    {
+      "id": "n6",
+      "stage": "elder",
+      "appearance": 6
+    },
+    {
+      "id": "n7",
+      "stage": "adult",
+      "appearance": 7
+    },
+    {
+      "id": "n8",
+      "stage": "adult",
+      "appearance": 8
+    },
+    {
+      "id": "fixture-home5-m",
+      "stage": "adult",
+      "appearance": 2
+    },
+    {
+      "id": "fixture-home5-f",
+      "stage": "adult",
+      "appearance": 3
+    },
+    {
+      "id": "fixture-home6-m",
+      "stage": "adult",
+      "appearance": 2
+    },
+    {
+      "id": "fixture-home6-f",
+      "stage": "adult",
+      "appearance": 3
+    },
+    {
+      "id": "fixture-child-1",
+      "stage": "infant",
+      "appearance": 1
+    },
+    {
+      "id": "fixture-child-2",
+      "stage": "toddler",
+      "appearance": 2
+    },
+    {
+      "id": "fixture-child-3",
+      "stage": "child",
+      "appearance": 3
+    },
+    {
+      "id": "fixture-child-4",
+      "stage": "teen",
+      "appearance": 4
+    },
+    {
+      "id": "v129",
+      "stage": "adult",
+      "appearance": 8
+    },
+    {
+      "id": "v132",
+      "stage": "adult",
+      "appearance": 6
+    },
+    {
+      "id": "v135",
+      "stage": "adult",
+      "appearance": 1
+    },
+    {
+      "id": "v138",
+      "stage": "adult",
+      "appearance": 1
+    }
+  ]
+}

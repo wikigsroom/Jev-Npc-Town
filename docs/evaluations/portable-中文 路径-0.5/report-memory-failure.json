@@ -1,0 +1,42 @@
+{
+  "scope": "Actual portable wrapper; native Windows, restricted PATH, Chinese and space-containing path",
+  "temporaryDirectory": "C:\\dev\\sandbox\\JEV-NPC\\.cache\\portable-0.5-final",
+  "checks": [],
+  "errors": [],
+  "externalRequests": [],
+  "portableBytes": 1404698354,
+  "failure": "TimeoutError: page.waitForFunction: Timeout 60000ms exceeded.",
+  "lastState": {
+    "time": 540,
+    "paused": true,
+    "focused": true,
+    "documentFocused": true,
+    "visibility": "visible",
+    "model": {
+      "loaded": false,
+      "error": "[enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 8388608 bytes.",
+      "calls": 0,
+      "pending": 0,
+      "running": 0,
+      "queued": 0,
+      "requests": 0,
+      "provider": "local-nanojev",
+      "model": "C-Tianyu/NanoJev",
+      "offline": true,
+      "device": "cpu"
+    },
+    "stats": {
+      "eligible": 0,
+      "model": 0,
+      "fallback": 0,
+      "stale": 0,
+      "errors": 0,
+      "seconds": [],
+      "tree": "town-life-1",
+      "steps": 0,
+      "stuck": 0
+    }
+  },
+  "wrapperExited": true,
+  "seconds": 104.8415044
+}

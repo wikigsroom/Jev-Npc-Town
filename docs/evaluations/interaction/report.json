@@ -1,0 +1,72 @@
+{
+  "checks": [
+    {
+      "name": "name and appearance",
+      "ok": true,
+      "detail": {
+        "name": "拾光",
+        "appearance": 2
+      }
+    },
+    {
+      "name": "3D furniture click",
+      "ok": true,
+      "detail": "食物柜\n×"
+    },
+    {
+      "name": "walk to furniture",
+      "ok": true,
+      "detail": {
+        "id": "a125",
+        "kind": "eat",
+        "name": "吃一餐",
+        "target": "o6",
+        "phase": "active",
+        "path": [],
+        "destination": [
+          -17.27,
+          19
+        ],
+        "elapsed": 0.04760279995389283,
+        "duration": 9,
+        "source": "player",
+        "created": 540.0943594999844,
+        "started": true,
+        "life_version": 0,
+        "nav_version": 1,
+        "repaths": 0,
+        "stuck": 0
+      }
+    },
+    {
+      "name": "household queue visible",
+      "ok": true,
+      "detail": [
+        "阅读↑↓×",
+        "淋浴↑↓×"
+      ]
+    },
+    {
+      "name": "queue reorder",
+      "ok": true
+    },
+    {
+      "name": "invalid placement rejected",
+      "ok": true,
+      "detail": {
+        "ok": false,
+        "error": "Error: page.evaluate: Error: 家具需完整放在住宅内\n    at e.request (http://127.0.0.1:13383/assets/index-8rjTD9tk.js:1:1386)\n    at async <anonymous>:337:30"
+      }
+    },
+    {
+      "name": "invalid placement no charge",
+      "ok": true
+    },
+    {
+      "name": "no renderer errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,214 @@
+{
+  "scope": "One read-only snapshot of owned final packaged processes; not global network blocking or a clean-machine test",
+  "time": "2026-09-20T22:54:54.9019391Z",
+  "processes": [
+    {
+      "pid": 21268,
+      "name": "JEV-NPC.exe",
+      "moduleCount": 80,
+      "outsidePackageOrWindows": [],
+      "inspectionError": null
+    },
+    {
+      "pid": 540,
+      "name": "JEV-NPC.exe",
+      "moduleCount": 71,
+      "outsidePackageOrWindows": [],
+      "inspectionError": null
+    },
+    {
+      "pid": 22900,
+      "name": "JEV-NPC.exe",
+      "moduleCount": 43,
+      "outsidePackageOrWindows": [],
+      "inspectionError": null
+    },
+    {
+      "pid": 20312,
+      "name": "JEV-NPC-service.exe",
+      "moduleCount": 56,
+      "outsidePackageOrWindows": [],
+      "inspectionError": null
+    },
+    {
+      "pid": 29440,
+      "name": "JEV-NPC-service.exe",
+      "moduleCount": 92,
+      "outsidePackageOrWindows": [
+        "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26080.4-0\\MpOav.dll"
+      ],
+      "inspectionError": null
+    },
+    {
+      "pid": 24416,
+      "name": "JEV-NPC.exe",
+      "moduleCount": 29,
+      "outsidePackageOrWindows": [],
+      "inspectionError": null
+    }
+  ],
+  "tcpConnections": [
+    {
+      "pid": 22900,
+      "state": "Bound",
+      "local": "0.0.0.0",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 22900,
+      "state": "Bound",
+      "local": "0.0.0.0",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 22900,
+      "state": "Bound",
+      "local": "0.0.0.0",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 22900,
+      "state": "Bound",
+      "local": "0.0.0.0",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 22900,
+      "state": "Bound",
+      "local": "0.0.0.0",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 22900,
+      "state": "Bound",
+      "local": "0.0.0.0",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 22900,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3060
+    },
+    {
+      "pid": 22900,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3060
+    },
+    {
+      "pid": 22900,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3060
+    },
+    {
+      "pid": 22900,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3060
+    },
+    {
+      "pid": 22900,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3060
+    },
+    {
+      "pid": 20312,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 2671
+    },
+    {
+      "pid": 20312,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 7160
+    },
+    {
+      "pid": 20312,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 5703
+    },
+    {
+      "pid": 20312,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 7611
+    },
+    {
+      "pid": 20312,
+      "state": "Listen",
+      "local": "127.0.0.1",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 20312,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 8009
+    },
+    {
+      "pid": 20312,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 8364
+    },
+    {
+      "pid": 21268,
+      "state": "Listen",
+      "local": "127.0.0.1",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 21268,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3059
+    },
+    {
+      "pid": 21268,
+      "state": "Listen",
+      "local": "127.0.0.1",
+      "remote": "0.0.0.0",
+      "remotePort": 0
+    },
+    {
+      "pid": 21268,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3057
+    },
+    {
+      "pid": 22900,
+      "state": "Established",
+      "local": "127.0.0.1",
+      "remote": "127.0.0.1",
+      "remotePort": 3060
+    }
+  ],
+  "nonLoopbackPeers": []
+}

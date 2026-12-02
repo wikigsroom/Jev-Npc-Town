@@ -1,0 +1,1245 @@
+{
+  "count": 9,
+  "seed": 2301,
+  "requestedMinutes": 30,
+  "integritySha": "0a685207b88f747d927f41ccbdc4a4c414a741e74b03dc11323016d2255cbdd1",
+  "diskReserveBytes": 512000000,
+  "scope": "Packaged native runtime, real CPU NanoJev, 1x, 1920x1080 window. Portable extraction is tested separately.",
+  "quantile": "nearest rank ceil(p*n)-1",
+  "samples": [
+    {
+      "seconds": 0.09591840000008232,
+      "simulationMinutes": 0.049487299984321,
+      "population": 9,
+      "residents": 8,
+      "visitors": 0,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.299999952316284,
+        "drawCalls": 234,
+        "triangles": 246510,
+        "avatars": 9,
+        "geometries": 94,
+        "textures": 14
+      },
+      "stats": {
+        "eligible": 14,
+        "model": 10,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 2989,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4735946752,
+        "working_set_bytes": 3927785472,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13893369856,
+          "available_commit_bytes": 19180421120
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3653914624,
+            "working_set_bytes": 2906480640,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15429632,
+            "working_set_bytes": 57233408,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 42569728,
+            "working_set_bytes": 55439360,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 411684864,
+            "working_set_bytes": 189652992,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 527020032,
+            "working_set_bytes": 577417216,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 82538496,
+            "working_set_bytes": 124297216,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 2,
+        "calls": 384,
+        "error": null
+      }
+    },
+    {
+      "seconds": 5.26628050000011,
+      "simulationMinutes": 5.25316710001789,
+      "population": 9,
+      "residents": 8,
+      "visitors": 0,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.299999952316284,
+        "drawCalls": 242,
+        "triangles": 249378,
+        "avatars": 9,
+        "geometries": 94,
+        "textures": 14
+      },
+      "stats": {
+        "eligible": 15,
+        "model": 11,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 3230,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4672446464,
+        "working_set_bytes": 3883933696,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13786484736,
+          "available_commit_bytes": 19043713024
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3575201792,
+            "working_set_bytes": 2869649408,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15437824,
+            "working_set_bytes": 57241600,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40042496,
+            "working_set_bytes": 52146176,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 434167808,
+            "working_set_bytes": 190787584,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 521543680,
+            "working_set_bytes": 571895808,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 83263488,
+            "working_set_bytes": 124948480,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 2,
+        "calls": 385,
+        "error": null
+      }
+    },
+    {
+      "seconds": 10.3608909,
+      "simulationMinutes": 10.352910300018266,
+      "population": 10,
+      "residents": 8,
+      "visitors": 1,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.299999952316284,
+        "drawCalls": 260,
+        "triangles": 268358,
+        "avatars": 10,
+        "geometries": 94,
+        "textures": 15
+      },
+      "stats": {
+        "eligible": 16,
+        "model": 13,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 3475,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4624355328,
+        "working_set_bytes": 3827769344,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13798391808,
+          "available_commit_bytes": 19038203904
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3517272064,
+            "working_set_bytes": 2812604416,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15437824,
+            "working_set_bytes": 57241600,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40198144,
+            "working_set_bytes": 52289536,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 443322368,
+            "working_set_bytes": 190963712,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 521801728,
+            "working_set_bytes": 572252160,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 83533824,
+            "working_set_bytes": 125153280,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 1,
+        "calls": 387,
+        "error": null
+      }
+    },
+    {
+      "seconds": 15.507431600000011,
+      "simulationMinutes": 15.47637070005294,
+      "population": 10,
+      "residents": 8,
+      "visitors": 1,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.299999952316284,
+        "drawCalls": 272,
+        "triangles": 285558,
+        "avatars": 10,
+        "geometries": 94,
+        "textures": 15
+      },
+      "stats": {
+        "eligible": 16,
+        "model": 13,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 3737,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4767612928,
+        "working_set_bytes": 3912409088,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13570203648,
+          "available_commit_bytes": 18745999360
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3615764480,
+            "working_set_bytes": 2881400832,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15437824,
+            "working_set_bytes": 57241600,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40198144,
+            "working_set_bytes": 52289536,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 483012608,
+            "working_set_bytes": 201932800,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 526610432,
+            "working_set_bytes": 576860160,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 83800064,
+            "working_set_bytes": 125419520,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 1,
+        "calls": 387,
+        "error": null
+      }
+    },
+    {
+      "seconds": 20.601291699999944,
+      "simulationMinutes": 20.61865070008207,
+      "population": 10,
+      "residents": 8,
+      "visitors": 1,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.299999952316284,
+        "drawCalls": 267,
+        "triangles": 277908,
+        "avatars": 10,
+        "geometries": 94,
+        "textures": 15
+      },
+      "stats": {
+        "eligible": 19,
+        "model": 14,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 4007,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4758544384,
+        "working_set_bytes": 3917430784,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13498884096,
+          "available_commit_bytes": 18695405568
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3601924096,
+            "working_set_bytes": 2881544192,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 16072704,
+            "working_set_bytes": 57860096,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40198144,
+            "working_set_bytes": 52408320,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 483807232,
+            "working_set_bytes": 202657792,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 529309696,
+            "working_set_bytes": 579444736,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 84443136,
+            "working_set_bytes": 126251008,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 3,
+        "calls": 388,
+        "error": null
+      }
+    },
+    {
+      "seconds": 25.695760100000072,
+      "simulationMinutes": 25.496429500170052,
+      "population": 10,
+      "residents": 8,
+      "visitors": 1,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.200000047683716,
+        "drawCalls": 267,
+        "triangles": 277908,
+        "avatars": 10,
+        "geometries": 94,
+        "textures": 15
+      },
+      "stats": {
+        "eligible": 19,
+        "model": 16,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 4264,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4667191296,
+        "working_set_bytes": 3860488192,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13750288384,
+          "available_commit_bytes": 18893029376
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3529654272,
+            "working_set_bytes": 2834370560,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15745024,
+            "working_set_bytes": 57516032,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40198144,
+            "working_set_bytes": 52617216,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 474177536,
+            "working_set_bytes": 201252864,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 521424896,
+            "working_set_bytes": 572284928,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 83202048,
+            "working_set_bytes": 125181952,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 1,
+        "calls": 390,
+        "error": null
+      }
+    },
+    {
+      "seconds": 30.78404740000004,
+      "simulationMinutes": 30.56650530011393,
+      "population": 10,
+      "residents": 8,
+      "visitors": 1,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.199999928474426,
+        "drawCalls": 267,
+        "triangles": 277908,
+        "avatars": 10,
+        "geometries": 94,
+        "textures": 15
+      },
+      "stats": {
+        "eligible": 19,
+        "model": 17,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 4555,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4577910784,
+        "working_set_bytes": 3805736960,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13590339584,
+          "available_commit_bytes": 18760392704
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3472232448,
+            "working_set_bytes": 2784436224,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15745024,
+            "working_set_bytes": 57516032,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40198144,
+            "working_set_bytes": 52617216,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 440655872,
+            "working_set_bytes": 194396160,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 523026432,
+            "working_set_bytes": 574197760,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 83263488,
+            "working_set_bytes": 125308928,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 0,
+        "calls": 391,
+        "error": null
+      }
+    },
+    {
+      "seconds": 35.90617969999998,
+      "simulationMinutes": 35.130115700070746,
+      "population": 10,
+      "residents": 8,
+      "visitors": 1,
+      "paused": false,
+      "focused": true,
+      "metrics": {
+        "frames": 36000,
+        "p50_ms": 7.800000071525574,
+        "p95_ms": 10.199999928474426,
+        "drawCalls": 267,
+        "triangles": 277908,
+        "avatars": 10,
+        "geometries": 94,
+        "textures": 15
+      },
+      "stats": {
+        "eligible": 20,
+        "model": 17,
+        "fallback": 0,
+        "stale": 1,
+        "errors": 0,
+        "tree": "town-life-1",
+        "steps": 4814,
+        "stuck": 0,
+        "opportunities_cancelled": 1
+      },
+      "memory": {
+        "protected": true,
+        "ceiling_bytes": 10000000000,
+        "commit_budget_bytes": 8000000000,
+        "kernel_commit_limit_bytes": 7939244032,
+        "kernel_peak_commit_bytes": 5208236032,
+        "groups": [
+          {
+            "commit_limit_bytes": 7939244032,
+            "peak_commit_bytes": 5208236032,
+            "pids": [
+              28864,
+              21336,
+              12212,
+              1984,
+              15168,
+              27864,
+              11948,
+              28116
+            ]
+          }
+        ],
+        "pre_assignment_private_bytes": 60755968,
+        "soft_limit_bytes": 7500000000,
+        "owner_alive": true,
+        "private_bytes": 4695015424,
+        "working_set_bytes": 3900592128,
+        "peak_private_bytes": 4892606464,
+        "peak_working_set_bytes": 3993010176,
+        "host": {
+          "available_physical_bytes": 13304786944,
+          "available_commit_bytes": 18461466624
+        },
+        "processes": [
+          {
+            "pid": 1984,
+            "private_bytes": 3605270528,
+            "working_set_bytes": 2879385600,
+            "peak_working_set_bytes": 2954747904
+          },
+          {
+            "pid": 11948,
+            "private_bytes": 15745024,
+            "working_set_bytes": 57516032,
+            "peak_working_set_bytes": 64495616
+          },
+          {
+            "pid": 12212,
+            "private_bytes": 1396736,
+            "working_set_bytes": 8630272,
+            "peak_working_set_bytes": 8671232
+          },
+          {
+            "pid": 15168,
+            "private_bytes": 1392640,
+            "working_set_bytes": 8634368,
+            "peak_working_set_bytes": 8675328
+          },
+          {
+            "pid": 21336,
+            "private_bytes": 40517632,
+            "working_set_bytes": 52785152,
+            "peak_working_set_bytes": 64532480
+          },
+          {
+            "pid": 27864,
+            "private_bytes": 422899712,
+            "working_set_bytes": 191864832,
+            "peak_working_set_bytes": 242585600
+          },
+          {
+            "pid": 28116,
+            "private_bytes": 522964992,
+            "working_set_bytes": 574509056,
+            "peak_working_set_bytes": 626171904
+          },
+          {
+            "pid": 28864,
+            "private_bytes": 84828160,
+            "working_set_bytes": 127266816,
+            "peak_working_set_bytes": 152125440
+          }
+        ],
+        "sample_interval_ms": 200,
+        "reason": null
+      },
+      "model": {
+        "loaded": true,
+        "pending": 1,
+        "calls": 391,
+        "error": null
+      }
+    }
+  ],
+  "electronResources": [
+    {
+      "minute": 0,
+      "processes": [
+        {
+          "pid": 28864,
+          "creationTime": 1790112810986.918,
+          "type": "Browser",
+          "memory": {
+            "workingSetSize": 122496,
+            "peakWorkingSetSize": 148560,
+            "privateBytes": 81784
+          },
+          "cpu": {
+            "cumulativeCPUUsage": 159.403615,
+            "percentCPUUsage": 0.7430689886247867,
+            "idleWakeupsPerSecond": 0
+          }
+        },
+        {
+          "pid": 27864,
+          "creationTime": 1790112813535.769,
+          "type": "GPU",
+          "memory": {
+            "workingSetSize": 185208,
+            "peakWorkingSetSize": 236900,
+            "privateBytes": 402036
+          },
+          "cpu": {
+            "cumulativeCPUUsage": 2115.151256,
+            "percentCPUUsage": 8.334155197892676,
+            "idleWakeupsPerSecond": 0
+          }
+        },
+        {
+          "pid": 11948,
+          "creationTime": 1790112813543.299,
+          "type": "Utility",
+          "memory": {
+            "workingSetSize": 55916,
+            "peakWorkingSetSize": 62984,
+            "privateBytes": 15108
+          },
+          "cpu": {
+            "cumulativeCPUUsage": 90.629386,
+            "percentCPUUsage": 0.404098631327894,
+            "idleWakeupsPerSecond": 0
+          }
+        },
+        {
+          "pid": 28116,
+          "creationTime": 1790112814097.883,
+          "type": "Tab",
+          "memory": {
+            "workingSetSize": 565252,
+            "peakWorkingSetSize": 611496,
+            "privateBytes": 516484
+          },
+          "cpu": {
+            "cumulativeCPUUsage": 2115.792633,
+            "percentCPUUsage": 8.425332559732041,
+            "idleWakeupsPerSecond": 0
+          }
+        }
+      ]
+    }
+  ],
+  "hostResources": [
+    {
+      "minute": 0,
+      "cpuBusyPercent": 97.24911918602307,
+      "freeMemoryBytes": 13904977920,
+      "totalMemoryBytes": 34103623680,
+      "diskFreeBytes": 827686912
+    }
+  ],
+  "playerCommands": [
+    {
+      "time": 591.4280174998567,
+      "command": {
+        "op": "walk",
+        "x": 0,
+        "z": 12
+      },
+      "result": {
+        "ok": true,
+        "action": "a164"
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "checks": [
+    {
+      "name": "no renderer errors",
+      "ok": true
+    },
+    {
+      "name": "no external renderer requests",
+      "ok": true
+    }
+  ],
+  "warmupSnapshots": [
+    {
+      "seconds": 0.07911969999992288,
+      "time": 541.0180727998959,
+      "paused": false,
+      "focused": true,
+      "eligible": 0,
+      "adopted": 0,
+      "errors": 0
+    },
+    {
+      "seconds": 5.163562699999893,
+      "time": 546.089723299956,
+      "paused": false,
+      "focused": true,
+      "eligible": 2,
+      "adopted": 0,
+      "errors": 0
+    },
+    {
+      "seconds": 10.241474599999842,
+      "time": 551.1610467999708,
+      "paused": false,
+      "focused": true,
+      "eligible": 5,
+      "adopted": 1,
+      "errors": 0
+    },
+    {
+      "seconds": 15.329149299999932,
+      "time": 556.2712785999756,
+      "paused": false,
+      "focused": true,
+      "eligible": 8,
+      "adopted": 1,
+      "errors": 0
+    },
+    {
+      "seconds": 20.416899399999995,
+      "time": 561.34987549996,
+      "paused": false,
+      "focused": true,
+      "eligible": 10,
+      "adopted": 3,
+      "errors": 0
+    },
+    {
+      "seconds": 25.5104001999998,
+      "time": 565.9428035999881,
+      "paused": false,
+      "focused": true,
+      "eligible": 10,
+      "adopted": 4,
+      "errors": 0
+    },
+    {
+      "seconds": 30.595743799999823,
+      "time": 571.0248767000157,
+      "paused": false,
+      "focused": true,
+      "eligible": 11,
+      "adopted": 5,
+      "errors": 0
+    },
+    {
+      "seconds": 35.68016159999999,
+      "time": 576.0015797999222,
+      "paused": false,
+      "focused": true,
+      "eligible": 13,
+      "adopted": 7,
+      "errors": 0
+    },
+    {
+      "seconds": 40.773313199999976,
+      "time": 581.1175080998801,
+      "paused": false,
+      "focused": true,
+      "eligible": 13,
+      "adopted": 8,
+      "errors": 0
+    },
+    {
+      "seconds": 45.87396719999984,
+      "time": 586.1838678999338,
+      "paused": false,
+      "focused": true,
+      "eligible": 13,
+      "adopted": 9,
+      "errors": 0
+    },
+    {
+      "seconds": 50.99584269999992,
+      "time": 591.2838589999592,
+      "paused": false,
+      "focused": true,
+      "eligible": 14,
+      "adopted": 10,
+      "errors": 0
+    }
+  ],
+  "initial": {
+    "time": 591.3785301998723,
+    "population": 9,
+    "stats": {
+      "eligible": 14,
+      "model": 10,
+      "fallback": 0,
+      "stale": 1,
+      "errors": 0,
+      "seconds": [
+        3.937730300007388,
+        4.270595099893399,
+        2.8417382000479847,
+        3.7777063000248745,
+        2.659608600079082,
+        4.26145390002057,
+        4.008636899990961,
+        3.5276133000152186,
+        4.094073800020851,
+        4.535313399974257
+      ],
+      "tree": "town-life-1",
+      "steps": 2987,
+      "stuck": 0,
+      "opportunities_cancelled": 1
+    },
+    "model": {
+      "loaded": true,
+      "device": "cpu",
+      "precision": "fp32",
+      "calls": 384,
+      "load_seconds": 4.917073999997228,
+      "provider": "local-nanojev",
+      "model": "C-Tianyu/NanoJev",
+      "offline": true,
+      "town_adaptation": true,
+      "error": null,
+      "pending": 2,
+      "running": 1,
+      "queued": 1,
+      "requests": 386
+    },
+    "metrics": {
+      "frames": 36000,
+      "p50_ms": 7.800000071525574,
+      "p95_ms": 10.299999952316284,
+      "drawCalls": 234,
+      "triangles": 246510,
+      "avatars": 9,
+      "geometries": 94,
+      "textures": 14
+    }
+  },
+  "failure": "Error: page.waitForTimeout: Target page, context or browser has been closed",
+  "passed": false
+}

@@ -1,0 +1,9 @@
+{
+  "matched": true,
+  "complete": true,
+  "operations": 2947,
+  "actual_digest": "ce327942fd43166704b27a50e96bb49786477e92431b57ecf9330997a4006ee6",
+  "expected_digest": "ce327942fd43166704b27a50e96bb49786477e92431b57ecf9330997a4006ee6",
+  "inference_calls_during_playback": 0,
+  "source": "Recorded outcomes replayed through production World transitions"
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "file": "assets/public/art/title.webp",
+    "source": "output/imagegen/town-flat.png",
+    "method": "resize and WebP compression",
+    "sha256": "24025cbec4784ee7a38960a0d4b4c1b3508489d7af4d3adf850e0fb4ccb1bc80"
+  },
+  {
+    "file": "assets/public/art/portrait-0.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 1/9",
+    "sha256": "5cf148a19c56bd76e7b808d3595b435e254428804ce0add4f93ea5e3939d7610"
+  },
+  {
+    "file": "assets/public/art/portrait-1.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 2/9",
+    "sha256": "138e0be4ba71c56b95cba35782035199a891161199b295037683f014189086c9"
+  },
+  {
+    "file": "assets/public/art/portrait-2.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 3/9",
+    "sha256": "f7f6fe36583cc7b873803b98a49beb294f270b1459c55906e0fd639ccbc7b963"
+  },
+  {
+    "file": "assets/public/art/portrait-3.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 4/9",
+    "sha256": "e5d5d46ba3a13310d1ef6276f129ffb9aee24cca74ae9110f8c27f195c728b6c"
+  },
+  {
+    "file": "assets/public/art/portrait-4.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 5/9",
+    "sha256": "5486d8ce91201d6ba8bf1cd6297db9739b7bb71b4e7e13a54bfec9c348725381"
+  },
+  {
+    "file": "assets/public/art/portrait-5.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 6/9",
+    "sha256": "9a5d82e42c89a4cb4627b1117edc7b53a0e9a24c04571e73090f5d0b47d450b9"
+  },
+  {
+    "file": "assets/public/art/portrait-6.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 7/9",
+    "sha256": "199a0009f64a1341ab8ef591000e54b577ecccf90fc976898effcacf2416b40e"
+  },
+  {
+    "file": "assets/public/art/portrait-7.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 8/9",
+    "sha256": "bcb4f1ee1666c3380eaa0f570d1226bed350ef0eac57fc678e8c9bae9b202c02"
+  },
+  {
+    "file": "assets/public/art/portrait-8.webp",
+    "source": "output/imagegen/residents.png",
+    "method": "grid portrait crop 9/9",
+    "sha256": "3485e55aec28411ba835a12570f7911587a12dc9921d7eaf9b395efed1bfc29d"
+  },
+  {
+    "file": "assets/public/art/age-0-0.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 1/12",
+    "sha256": "1aecc8e4abf9aa884cbc74c2c09b4182dd30d7e1c29c9c99b356656325c0eb55"
+  },
+  {
+    "file": "assets/public/art/age-0-1.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 2/12",
+    "sha256": "b3c4b2f8aa75a68cc483aca0b7833d2a11f3fc3145447ccf73df633a32b36575"
+  },
+  {
+    "file": "assets/public/art/age-0-2.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 3/12",
+    "sha256": "bb868d6cab7ba4db0682503f2f274b83b401daf406000bbec19802c2cb42d8e6"
+  },
+  {
+    "file": "assets/public/art/age-0-3.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 4/12",
+    "sha256": "4846a31de741de9156d6b4f112ae1a686a846d9cf755bcfca89fdf1ce25d4dc1"
+  },
+  {
+    "file": "assets/public/art/age-0-4.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 5/12",
+    "sha256": "8644751d56eae35f662419f890a338cf37f3fdbd5361901c2820a8949171ddae"
+  },
+  {
+    "file": "assets/public/art/age-0-5.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 6/12",
+    "sha256": "0de48cd06207e54399270d0552ae4e66e2eb599678180a1683f7b450aec16579"
+  },
+  {
+    "file": "assets/public/art/age-1-0.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 7/12",
+    "sha256": "0ca43f3e4cfeff7b4256cefb5a942bb7f2a88289166641c00032a4464ac2031c"
+  },
+  {
+    "file": "assets/public/art/age-1-1.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 8/12",
+    "sha256": "17f65c33c7963def9bce027c4fec89a696dfc7acefe828d6954d3af073b8cdba"
+  },
+  {
+    "file": "assets/public/art/age-1-2.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 9/12",
+    "sha256": "ada05a3d838d44ff519af07ead1db6fcd8aafc4795a1cd0deebabeaee3017d45"
+  },
+  {
+    "file": "assets/public/art/age-1-3.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 10/12",
+    "sha256": "47dbeb96416469d62c546fe8b2c1f8d858620318789960b2359f8e150295e55c"
+  },
+  {
+    "file": "assets/public/art/age-1-4.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 11/12",
+    "sha256": "c4872676c9b4f2b4053ff87519da719835e79024815cae5462f860edee3d947b"
+  },
+  {
+    "file": "assets/public/art/age-1-5.webp",
+    "source": "output/imagegen/life-stages.png",
+    "method": "age reference crop 12/12",
+    "sha256": "754fc8831eb9203331643f89d1f00a134ec84ec0c455a574a89f80e423ff06cd"
+  },
+  {
+    "file": "assets/public/art/item-bed.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: bed",
+    "sha256": "33bbda5e6ea9830133118f11e800eac1d162b0b128ebccfd7db7725132bfc27c"
+  },
+  {
+    "file": "assets/public/art/item-fridge.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: fridge",
+    "sha256": "80ef613db61882a2e8db589d1ae41713e0c49f163a17356969956a21763b7dc7"
+  },
+  {
+    "file": "assets/public/art/item-stove.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: stove",
+    "sha256": "9942e777ab0a214d26cb146834ebe507959da11794f51251b53e3936bd41840a"
+  },
+  {
+    "file": "assets/public/art/item-table.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: table",
+    "sha256": "d633892e20d94f79e5b828c7996afd2813b421b75a7b94bb43a1b7e42d1bd2a4"
+  },
+  {
+    "file": "assets/public/art/item-chair.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: chair",
+    "sha256": "c63be3dd2ade02d3c4de5c95f22371453ed25a03f7a88d2af8dcff45ae00a1f7"
+  },
+  {
+    "file": "assets/public/art/item-toilet.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: toilet",
+    "sha256": "b23ac1164bf5b6940999ec3cf411134011a41b0594b5ca6d60a379f3bf89c106"
+  },
+  {
+    "file": "assets/public/art/item-shower.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: shower",
+    "sha256": "aa5ef65bec987795afd7050ba31f322fe655ea0ad5845d75c17285965be7f1cf"
+  },
+  {
+    "file": "assets/public/art/item-sofa.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: sofa",
+    "sha256": "cc4170a877820a86e5979a3d7056d9ce35f6856ec4bf0bebcde5ab6d821ca02c"
+  },
+  {
+    "file": "assets/public/art/item-tv.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: tv",
+    "sha256": "73ee3b492553933c3562f69a6947ea3861255b9afb2a9959e7ebb671fad020d9"
+  },
+  {
+    "file": "assets/public/art/item-shelf.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: shelf",
+    "sha256": "206722c14ff2f0a6110d09d46fd84def5570e1228720bc7a4115a442aed5de4c"
+  },
+  {
+    "file": "assets/public/art/item-workbench.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: workbench",
+    "sha256": "44034f26edb5d7138ff35af2b9f64cd54db5fe680837f4cc5c1a19c99a1808e3"
+  },
+  {
+    "file": "assets/public/art/item-counter.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: counter",
+    "sha256": "efc6ceef99b7652596f27ccd2b3e418f21ee0c4ff5bb66ed16e17b95181f8124"
+  },
+  {
+    "file": "assets/public/art/item-crib.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: crib",
+    "sha256": "1b181f3bd53adfa2c3d86c9f3fe77f8fa1f5dc3a24f0de8ada3e1675db75c09b"
+  },
+  {
+    "file": "assets/public/art/item-care.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: care",
+    "sha256": "512152e37b083a7f98e5ff56e52d3f9eb0a19d9ca8bfb7b30cf4cf6fa6e722e8"
+  },
+  {
+    "file": "assets/public/art/item-desk.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: desk",
+    "sha256": "91c2318e3d8653aa1f850cd81fec4bc1faf22b7e2d172cc9f56c9aa78d0d75c7"
+  },
+  {
+    "file": "assets/public/art/item-memorial.webp",
+    "source": "output/imagegen/furniture.png",
+    "method": "cell crop and paper mat for catalog: memorial",
+    "sha256": "b65ff472745911d454661855a1920b34cf8985ef480b7f5bece7cfab58f32151"
+  },
+  {
+    "file": "assets/app/icon.ico",
+    "source": "output/imagegen/app-icon.png",
+    "method": "multi-resolution Windows icon",
+    "sha256": "38dbc5063bcfa0ce1a813e856f4a6aadf6fa668f0257da2c831588edae92f6f9"
+  },
+  {
+    "file": "assets/public/art/ui-journal.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: journal",
+    "sha256": "1565a12d2eff929eddea65a76fd048fbcca27595814034d92d228e82041ce97a"
+  },
+  {
+    "file": "assets/public/art/ui-growth.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: growth",
+    "sha256": "15b036e3e4f8fef286e6d028db5d6a38dbf1fabda65d6478fe2978e6cccfd43f"
+  },
+  {
+    "file": "assets/public/art/ui-community.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: community",
+    "sha256": "b52ac983a0d7e9ded1b791ab5aeb0205d2163ef8dc129e48cf9da2ac9421f935"
+  },
+  {
+    "file": "assets/public/art/ui-home.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: home",
+    "sha256": "a4786940f30c5e51e5cf92cb4cab0291d494e660d4ee8e676d376baa93d74f12"
+  },
+  {
+    "file": "assets/public/art/ui-pause.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: pause",
+    "sha256": "7bbb62a49e5b6877f9e7924db19ba7013d86a941a4592556f23e59e0ee06dd51"
+  },
+  {
+    "file": "assets/public/art/ui-compass.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: compass",
+    "sha256": "25d4d47cab3a150d0d320616587f73558f5ee94deb31e662b9b032fb38898855"
+  },
+  {
+    "file": "assets/public/art/ui-settings.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: settings",
+    "sha256": "06d95cd6bc44e101928be4040b6e717e3b9f59b74558be98acf8e11f1b57ae12"
+  },
+  {
+    "file": "assets/public/art/ui-save.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: save",
+    "sha256": "cf10b6ccc293fd1370f97bdbdab251ae77be5b08502153baf7af3234ed23517a"
+  },
+  {
+    "file": "assets/public/art/ui-furniture.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: furniture",
+    "sha256": "8e38337c640fc88dc7aface1f00c093f34d72635a335ac3a2879ce03c4aad572"
+  },
+  {
+    "file": "assets/public/art/ui-sun.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: sun",
+    "sha256": "9ef64294fd867bccea1986966ffb4eb798219221904d09c2ef34a4f908ebcd04"
+  },
+  {
+    "file": "assets/public/art/ui-chat.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: chat",
+    "sha256": "eedb4b6fd173a6eae5cf85fa68280b2b88df9980fa2ed518e271879a44927ce3"
+  },
+  {
+    "file": "assets/public/art/ui-family.webp",
+    "source": "output/imagegen/ui-icons.png",
+    "method": "UI symbol crop: family",
+    "sha256": "02046c038bd9a4adcb8cb260d18f678766683212b6cd2e83084f79553feb3565"
+  }
+]
